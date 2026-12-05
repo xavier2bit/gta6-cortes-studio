@@ -1,0 +1,755 @@
+{
+  "audio_presente": true,
+  "media_rms": 0.081,
+  "total_eventos_sonoros": 0,
+  "eventos_sonoros": [],
+  "silence_points": [],
+  "falas_sincronizadas": [
+    {
+      "timestamp_inicio": 2.0,
+      "timestamp_fim": 3.38,
+      "texto": "Daga a morto!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Daga",
+          "start": 2.0,
+          "end": 2.64,
+          "probability": 0.25
+        },
+        {
+          "word": "a",
+          "start": 2.64,
+          "end": 3.02,
+          "probability": 0.59
+        },
+        {
+          "word": "morto!",
+          "start": 3.02,
+          "end": 3.38,
+          "probability": 0.52
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 4.02,
+      "timestamp_fim": 5.58,
+      "texto": "Daga a morto, porque só, porque é bramato!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Daga",
+          "start": 4.02,
+          "end": 4.22,
+          "probability": 0.92
+        },
+        {
+          "word": "a",
+          "start": 4.22,
+          "end": 4.28,
+          "probability": 0.96
+        },
+        {
+          "word": "morto,",
+          "start": 4.28,
+          "end": 4.52,
+          "probability": 1.0
+        },
+        {
+          "word": "porque",
+          "start": 4.6,
+          "end": 4.68,
+          "probability": 0.37
+        },
+        {
+          "word": "só,",
+          "start": 4.68,
+          "end": 4.86,
+          "probability": 0.22
+        },
+        {
+          "word": "porque",
+          "start": 4.92,
+          "end": 5.02,
+          "probability": 0.24
+        },
+        {
+          "word": "é",
+          "start": 5.02,
+          "end": 5.1,
+          "probability": 0.44
+        },
+        {
+          "word": "bramato!",
+          "start": 5.1,
+          "end": 5.58,
+          "probability": 0.46
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 8.08,
+      "timestamp_fim": 8.5,
+      "texto": "A polícia!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "A",
+          "start": 8.08,
+          "end": 8.22,
+          "probability": 0.28
+        },
+        {
+          "word": "polícia!",
+          "start": 8.22,
+          "end": 8.5,
+          "probability": 0.75
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 9.42,
+      "timestamp_fim": 9.6,
+      "texto": "Vamo!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Vamo!",
+          "start": 9.42,
+          "end": 9.6,
+          "probability": 0.45
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 10.0,
+      "timestamp_fim": 10.58,
+      "texto": "Tô, a polícia!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Tô,",
+          "start": 10.0,
+          "end": 10.18,
+          "probability": 0.38
+        },
+        {
+          "word": "a",
+          "start": 10.32,
+          "end": 10.32,
+          "probability": 0.43
+        },
+        {
+          "word": "polícia!",
+          "start": 10.32,
+          "end": 10.58,
+          "probability": 0.99
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 12.66,
+      "timestamp_fim": 13.94,
+      "texto": "Vou pegar essa pistola, gente.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Vou",
+          "start": 12.66,
+          "end": 12.94,
+          "probability": 0.19
+        },
+        {
+          "word": "pegar",
+          "start": 12.94,
+          "end": 13.1,
+          "probability": 0.99
+        },
+        {
+          "word": "essa",
+          "start": 13.1,
+          "end": 13.22,
+          "probability": 0.88
+        },
+        {
+          "word": "pistola,",
+          "start": 13.22,
+          "end": 13.52,
+          "probability": 0.79
+        },
+        {
+          "word": "gente.",
+          "start": 13.94,
+          "end": 13.94,
+          "probability": 0.94
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 14.76,
+      "timestamp_fim": 15.16,
+      "texto": "Peguei!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Peguei!",
+          "start": 14.76,
+          "end": 15.16,
+          "probability": 0.68
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 16.6,
+      "timestamp_fim": 17.98,
+      "texto": "Cê é louco, mandou estranho, já!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Cê",
+          "start": 16.6,
+          "end": 17.0,
+          "probability": 0.46
+        },
+        {
+          "word": "é",
+          "start": 17.0,
+          "end": 17.08,
+          "probability": 0.53
+        },
+        {
+          "word": "louco,",
+          "start": 17.08,
+          "end": 17.2,
+          "probability": 0.56
+        },
+        {
+          "word": "mandou",
+          "start": 17.22,
+          "end": 17.48,
+          "probability": 0.44
+        },
+        {
+          "word": "estranho,",
+          "start": 17.48,
+          "end": 17.86,
+          "probability": 0.33
+        },
+        {
+          "word": "já!",
+          "start": 17.98,
+          "end": 17.98,
+          "probability": 0.34
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    }
+  ],
+  "timeline_audio": [
+    {
+      "time": 0.25,
+      "rms": 0.0475,
+      "zcr": 0.098,
+      "centroid": 1299.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 0.5,
+      "rms": 0.0435,
+      "zcr": 0.109,
+      "centroid": 1467.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 0.75,
+      "rms": 0.0407,
+      "zcr": 0.119,
+      "centroid": 1474.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 1.0,
+      "rms": 0.0397,
+      "zcr": 0.117,
+      "centroid": 1498.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 1.25,
+      "rms": 0.0339,
+      "zcr": 0.121,
+      "centroid": 1517.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 1.5,
+      "rms": 0.041,
+      "zcr": 0.119,
+      "centroid": 1802.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 1.75,
+      "rms": 0.0612,
+      "zcr": 0.106,
+      "centroid": 1574.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 2.0,
+      "rms": 0.0665,
+      "zcr": 0.097,
+      "centroid": 1469.2,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 2.25,
+      "rms": 0.1039,
+      "zcr": 0.114,
+      "centroid": 1488.1,
+      "excitement_score": 0.352
+    },
+    {
+      "time": 2.5,
+      "rms": 0.1731,
+      "zcr": 0.119,
+      "centroid": 2032.9,
+      "excitement_score": 0.556
+    },
+    {
+      "time": 2.75,
+      "rms": 0.2137,
+      "zcr": 0.125,
+      "centroid": 1638.4,
+      "excitement_score": 0.66
+    },
+    {
+      "time": 3.0,
+      "rms": 0.1787,
+      "zcr": 0.115,
+      "centroid": 1552.8,
+      "excitement_score": 0.555
+    },
+    {
+      "time": 3.25,
+      "rms": 0.0883,
+      "zcr": 0.125,
+      "centroid": 1349.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 3.5,
+      "rms": 0.0295,
+      "zcr": 0.163,
+      "centroid": 1679.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 3.75,
+      "rms": 0.0353,
+      "zcr": 0.198,
+      "centroid": 1921.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 4.0,
+      "rms": 0.1498,
+      "zcr": 0.191,
+      "centroid": 2206.5,
+      "excitement_score": 0.484
+    },
+    {
+      "time": 4.25,
+      "rms": 0.2176,
+      "zcr": 0.131,
+      "centroid": 1819.9,
+      "excitement_score": 0.698
+    },
+    {
+      "time": 4.5,
+      "rms": 0.1802,
+      "zcr": 0.217,
+      "centroid": 2379.9,
+      "excitement_score": 0.586
+    },
+    {
+      "time": 4.75,
+      "rms": 0.1504,
+      "zcr": 0.245,
+      "centroid": 2831.2,
+      "excitement_score": 0.499
+    },
+    {
+      "time": 5.0,
+      "rms": 0.1957,
+      "zcr": 0.125,
+      "centroid": 1891.6,
+      "excitement_score": 0.643
+    },
+    {
+      "time": 5.25,
+      "rms": 0.1934,
+      "zcr": 0.098,
+      "centroid": 1946.6,
+      "excitement_score": 0.64
+    },
+    {
+      "time": 5.5,
+      "rms": 0.1279,
+      "zcr": 0.118,
+      "centroid": 1146.1,
+      "excitement_score": 0.197
+    },
+    {
+      "time": 5.75,
+      "rms": 0.0424,
+      "zcr": 0.136,
+      "centroid": 1535.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 6.0,
+      "rms": 0.0328,
+      "zcr": 0.144,
+      "centroid": 1971.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 6.25,
+      "rms": 0.0302,
+      "zcr": 0.141,
+      "centroid": 1708.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 6.5,
+      "rms": 0.0244,
+      "zcr": 0.117,
+      "centroid": 1292.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 6.75,
+      "rms": 0.0202,
+      "zcr": 0.114,
+      "centroid": 1340.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 7.0,
+      "rms": 0.0226,
+      "zcr": 0.115,
+      "centroid": 1942.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 7.25,
+      "rms": 0.0227,
+      "zcr": 0.111,
+      "centroid": 1641.2,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 7.5,
+      "rms": 0.0214,
+      "zcr": 0.095,
+      "centroid": 1789.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 7.75,
+      "rms": 0.0177,
+      "zcr": 0.097,
+      "centroid": 2013.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 8.0,
+      "rms": 0.0851,
+      "zcr": 0.106,
+      "centroid": 1400.1,
+      "excitement_score": 0.316
+    },
+    {
+      "time": 8.25,
+      "rms": 0.1168,
+      "zcr": 0.166,
+      "centroid": 2355.1,
+      "excitement_score": 0.42
+    },
+    {
+      "time": 8.5,
+      "rms": 0.0824,
+      "zcr": 0.176,
+      "centroid": 3491.4,
+      "excitement_score": 0.309
+    },
+    {
+      "time": 8.75,
+      "rms": 0.0332,
+      "zcr": 0.142,
+      "centroid": 2489.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 9.0,
+      "rms": 0.0385,
+      "zcr": 0.15,
+      "centroid": 2728.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 9.25,
+      "rms": 0.1043,
+      "zcr": 0.107,
+      "centroid": 1780.5,
+      "excitement_score": 0.375
+    },
+    {
+      "time": 9.5,
+      "rms": 0.1628,
+      "zcr": 0.106,
+      "centroid": 2041.2,
+      "excitement_score": 0.559
+    },
+    {
+      "time": 9.75,
+      "rms": 0.1391,
+      "zcr": 0.08,
+      "centroid": 1593.1,
+      "excitement_score": 0.475
+    },
+    {
+      "time": 10.0,
+      "rms": 0.1871,
+      "zcr": 0.104,
+      "centroid": 2087.7,
+      "excitement_score": 0.622
+    },
+    {
+      "time": 10.25,
+      "rms": 0.2172,
+      "zcr": 0.172,
+      "centroid": 1834.1,
+      "excitement_score": 0.726
+    },
+    {
+      "time": 10.5,
+      "rms": 0.1319,
+      "zcr": 0.169,
+      "centroid": 2670.4,
+      "excitement_score": 0.465
+    },
+    {
+      "time": 10.75,
+      "rms": 0.0603,
+      "zcr": 0.132,
+      "centroid": 1750.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 11.0,
+      "rms": 0.0534,
+      "zcr": 0.089,
+      "centroid": 1508.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 11.25,
+      "rms": 0.0458,
+      "zcr": 0.084,
+      "centroid": 1329.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 11.5,
+      "rms": 0.0385,
+      "zcr": 0.073,
+      "centroid": 1234.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 11.75,
+      "rms": 0.0306,
+      "zcr": 0.063,
+      "centroid": 1010.6,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 12.0,
+      "rms": 0.0222,
+      "zcr": 0.069,
+      "centroid": 1206.2,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 12.25,
+      "rms": 0.0231,
+      "zcr": 0.072,
+      "centroid": 1341.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 12.5,
+      "rms": 0.0242,
+      "zcr": 0.049,
+      "centroid": 962.7,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 12.75,
+      "rms": 0.0542,
+      "zcr": 0.05,
+      "centroid": 931.3,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 13.0,
+      "rms": 0.0932,
+      "zcr": 0.167,
+      "centroid": 2488.2,
+      "excitement_score": 0.392
+    },
+    {
+      "time": 13.25,
+      "rms": 0.1204,
+      "zcr": 0.25,
+      "centroid": 3647.2,
+      "excitement_score": 0.501
+    },
+    {
+      "time": 13.5,
+      "rms": 0.0981,
+      "zcr": 0.221,
+      "centroid": 1990.4,
+      "excitement_score": 0.413
+    },
+    {
+      "time": 13.75,
+      "rms": 0.0471,
+      "zcr": 0.193,
+      "centroid": 3403.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 14.0,
+      "rms": 0.0696,
+      "zcr": 0.149,
+      "centroid": 1624.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 14.25,
+      "rms": 0.0787,
+      "zcr": 0.106,
+      "centroid": 2271.7,
+      "excitement_score": 0.328
+    },
+    {
+      "time": 14.5,
+      "rms": 0.0558,
+      "zcr": 0.114,
+      "centroid": 1848.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 14.75,
+      "rms": 0.0342,
+      "zcr": 0.099,
+      "centroid": 1529.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 15.0,
+      "rms": 0.0208,
+      "zcr": 0.106,
+      "centroid": 1785.2,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 15.25,
+      "rms": 0.0174,
+      "zcr": 0.127,
+      "centroid": 1782.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 15.5,
+      "rms": 0.018,
+      "zcr": 0.15,
+      "centroid": 2682.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 15.75,
+      "rms": 0.0212,
+      "zcr": 0.158,
+      "centroid": 2184.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 16.0,
+      "rms": 0.0204,
+      "zcr": 0.217,
+      "centroid": 2783.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 16.25,
+      "rms": 0.0432,
+      "zcr": 0.229,
+      "centroid": 2708.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 16.5,
+      "rms": 0.0572,
+      "zcr": 0.12,
+      "centroid": 2149.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 16.75,
+      "rms": 0.1125,
+      "zcr": 0.161,
+      "centroid": 3493.8,
+      "excitement_score": 0.422
+    },
+    {
+      "time": 17.0,
+      "rms": 0.1527,
+      "zcr": 0.19,
+      "centroid": 2400.3,
+      "excitement_score": 0.566
+    },
+    {
+      "time": 17.25,
+      "rms": 0.1608,
+      "zcr": 0.167,
+      "centroid": 1943.9,
+      "excitement_score": 0.611
+    },
+    {
+      "time": 17.5,
+      "rms": 0.1553,
+      "zcr": 0.262,
+      "centroid": 4074.3,
+      "excitement_score": 0.6
+    }
+  ]
+}

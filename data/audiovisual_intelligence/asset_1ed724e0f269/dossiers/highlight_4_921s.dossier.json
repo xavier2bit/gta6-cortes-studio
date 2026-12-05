@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #4: MOMENTO VIRAL: REAÇÃO AO VIVO",
+  "2_categoria": "Fails",
+  "3_timestamp_inicial_final": "921.61s até 942.62s",
+  "4_duracao_sugerida": "21.0 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Fails) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] 'MOMENTO VIRAL: REAÇÃO AO VIVO' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=928.0s — Ruptura de energia e acontecimento principal da cena.",
+  "8_desfecho": "Resolução em t=942.6s após clímax de energia em t=928.0s. Conclusão com fala de reação: \"He's still pretty young.\".",
+  "9_falas_relevantes": "\"Jack.\" (922.01s) | \"Jack?\" (923.13s) | \"Dude, fuck.\" (923.89s) | \"Uh-huh.\" (925.39s) | \"And one call from Jack, he's all.\" (926.05s) | \"He was everyone.\" (927.65s) | \"My mom.\" (928.97s) | \"And this will prove they ran away from him.\" (930.13s) | \"And he only met him when he was in prison.\" (932.43s) | \"Of course, the correctional.\" (935.67s) | \"He's the good scene when family days sometimes.\" (937.25s) | \"I'm going to get out.\" (940.38s) | \"Yeah.\" (941.88s) | \"He's still pretty young.\" (942.5s)",
+  "10_eventos_sonoros": "loud_burst (932.85s)",
+  "11_eventos_visuais": "tela_morte_wasted (919.5s) | tela_morte_wasted (924.5s) | tela_morte_wasted (925.0s) | tela_morte_wasted (925.5s) | tela_morte_wasted (926.0s) | tela_morte_wasted (926.5s) | tela_morte_wasted (927.0s) | tela_morte_wasted (927.5s) | tela_morte_wasted (928.0s) | tela_morte_wasted (928.5s) | tela_morte_wasted (929.0s) | tela_morte_wasted (929.5s) | tela_morte_wasted (930.0s) | tela_morte_wasted (930.5s) | tela_morte_wasted (934.0s) | tela_morte_wasted (934.5s) | tela_morte_wasted (939.0s) | tela_morte_wasted (939.5s) | tela_morte_wasted (940.5s) | tela_morte_wasted (941.0s) | tela_morte_wasted (941.5s)",
+  "12_highlight_score": 69.1,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 45.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 57.6/100, Sem Contexto 90.0/100. Motivo: Morte do jogador ou falha catastrófica confirmada por desaturação da tela.",
+  "14_confianca_da_analise": "MÉDIA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 921.61s (alinhado a pausa). Ponto ótimo de saída: 942.62s (após o desfecho). Não cortar antes de 928.00s."
+}

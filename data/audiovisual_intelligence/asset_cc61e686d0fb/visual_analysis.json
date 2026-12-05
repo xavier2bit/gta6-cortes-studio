@@ -1,0 +1,1171 @@
+{
+  "total_eventos_visuais": 17,
+  "eventos_visuais": [
+    {
+      "timestamp_inicio": 0.0,
+      "timestamp_fim": 33.75,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 33.75s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 0.0s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 33.75,
+      "timestamp_fim": 35.0,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 1.25s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 33.75s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 35.0,
+      "timestamp_fim": 36.25,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 1.25s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 35.0s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 36.25,
+      "timestamp_fim": 38.5,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 2.25s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 36.25s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 38.5,
+      "timestamp_fim": 40.25,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 1.75s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 38.5s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 40.25,
+      "timestamp_fim": 43.0,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 2.75s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 40.25s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 43.0,
+      "timestamp_fim": 50.25,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 7.25s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 43.0s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 50.25,
+      "timestamp_fim": 52.5,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 2.25s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 50.25s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 52.5,
+      "timestamp_fim": 54.75,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 2.25s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 52.5s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 54.75,
+      "timestamp_fim": 59.98,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 5.23s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 54.75s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 34.5,
+      "timestamp_fim": 35.5,
+      "tipo_evento": "movimentacao_intensa",
+      "descricao": "Movimentação visual de alta velocidade na cena (perseguição, manobra ou ação rápida)",
+      "evidencia_observada": "Fluxo óptico/diferença de frames atingiu pico de 49.5 (média da cena: 26.1).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 36.0,
+      "timestamp_fim": 37.5,
+      "tipo_evento": "movimentacao_intensa",
+      "descricao": "Movimentação visual de alta velocidade na cena (perseguição, manobra ou ação rápida)",
+      "evidencia_observada": "Fluxo óptico/diferença de frames atingiu pico de 47.6 (média da cena: 26.1).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 38.0,
+      "timestamp_fim": 39.0,
+      "tipo_evento": "movimentacao_intensa",
+      "descricao": "Movimentação visual de alta velocidade na cena (perseguição, manobra ou ação rápida)",
+      "evidencia_observada": "Fluxo óptico/diferença de frames atingiu pico de 50.8 (média da cena: 26.1).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 39.5,
+      "timestamp_fim": 40.5,
+      "tipo_evento": "movimentacao_intensa",
+      "descricao": "Movimentação visual de alta velocidade na cena (perseguição, manobra ou ação rápida)",
+      "evidencia_observada": "Fluxo óptico/diferença de frames atingiu pico de 51.0 (média da cena: 26.1).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 0.0,
+      "timestamp_fim": 2.0,
+      "tipo_evento": "tela_morte_wasted",
+      "descricao": "Tela de Morte do Jogador ('WASTED' / Desaturação Total)",
+      "evidencia_observada": "Queda drástica de saturação cromática da cena com banner contrastante central.",
+      "confianca": 0.94
+    },
+    {
+      "timestamp_inicio": 17.5,
+      "timestamp_fim": 18.3,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    },
+    {
+      "timestamp_inicio": 18.0,
+      "timestamp_fim": 18.8,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    }
+  ],
+  "cortes_cena": [
+    {
+      "scene_idx": 1,
+      "start": 0.0,
+      "end": 33.75,
+      "duration": 33.75
+    },
+    {
+      "scene_idx": 2,
+      "start": 33.75,
+      "end": 35.0,
+      "duration": 1.25
+    },
+    {
+      "scene_idx": 3,
+      "start": 35.0,
+      "end": 36.25,
+      "duration": 1.25
+    },
+    {
+      "scene_idx": 4,
+      "start": 36.25,
+      "end": 38.5,
+      "duration": 2.25
+    },
+    {
+      "scene_idx": 5,
+      "start": 38.5,
+      "end": 40.25,
+      "duration": 1.75
+    },
+    {
+      "scene_idx": 6,
+      "start": 40.25,
+      "end": 43.0,
+      "duration": 2.75
+    },
+    {
+      "scene_idx": 7,
+      "start": 43.0,
+      "end": 50.25,
+      "duration": 7.25
+    },
+    {
+      "scene_idx": 8,
+      "start": 50.25,
+      "end": 52.5,
+      "duration": 2.25
+    },
+    {
+      "scene_idx": 9,
+      "start": 52.5,
+      "end": 54.75,
+      "duration": 2.25
+    },
+    {
+      "scene_idx": 10,
+      "start": 54.75,
+      "end": 59.98,
+      "duration": 5.23
+    }
+  ],
+  "timeline_amostrada": [
+    {
+      "time": 0.0,
+      "motion_score": 0.0,
+      "luminance": 66.92,
+      "fire_ratio": 0.0062,
+      "hud_events": [
+        "wasted_or_busted"
+      ],
+      "hud_score": 0.7
+    },
+    {
+      "time": 0.5,
+      "motion_score": 17.51,
+      "luminance": 62.4,
+      "fire_ratio": 0.0025,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 1.0,
+      "motion_score": 8.19,
+      "luminance": 66.47,
+      "fire_ratio": 0.0032,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 1.5,
+      "motion_score": 13.88,
+      "luminance": 64.71,
+      "fire_ratio": 0.0028,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 2.0,
+      "motion_score": 29.2,
+      "luminance": 65.65,
+      "fire_ratio": 0.0082,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 2.5,
+      "motion_score": 24.89,
+      "luminance": 61.11,
+      "fire_ratio": 0.0026,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 3.0,
+      "motion_score": 18.25,
+      "luminance": 64.59,
+      "fire_ratio": 0.0025,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 3.5,
+      "motion_score": 24.39,
+      "luminance": 61.78,
+      "fire_ratio": 0.0026,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 4.0,
+      "motion_score": 8.62,
+      "luminance": 63.9,
+      "fire_ratio": 0.0026,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 4.5,
+      "motion_score": 2.97,
+      "luminance": 65.37,
+      "fire_ratio": 0.0027,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 5.0,
+      "motion_score": 1.82,
+      "luminance": 66.28,
+      "fire_ratio": 0.0027,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 5.5,
+      "motion_score": 3.16,
+      "luminance": 67.37,
+      "fire_ratio": 0.0028,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 6.0,
+      "motion_score": 2.97,
+      "luminance": 68.1,
+      "fire_ratio": 0.0027,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 6.5,
+      "motion_score": 6.79,
+      "luminance": 71.4,
+      "fire_ratio": 0.0027,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 7.0,
+      "motion_score": 4.41,
+      "luminance": 69.91,
+      "fire_ratio": 0.0027,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 7.5,
+      "motion_score": 11.92,
+      "luminance": 62.72,
+      "fire_ratio": 0.0027,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 8.0,
+      "motion_score": 5.83,
+      "luminance": 61.34,
+      "fire_ratio": 0.0026,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 8.5,
+      "motion_score": 6.37,
+      "luminance": 62.14,
+      "fire_ratio": 0.0027,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 9.0,
+      "motion_score": 7.03,
+      "luminance": 61.15,
+      "fire_ratio": 0.0027,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 9.5,
+      "motion_score": 19.87,
+      "luminance": 63.31,
+      "fire_ratio": 0.0028,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 10.0,
+      "motion_score": 40.78,
+      "luminance": 69.48,
+      "fire_ratio": 0.0136,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 10.5,
+      "motion_score": 33.82,
+      "luminance": 63.8,
+      "fire_ratio": 0.0071,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 11.0,
+      "motion_score": 34.12,
+      "luminance": 55.15,
+      "fire_ratio": 0.0055,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 11.5,
+      "motion_score": 16.28,
+      "luminance": 51.91,
+      "fire_ratio": 0.0063,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 12.0,
+      "motion_score": 15.26,
+      "luminance": 47.54,
+      "fire_ratio": 0.006,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 12.5,
+      "motion_score": 18.27,
+      "luminance": 50.15,
+      "fire_ratio": 0.0057,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 13.0,
+      "motion_score": 19.38,
+      "luminance": 55.01,
+      "fire_ratio": 0.0067,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 13.5,
+      "motion_score": 21.7,
+      "luminance": 63.39,
+      "fire_ratio": 0.0083,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 14.0,
+      "motion_score": 26.94,
+      "luminance": 64.16,
+      "fire_ratio": 0.0101,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 14.5,
+      "motion_score": 31.46,
+      "luminance": 78.67,
+      "fire_ratio": 0.0126,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 15.0,
+      "motion_score": 31.83,
+      "luminance": 83.15,
+      "fire_ratio": 0.0151,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 15.5,
+      "motion_score": 33.61,
+      "luminance": 73.4,
+      "fire_ratio": 0.0189,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 16.0,
+      "motion_score": 28.58,
+      "luminance": 68.09,
+      "fire_ratio": 0.0064,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 16.5,
+      "motion_score": 23.27,
+      "luminance": 66.97,
+      "fire_ratio": 0.0072,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 17.0,
+      "motion_score": 11.38,
+      "luminance": 67.76,
+      "fire_ratio": 0.008,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 17.5,
+      "motion_score": 32.05,
+      "luminance": 55.78,
+      "fire_ratio": 0.0162,
+      "hud_events": [
+        "critical_health_or_damage"
+      ],
+      "hud_score": 0.35
+    },
+    {
+      "time": 18.0,
+      "motion_score": 18.86,
+      "luminance": 54.9,
+      "fire_ratio": 0.017,
+      "hud_events": [
+        "critical_health_or_damage"
+      ],
+      "hud_score": 0.35
+    },
+    {
+      "time": 18.5,
+      "motion_score": 35.6,
+      "luminance": 62.72,
+      "fire_ratio": 0.0139,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 19.0,
+      "motion_score": 25.37,
+      "luminance": 61.78,
+      "fire_ratio": 0.014,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 19.5,
+      "motion_score": 18.29,
+      "luminance": 58.59,
+      "fire_ratio": 0.0124,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 20.0,
+      "motion_score": 33.12,
+      "luminance": 47.08,
+      "fire_ratio": 0.0103,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 20.5,
+      "motion_score": 17.84,
+      "luminance": 46.84,
+      "fire_ratio": 0.0091,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 21.0,
+      "motion_score": 11.48,
+      "luminance": 47.47,
+      "fire_ratio": 0.0069,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 21.5,
+      "motion_score": 6.16,
+      "luminance": 47.4,
+      "fire_ratio": 0.0068,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 22.0,
+      "motion_score": 12.54,
+      "luminance": 47.62,
+      "fire_ratio": 0.0075,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 22.5,
+      "motion_score": 25.16,
+      "luminance": 38.77,
+      "fire_ratio": 0.0043,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 23.0,
+      "motion_score": 21.01,
+      "luminance": 47.9,
+      "fire_ratio": 0.0039,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 23.5,
+      "motion_score": 22.89,
+      "luminance": 53.24,
+      "fire_ratio": 0.0088,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 24.0,
+      "motion_score": 16.34,
+      "luminance": 52.58,
+      "fire_ratio": 0.01,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 24.5,
+      "motion_score": 18.66,
+      "luminance": 48.2,
+      "fire_ratio": 0.0047,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 25.0,
+      "motion_score": 21.79,
+      "luminance": 54.44,
+      "fire_ratio": 0.006,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 25.5,
+      "motion_score": 20.38,
+      "luminance": 57.48,
+      "fire_ratio": 0.0076,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 26.0,
+      "motion_score": 20.33,
+      "luminance": 59.68,
+      "fire_ratio": 0.0078,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 26.5,
+      "motion_score": 19.21,
+      "luminance": 54.59,
+      "fire_ratio": 0.007,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 27.0,
+      "motion_score": 27.46,
+      "luminance": 41.86,
+      "fire_ratio": 0.0067,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 27.5,
+      "motion_score": 21.62,
+      "luminance": 40.37,
+      "fire_ratio": 0.0053,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 28.0,
+      "motion_score": 17.29,
+      "luminance": 37.77,
+      "fire_ratio": 0.0063,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 28.5,
+      "motion_score": 15.36,
+      "luminance": 38.88,
+      "fire_ratio": 0.0043,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 29.0,
+      "motion_score": 36.38,
+      "luminance": 67.23,
+      "fire_ratio": 0.0119,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 29.5,
+      "motion_score": 38.89,
+      "luminance": 85.57,
+      "fire_ratio": 0.0182,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 30.0,
+      "motion_score": 34.4,
+      "luminance": 68.82,
+      "fire_ratio": 0.0127,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 30.5,
+      "motion_score": 25.35,
+      "luminance": 64.47,
+      "fire_ratio": 0.0167,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 31.0,
+      "motion_score": 29.72,
+      "luminance": 77.38,
+      "fire_ratio": 0.0213,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 31.5,
+      "motion_score": 30.72,
+      "luminance": 66.44,
+      "fire_ratio": 0.0209,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 32.0,
+      "motion_score": 27.8,
+      "luminance": 75.19,
+      "fire_ratio": 0.0224,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 32.5,
+      "motion_score": 33.13,
+      "luminance": 63.55,
+      "fire_ratio": 0.0112,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 33.0,
+      "motion_score": 31.11,
+      "luminance": 80.06,
+      "fire_ratio": 0.0175,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 33.5,
+      "motion_score": 23.7,
+      "luminance": 69.03,
+      "fire_ratio": 0.014,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 34.0,
+      "motion_score": 39.77,
+      "luminance": 42.36,
+      "fire_ratio": 0.0037,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 34.5,
+      "motion_score": 49.45,
+      "luminance": 81.32,
+      "fire_ratio": 0.0156,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 35.0,
+      "motion_score": 45.62,
+      "luminance": 46.02,
+      "fire_ratio": 0.0065,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 35.5,
+      "motion_score": 17.09,
+      "luminance": 46.08,
+      "fire_ratio": 0.0035,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 36.0,
+      "motion_score": 47.56,
+      "luminance": 81.82,
+      "fire_ratio": 0.0171,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 36.5,
+      "motion_score": 45.89,
+      "luminance": 52.84,
+      "fire_ratio": 0.0036,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 37.0,
+      "motion_score": 40.53,
+      "luminance": 76.56,
+      "fire_ratio": 0.011,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 37.5,
+      "motion_score": 35.7,
+      "luminance": 54.88,
+      "fire_ratio": 0.005,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 38.0,
+      "motion_score": 50.75,
+      "luminance": 89.29,
+      "fire_ratio": 0.0161,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 38.5,
+      "motion_score": 50.75,
+      "luminance": 49.03,
+      "fire_ratio": 0.0096,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 39.0,
+      "motion_score": 16.77,
+      "luminance": 51.55,
+      "fire_ratio": 0.0059,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 39.5,
+      "motion_score": 51.03,
+      "luminance": 90.73,
+      "fire_ratio": 0.0193,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 40.0,
+      "motion_score": 45.92,
+      "luminance": 63.16,
+      "fire_ratio": 0.0138,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 40.5,
+      "motion_score": 33.47,
+      "luminance": 71.77,
+      "fire_ratio": 0.0123,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 41.0,
+      "motion_score": 36.44,
+      "luminance": 81.26,
+      "fire_ratio": 0.0195,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 41.5,
+      "motion_score": 30.73,
+      "luminance": 70.05,
+      "fire_ratio": 0.005,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 42.0,
+      "motion_score": 34.01,
+      "luminance": 64.61,
+      "fire_ratio": 0.0106,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 42.5,
+      "motion_score": 31.7,
+      "luminance": 67.31,
+      "fire_ratio": 0.012,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 43.0,
+      "motion_score": 34.23,
+      "luminance": 49.56,
+      "fire_ratio": 0.0063,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 43.5,
+      "motion_score": 18.85,
+      "luminance": 45.39,
+      "fire_ratio": 0.0042,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 44.0,
+      "motion_score": 36.49,
+      "luminance": 67.32,
+      "fire_ratio": 0.0102,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 44.5,
+      "motion_score": 42.93,
+      "luminance": 33.68,
+      "fire_ratio": 0.0045,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 45.0,
+      "motion_score": 19.8,
+      "luminance": 43.99,
+      "fire_ratio": 0.0105,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 45.5,
+      "motion_score": 36.11,
+      "luminance": 65.82,
+      "fire_ratio": 0.0094,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 46.0,
+      "motion_score": 34.21,
+      "luminance": 70.78,
+      "fire_ratio": 0.0103,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 46.5,
+      "motion_score": 35.62,
+      "luminance": 45.45,
+      "fire_ratio": 0.0065,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 47.0,
+      "motion_score": 21.29,
+      "luminance": 53.02,
+      "fire_ratio": 0.0037,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 47.5,
+      "motion_score": 26.41,
+      "luminance": 38.76,
+      "fire_ratio": 0.006,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 48.0,
+      "motion_score": 19.78,
+      "luminance": 49.99,
+      "fire_ratio": 0.0059,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 48.5,
+      "motion_score": 23.6,
+      "luminance": 62.27,
+      "fire_ratio": 0.0067,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 49.0,
+      "motion_score": 31.38,
+      "luminance": 75.32,
+      "fire_ratio": 0.0158,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 49.5,
+      "motion_score": 33.03,
+      "luminance": 56.18,
+      "fire_ratio": 0.0094,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 50.0,
+      "motion_score": 26.26,
+      "luminance": 69.74,
+      "fire_ratio": 0.0125,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 50.5,
+      "motion_score": 37.59,
+      "luminance": 94.42,
+      "fire_ratio": 0.0236,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 51.0,
+      "motion_score": 30.21,
+      "luminance": 85.7,
+      "fire_ratio": 0.0079,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 51.5,
+      "motion_score": 27.59,
+      "luminance": 82.61,
+      "fire_ratio": 0.0102,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 52.0,
+      "motion_score": 29.14,
+      "luminance": 70.4,
+      "fire_ratio": 0.0072,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 52.5,
+      "motion_score": 25.58,
+      "luminance": 70.87,
+      "fire_ratio": 0.0106,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 53.0,
+      "motion_score": 27.78,
+      "luminance": 67.48,
+      "fire_ratio": 0.0135,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 53.5,
+      "motion_score": 36.59,
+      "luminance": 81.95,
+      "fire_ratio": 0.0079,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 54.0,
+      "motion_score": 41.06,
+      "luminance": 86.28,
+      "fire_ratio": 0.0226,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 54.5,
+      "motion_score": 32.63,
+      "luminance": 84.55,
+      "fire_ratio": 0.0219,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 55.0,
+      "motion_score": 33.23,
+      "luminance": 67.06,
+      "fire_ratio": 0.1685,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 55.5,
+      "motion_score": 26.04,
+      "luminance": 57.83,
+      "fire_ratio": 0.0996,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 56.0,
+      "motion_score": 25.95,
+      "luminance": 67.54,
+      "fire_ratio": 0.1507,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 56.5,
+      "motion_score": 29.54,
+      "luminance": 62.76,
+      "fire_ratio": 0.0985,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 57.0,
+      "motion_score": 34.21,
+      "luminance": 82.25,
+      "fire_ratio": 0.2029,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 57.5,
+      "motion_score": 40.06,
+      "luminance": 53.1,
+      "fire_ratio": 0.0335,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 58.0,
+      "motion_score": 28.02,
+      "luminance": 67.49,
+      "fire_ratio": 0.1292,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 58.5,
+      "motion_score": 36.75,
+      "luminance": 44.47,
+      "fire_ratio": 0.0341,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 59.0,
+      "motion_score": 20.62,
+      "luminance": 50.55,
+      "fire_ratio": 0.023,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 59.5,
+      "motion_score": 33.36,
+      "luminance": 70.94,
+      "fire_ratio": 0.1437,
+      "hud_events": [],
+      "hud_score": 0.0
+    }
+  ]
+}

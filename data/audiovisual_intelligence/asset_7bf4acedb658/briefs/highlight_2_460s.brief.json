@@ -1,0 +1,68 @@
+{
+  "brief_id": "brief_asset_7bf4acedb658_2",
+  "asset_id": "asset_7bf4acedb658",
+  "origem_autorizada": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_3YETsdE8p1M_3YETsdE8p1M.mp4",
+  "duracao_total_origem_segundos": 1222.65,
+  "in_point": 460.0,
+  "out_point": 480.86,
+  "duration": 20.86,
+  "duracao_corte_segundos": 20.86,
+  "climax_point": 466,
+  "category": "Police Chases",
+  "highlight_score": 74.7,
+  "hook_title": "'MAGICAL PLACE, FANCY CHOCOLATE.'",
+  "justificativa": "Intensidade Visual 100.0/100, Sonora 40.0/100, Surpresa 50.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 67.0/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "video_original_id": "asset_7bf4acedb658",
+  "arquivo_local_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_3YETsdE8p1M_3YETsdE8p1M.mp4",
+  "titulo_highlight": "'MAGICAL PLACE, FANCY CHOCOLATE.' — Police Chases",
+  "contexto_anterior": "Cena inicia em t=460.0s. Contexto preparatório antes da ruptura em t=466.0s. Abertura com diálogo: \"Magical place, fancy chocolate.\".",
+  "descricao_acontecimento": "Sequência de Police Chases em GTA VI com preparação e reação integradas.",
+  "climax": "[STATUS: VERIFICADO] Clímax em t=466.0s — Ruptura de energia e acontecimento principal da cena.",
+  "reacao_conclusao": "Resolução em t=480.9s após clímax de energia em t=466.0s. Conclusão com fala de reação: \"Hey, need a hand.\".",
+  "transcricao_completa": "Magical place, fancy chocolate. | I've got a chocolate in this guy. | Whatever happened, we'll need you right behind him. | Yeah. | You're gonna have fun taking this guy's prints. | All right, leave me the fuck alone. | You're magic. | A good deed in GTA Cics can have unexpected consequences. | Hey, need a hand.",
+  "hook_sugerido": "'MAGICAL PLACE, FANCY CHOCOLATE.'",
+  "justificativa_selecao": "Intensidade Visual 100.0/100, Sonora 40.0/100, Surpresa 50.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 67.0/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "score_editorial": 74.7,
+  "retencao_audiencia": {
+    "tipo": "potencial_estimado",
+    "retencao_real_disponivel": false,
+    "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+    "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+    "score_potencial_retencao": 79.2,
+    "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+    "indicadores_estimados": {
+      "picos_audio_reacao": 40.0,
+      "mudancas_visuais_bruscas": 100.0,
+      "acontecimento_inesperado": 50.0,
+      "clareza_contexto": 90.0,
+      "ritmo_sem_zonas_mortas": 100.0
+    }
+  },
+  "classificacao_explicavel_8_criterios": {
+    "potencial_retencao": 79.2,
+    "forca_gancho_inicial": 79.0,
+    "intensidade_acontecimento": 70.0,
+    "clareza_contexto": 90.0,
+    "qualidade_climax": 50.0,
+    "forca_reacao_conclusao": 100.0,
+    "independencia_narrativa": 90.0,
+    "qualidade_audiovisual": 95.0
+  },
+  "orientacao_edicao": {
+    "layout": "SPLIT_OR_PIP_9_16",
+    "safe_zone_bottom_px": 380,
+    "target_lufs": -16.0,
+    "unsharp_filter": "3:3:0.5"
+  },
+  "elementos_audio_preservar": [
+    "Voz do streamer limpa de ruídos",
+    "Efeito sonoro do impacto / explosão",
+    "Reação vocal espontânea"
+  ],
+  "faixas_duracao": {
+    "15_20s": "457.0s a 475.0s (18.0s) — Corte dinâmico ultrarrápido para Reels",
+    "20_30s": "453.5s a 478.5s (25.0s) — Recomendado GG NO CHAT — Retenção Ouro",
+    "30_45s": "447.0s a 485.0s (38.0s) — Narrativa estendida com contexto completo",
+    "45_60s": "440.0s a 492.0s (52.0s) — Apenas se houver diálogo crucial"
+  }
+}

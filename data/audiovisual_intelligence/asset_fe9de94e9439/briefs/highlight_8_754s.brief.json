@@ -1,0 +1,68 @@
+{
+  "brief_id": "brief_asset_fe9de94e9439_8",
+  "asset_id": "asset_fe9de94e9439",
+  "origem_autorizada": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_dUYIMa2ifWM_dUYIMa2ifWM.mp4",
+  "duracao_total_origem_segundos": 1098.21,
+  "in_point": 754.5,
+  "out_point": 772.0,
+  "duration": 17.5,
+  "duracao_corte_segundos": 17.5,
+  "climax_point": 758,
+  "category": "GTA VI Chaos",
+  "highlight_score": 90.6,
+  "hook_title": "'OKAY, WE'RE ON THE RUNWAY.'",
+  "justificativa": "Intensidade Visual 92.0/100, Sonora 90.0/100, Surpresa 85.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 89.3/100, Sem Contexto 90.0/100. Motivo: Combinação de explosões visuais com movimentação caótica em alta velocidade.",
+  "video_original_id": "asset_fe9de94e9439",
+  "arquivo_local_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_dUYIMa2ifWM_dUYIMa2ifWM.mp4",
+  "titulo_highlight": "'OKAY, WE'RE ON THE RUNWAY.' — GTA VI Chaos",
+  "contexto_anterior": "Cena inicia em t=754.5s. Contexto preparatório antes da ruptura em t=758.0s. Abertura com diálogo: \"Okay, we're on the runway.\".",
+  "descricao_acontecimento": "Sequência de GTA VI Chaos em GTA VI com preparação e reação integradas.",
+  "climax": "[STATUS: VERIFICADO] Clímax em t=758.0s — Ruptura de energia e acontecimento principal da cena.",
+  "reacao_conclusao": "Resolução em t=772.0s após clímax de energia em t=758.0s. Conclusão com fala de reação: \"We lost our landing gear.\".",
+  "transcricao_completa": "Okay, we're on the runway. | Go! | Pull up! | Okay, we're off the ground. | We have no wheels on our plane, by the way. | We lost our landing gear.",
+  "hook_sugerido": "'OKAY, WE'RE ON THE RUNWAY.'",
+  "justificativa_selecao": "Intensidade Visual 92.0/100, Sonora 90.0/100, Surpresa 85.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 89.3/100, Sem Contexto 90.0/100. Motivo: Combinação de explosões visuais com movimentação caótica em alta velocidade.",
+  "score_editorial": 90.6,
+  "retencao_audiencia": {
+    "tipo": "potencial_estimado",
+    "retencao_real_disponivel": false,
+    "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+    "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+    "score_potencial_retencao": 92.0,
+    "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+    "indicadores_estimados": {
+      "picos_audio_reacao": 90.0,
+      "mudancas_visuais_bruscas": 92.0,
+      "acontecimento_inesperado": 85.0,
+      "clareza_contexto": 90.0,
+      "ritmo_sem_zonas_mortas": 100.0
+    }
+  },
+  "classificacao_explicavel_8_criterios": {
+    "potencial_retencao": 92.0,
+    "forca_gancho_inicial": 92.9,
+    "intensidade_acontecimento": 91.0,
+    "clareza_contexto": 90.0,
+    "qualidade_climax": 87.0,
+    "forca_reacao_conclusao": 100.0,
+    "independencia_narrativa": 90.0,
+    "qualidade_audiovisual": 95.0
+  },
+  "orientacao_edicao": {
+    "layout": "SPLIT_OR_PIP_9_16",
+    "safe_zone_bottom_px": 380,
+    "target_lufs": -16.0,
+    "unsharp_filter": "3:3:0.5"
+  },
+  "elementos_audio_preservar": [
+    "Voz do streamer limpa de ruídos",
+    "Efeito sonoro do impacto / explosão",
+    "Reação vocal espontânea"
+  ],
+  "faixas_duracao": {
+    "15_20s": "749.0s a 767.0s (18.0s) — Corte dinâmico ultrarrápido para Reels",
+    "20_30s": "745.5s a 770.5s (25.0s) — Recomendado GG NO CHAT — Retenção Ouro",
+    "30_45s": "739.0s a 777.0s (38.0s) — Narrativa estendida com contexto completo",
+    "45_60s": "732.0s a 784.0s (52.0s) — Apenas se houver diálogo crucial"
+  }
+}

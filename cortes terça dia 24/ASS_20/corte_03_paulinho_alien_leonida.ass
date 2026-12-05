@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.50,TikTokYellow,,0,0,0,,UM ELEVADOR NO PORÃO?!
+Dialogue: 0,0:00:19.44,0:00:21.78,TikTokWhite,,0,0,0,,PARECE O MOUNT CHILIAD!
+Dialogue: 0,0:00:21.82,0:00:23.61,TikTokYellow,,0,0,0,,UM ESPELHO QUEBRADO!
+Dialogue: 0,0:00:23.67,0:00:25.50,TikTokWhite,,0,0,0,,GENTE, ISSO É O MOUNT CHILIAD!
+Dialogue: 0,0:00:26.57,0:00:28.50,TikTokYellow,,0,0,0,,ESPERA AÍ, OLHA LÁ!
+Dialogue: 0,0:00:33.50,0:00:35.50,TikTokWhite,,0,0,0,,ISSO É O MOUNT CHILIAD!
+Dialogue: 0,0:00:40.97,0:00:43.50,TikTokYellow,,0,0,0,,NOVO MISTÉRIO DO GTA 6!

@@ -1,0 +1,5682 @@
+{
+  "audio_presente": true,
+  "media_rms": 0.1137,
+  "total_eventos_sonoros": 12,
+  "eventos_sonoros": [
+    {
+      "timestamp_inicio": 5.35,
+      "timestamp_fim": 6.55,
+      "tipo_evento": "loud_burst",
+      "descricao": "Aumento brusco de intensidade sonora (explosão, impacto ou tiro)",
+      "evidencia_observada": "Pico de energia RMS com boost de 4.2x relativo à linha de base local.",
+      "confianca": 0.82
+    },
+    {
+      "timestamp_inicio": 5.6,
+      "timestamp_fim": 6.8,
+      "tipo_evento": "loud_burst",
+      "descricao": "Aumento brusco de intensidade sonora (explosão, impacto ou tiro)",
+      "evidencia_observada": "Pico de energia RMS com boost de 4.2x relativo à linha de base local.",
+      "confianca": 0.82
+    },
+    {
+      "timestamp_inicio": 15.35,
+      "timestamp_fim": 16.55,
+      "tipo_evento": "scream_or_shout",
+      "descricao": "Grito, risada alta ou reação vocal expressiva do streamer",
+      "evidencia_observada": "Elevação de 2.7x acima da média e centroide espectral vocal agudo (2390 Hz).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 15.6,
+      "timestamp_fim": 16.8,
+      "tipo_evento": "scream_or_shout",
+      "descricao": "Grito, risada alta ou reação vocal expressiva do streamer",
+      "evidencia_observada": "Elevação de 3.7x acima da média e centroide espectral vocal agudo (1858 Hz).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 15.85,
+      "timestamp_fim": 17.05,
+      "tipo_evento": "loud_burst",
+      "descricao": "Aumento brusco de intensidade sonora (explosão, impacto ou tiro)",
+      "evidencia_observada": "Pico de energia RMS com boost de 2.8x relativo à linha de base local.",
+      "confianca": 0.82
+    },
+    {
+      "timestamp_inicio": 40.6,
+      "timestamp_fim": 41.8,
+      "tipo_evento": "scream_or_shout",
+      "descricao": "Grito, risada alta ou reação vocal expressiva do streamer",
+      "evidencia_observada": "Elevação de 2.2x acima da média e centroide espectral vocal agudo (2196 Hz).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 74.35,
+      "timestamp_fim": 75.55,
+      "tipo_evento": "loud_burst",
+      "descricao": "Aumento brusco de intensidade sonora (explosão, impacto ou tiro)",
+      "evidencia_observada": "Pico de energia RMS com boost de 2.8x relativo à linha de base local.",
+      "confianca": 0.82
+    },
+    {
+      "timestamp_inicio": 74.6,
+      "timestamp_fim": 75.8,
+      "tipo_evento": "loud_burst",
+      "descricao": "Aumento brusco de intensidade sonora (explosão, impacto ou tiro)",
+      "evidencia_observada": "Pico de energia RMS com boost de 4.0x relativo à linha de base local.",
+      "confianca": 0.82
+    },
+    {
+      "timestamp_inicio": 74.85,
+      "timestamp_fim": 76.05,
+      "tipo_evento": "loud_burst",
+      "descricao": "Aumento brusco de intensidade sonora (explosão, impacto ou tiro)",
+      "evidencia_observada": "Pico de energia RMS com boost de 2.4x relativo à linha de base local.",
+      "confianca": 0.82
+    },
+    {
+      "timestamp_inicio": 70.5,
+      "timestamp_fim": 71.0,
+      "tipo_evento": "pausa_ou_silencio",
+      "descricao": "Pausa natural na fala ou silêncio na trilha sonora (ponto ideal de transição)",
+      "evidencia_observada": "Energia RMS abaixo de 15% da média de áudio da cena (0.5s).",
+      "confianca": 0.9
+    },
+    {
+      "timestamp_inicio": 73.5,
+      "timestamp_fim": 74.25,
+      "tipo_evento": "pausa_ou_silencio",
+      "descricao": "Pausa natural na fala ou silêncio na trilha sonora (ponto ideal de transição)",
+      "evidencia_observada": "Energia RMS abaixo de 15% da média de áudio da cena (0.8s).",
+      "confianca": 0.9
+    },
+    {
+      "timestamp_inicio": 75.75,
+      "timestamp_fim": 77.0,
+      "tipo_evento": "pausa_ou_silencio",
+      "descricao": "Pausa natural na fala ou silêncio na trilha sonora (ponto ideal de transição)",
+      "evidencia_observada": "Energia RMS abaixo de 15% da média de áudio da cena (1.2s).",
+      "confianca": 0.9
+    }
+  ],
+  "silence_points": [
+    28.5,
+    29.75,
+    30.75,
+    70.5,
+    70.75,
+    71.0,
+    72.0,
+    73.5,
+    73.75,
+    74.0,
+    74.25,
+    75.75,
+    76.0,
+    76.25,
+    76.5,
+    76.75,
+    77.0
+  ],
+  "falas_sincronizadas": [
+    {
+      "timestamp_inicio": 0.0,
+      "timestamp_fim": 3.14,
+      "texto": "Mumentos mais inusitados dos estrimes no GTA 6.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Mumentos",
+          "start": 0.0,
+          "end": 0.46,
+          "probability": 0.46
+        },
+        {
+          "word": "mais",
+          "start": 0.46,
+          "end": 0.74,
+          "probability": 0.87
+        },
+        {
+          "word": "inusitados",
+          "start": 0.74,
+          "end": 1.36,
+          "probability": 0.67
+        },
+        {
+          "word": "dos",
+          "start": 1.36,
+          "end": 1.66,
+          "probability": 0.95
+        },
+        {
+          "word": "estrimes",
+          "start": 1.66,
+          "end": 2.1,
+          "probability": 0.48
+        },
+        {
+          "word": "no",
+          "start": 2.1,
+          "end": 2.34,
+          "probability": 0.55
+        },
+        {
+          "word": "GTA",
+          "start": 2.34,
+          "end": 2.62,
+          "probability": 0.65
+        },
+        {
+          "word": "6.",
+          "start": 2.62,
+          "end": 3.14,
+          "probability": 0.31
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 3.26,
+      "timestamp_fim": 4.26,
+      "texto": "Hortem um disco.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Hortem",
+          "start": 3.26,
+          "end": 3.56,
+          "probability": 0.35
+        },
+        {
+          "word": "um",
+          "start": 3.56,
+          "end": 3.76,
+          "probability": 0.87
+        },
+        {
+          "word": "disco.",
+          "start": 3.76,
+          "end": 4.26,
+          "probability": 0.26
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 5.64,
+      "timestamp_fim": 10.14,
+      "texto": "A! Começando pelo alanozóca que decidiu testar a sua obstatira o Bug da geladeira.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "A!",
+          "start": 5.64,
+          "end": 6.08,
+          "probability": 0.2
+        },
+        {
+          "word": "Começando",
+          "start": 6.38,
+          "end": 6.78,
+          "probability": 0.7
+        },
+        {
+          "word": "pelo",
+          "start": 6.78,
+          "end": 7.06,
+          "probability": 0.91
+        },
+        {
+          "word": "alanozóca",
+          "start": 7.06,
+          "end": 7.66,
+          "probability": 0.43
+        },
+        {
+          "word": "que",
+          "start": 7.66,
+          "end": 7.8,
+          "probability": 0.75
+        },
+        {
+          "word": "decidiu",
+          "start": 7.8,
+          "end": 8.08,
+          "probability": 0.87
+        },
+        {
+          "word": "testar",
+          "start": 8.08,
+          "end": 8.5,
+          "probability": 0.91
+        },
+        {
+          "word": "a",
+          "start": 8.5,
+          "end": 8.58,
+          "probability": 0.5
+        },
+        {
+          "word": "sua",
+          "start": 8.58,
+          "end": 8.68,
+          "probability": 0.2
+        },
+        {
+          "word": "obstatira",
+          "start": 8.68,
+          "end": 9.12,
+          "probability": 0.38
+        },
+        {
+          "word": "o",
+          "start": 9.12,
+          "end": 9.36,
+          "probability": 0.54
+        },
+        {
+          "word": "Bug",
+          "start": 9.36,
+          "end": 9.48,
+          "probability": 0.24
+        },
+        {
+          "word": "da",
+          "start": 9.48,
+          "end": 9.68,
+          "probability": 0.72
+        },
+        {
+          "word": "geladeira.",
+          "start": 9.68,
+          "end": 10.14,
+          "probability": 0.76
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 10.2,
+      "timestamp_fim": 11.84,
+      "texto": "E o mais engraçado foi a reação dele.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "E",
+          "start": 10.2,
+          "end": 10.26,
+          "probability": 0.42
+        },
+        {
+          "word": "o",
+          "start": 10.26,
+          "end": 10.32,
+          "probability": 0.98
+        },
+        {
+          "word": "mais",
+          "start": 10.32,
+          "end": 10.44,
+          "probability": 0.86
+        },
+        {
+          "word": "engraçado",
+          "start": 10.44,
+          "end": 10.82,
+          "probability": 0.75
+        },
+        {
+          "word": "foi",
+          "start": 10.82,
+          "end": 11.04,
+          "probability": 0.99
+        },
+        {
+          "word": "a",
+          "start": 11.04,
+          "end": 11.4,
+          "probability": 0.99
+        },
+        {
+          "word": "reação",
+          "start": 11.4,
+          "end": 11.48,
+          "probability": 0.95
+        },
+        {
+          "word": "dele.",
+          "start": 11.48,
+          "end": 11.84,
+          "probability": 0.92
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 11.88,
+      "timestamp_fim": 15.0,
+      "texto": "Ah, tinha o momento da verdade para ver se eles corrigiram a geladeira, mano.",
+      "buzz_score": 0.35,
+      "palavras": [
+        {
+          "word": "Ah,",
+          "start": 11.88,
+          "end": 12.04,
+          "probability": 0.26
+        },
+        {
+          "word": "tinha",
+          "start": 12.04,
+          "end": 12.22,
+          "probability": 0.43
+        },
+        {
+          "word": "o",
+          "start": 12.22,
+          "end": 12.3,
+          "probability": 0.46
+        },
+        {
+          "word": "momento",
+          "start": 12.3,
+          "end": 12.52,
+          "probability": 0.78
+        },
+        {
+          "word": "da",
+          "start": 12.52,
+          "end": 12.76,
+          "probability": 0.86
+        },
+        {
+          "word": "verdade",
+          "start": 12.76,
+          "end": 12.9,
+          "probability": 0.95
+        },
+        {
+          "word": "para",
+          "start": 12.9,
+          "end": 13.08,
+          "probability": 0.55
+        },
+        {
+          "word": "ver",
+          "start": 13.08,
+          "end": 13.22,
+          "probability": 0.94
+        },
+        {
+          "word": "se",
+          "start": 13.22,
+          "end": 13.3,
+          "probability": 0.93
+        },
+        {
+          "word": "eles",
+          "start": 13.3,
+          "end": 13.46,
+          "probability": 0.99
+        },
+        {
+          "word": "corrigiram",
+          "start": 13.46,
+          "end": 13.94,
+          "probability": 0.84
+        },
+        {
+          "word": "a",
+          "start": 13.94,
+          "end": 14.2,
+          "probability": 0.82
+        },
+        {
+          "word": "geladeira,",
+          "start": 14.2,
+          "end": 14.62,
+          "probability": 1.0
+        },
+        {
+          "word": "mano.",
+          "start": 15.0,
+          "end": 15.0,
+          "probability": 0.33
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 16.73,
+      "timestamp_fim": 19.53,
+      "texto": "Já o coche que encontrou primeiro Bug e do GTA 6.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Já",
+          "start": 16.73,
+          "end": 16.87,
+          "probability": 0.74
+        },
+        {
+          "word": "o",
+          "start": 16.87,
+          "end": 17.15,
+          "probability": 0.58
+        },
+        {
+          "word": "coche",
+          "start": 17.15,
+          "end": 17.29,
+          "probability": 0.18
+        },
+        {
+          "word": "que",
+          "start": 17.29,
+          "end": 17.51,
+          "probability": 0.93
+        },
+        {
+          "word": "encontrou",
+          "start": 17.51,
+          "end": 17.73,
+          "probability": 0.67
+        },
+        {
+          "word": "primeiro",
+          "start": 17.73,
+          "end": 18.17,
+          "probability": 0.68
+        },
+        {
+          "word": "Bug",
+          "start": 18.17,
+          "end": 18.63,
+          "probability": 0.86
+        },
+        {
+          "word": "e",
+          "start": 18.63,
+          "end": 18.83,
+          "probability": 0.23
+        },
+        {
+          "word": "do",
+          "start": 18.83,
+          "end": 18.87,
+          "probability": 0.71
+        },
+        {
+          "word": "GTA",
+          "start": 18.87,
+          "end": 19.21,
+          "probability": 0.99
+        },
+        {
+          "word": "6.",
+          "start": 19.21,
+          "end": 19.53,
+          "probability": 0.83
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 19.61,
+      "timestamp_fim": 21.87,
+      "texto": "Quando ele abriu a porta do carro, a travessou a NPC.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Quando",
+          "start": 19.61,
+          "end": 19.73,
+          "probability": 0.93
+        },
+        {
+          "word": "ele",
+          "start": 19.73,
+          "end": 19.95,
+          "probability": 0.73
+        },
+        {
+          "word": "abriu",
+          "start": 19.95,
+          "end": 20.05,
+          "probability": 0.86
+        },
+        {
+          "word": "a",
+          "start": 20.05,
+          "end": 20.31,
+          "probability": 0.91
+        },
+        {
+          "word": "porta",
+          "start": 20.31,
+          "end": 20.35,
+          "probability": 0.94
+        },
+        {
+          "word": "do",
+          "start": 20.35,
+          "end": 20.59,
+          "probability": 0.97
+        },
+        {
+          "word": "carro,",
+          "start": 20.59,
+          "end": 20.79,
+          "probability": 0.98
+        },
+        {
+          "word": "a",
+          "start": 21.01,
+          "end": 21.01,
+          "probability": 0.5
+        },
+        {
+          "word": "travessou",
+          "start": 21.01,
+          "end": 21.45,
+          "probability": 0.67
+        },
+        {
+          "word": "a",
+          "start": 21.45,
+          "end": 21.55,
+          "probability": 0.63
+        },
+        {
+          "word": "NPC.",
+          "start": 21.55,
+          "end": 21.87,
+          "probability": 0.94
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 21.93,
+      "timestamp_fim": 25.07,
+      "texto": "E estrime do aqui o dever, é uma fora de uma NPC velha.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "E",
+          "start": 21.93,
+          "end": 22.15,
+          "probability": 0.22
+        },
+        {
+          "word": "estrime",
+          "start": 22.15,
+          "end": 22.39,
+          "probability": 0.66
+        },
+        {
+          "word": "do",
+          "start": 22.39,
+          "end": 22.59,
+          "probability": 0.58
+        },
+        {
+          "word": "aqui",
+          "start": 22.59,
+          "end": 22.81,
+          "probability": 0.13
+        },
+        {
+          "word": "o",
+          "start": 22.81,
+          "end": 23.13,
+          "probability": 0.56
+        },
+        {
+          "word": "dever,",
+          "start": 23.13,
+          "end": 23.29,
+          "probability": 0.2
+        },
+        {
+          "word": "é",
+          "start": 23.41,
+          "end": 23.51,
+          "probability": 0.39
+        },
+        {
+          "word": "uma",
+          "start": 23.51,
+          "end": 23.67,
+          "probability": 0.14
+        },
+        {
+          "word": "fora",
+          "start": 23.67,
+          "end": 23.91,
+          "probability": 0.64
+        },
+        {
+          "word": "de",
+          "start": 23.91,
+          "end": 24.11,
+          "probability": 0.98
+        },
+        {
+          "word": "uma",
+          "start": 24.11,
+          "end": 24.23,
+          "probability": 0.99
+        },
+        {
+          "word": "NPC",
+          "start": 24.23,
+          "end": 24.53,
+          "probability": 0.99
+        },
+        {
+          "word": "velha.",
+          "start": 24.53,
+          "end": 25.07,
+          "probability": 0.9
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 25.39,
+      "timestamp_fim": 27.43,
+      "texto": "Asveia! Dá pra você passar até só vozou um bado ser.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Asveia!",
+          "start": 25.39,
+          "end": 25.83,
+          "probability": 0.38
+        },
+        {
+          "word": "Dá",
+          "start": 25.89,
+          "end": 26.07,
+          "probability": 0.72
+        },
+        {
+          "word": "pra",
+          "start": 26.07,
+          "end": 26.13,
+          "probability": 0.39
+        },
+        {
+          "word": "você",
+          "start": 26.13,
+          "end": 26.17,
+          "probability": 0.24
+        },
+        {
+          "word": "passar",
+          "start": 26.17,
+          "end": 26.41,
+          "probability": 0.22
+        },
+        {
+          "word": "até",
+          "start": 26.41,
+          "end": 26.59,
+          "probability": 0.82
+        },
+        {
+          "word": "só",
+          "start": 26.59,
+          "end": 26.75,
+          "probability": 0.49
+        },
+        {
+          "word": "vozou",
+          "start": 26.75,
+          "end": 26.95,
+          "probability": 0.37
+        },
+        {
+          "word": "um",
+          "start": 26.95,
+          "end": 27.07,
+          "probability": 0.7
+        },
+        {
+          "word": "bado",
+          "start": 27.07,
+          "end": 27.19,
+          "probability": 0.73
+        },
+        {
+          "word": "ser.",
+          "start": 27.19,
+          "end": 27.43,
+          "probability": 0.43
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 27.43,
+      "timestamp_fim": 28.45,
+      "texto": "E estrime!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "E",
+          "start": 27.43,
+          "end": 27.79,
+          "probability": 0.02
+        },
+        {
+          "word": "estrime!",
+          "start": 27.79,
+          "end": 28.45,
+          "probability": 0.0
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 30.81,
+      "timestamp_fim": 32.91,
+      "texto": "Mano, eu espandei a velha.",
+      "buzz_score": 0.35,
+      "palavras": [
+        {
+          "word": "Mano,",
+          "start": 30.81,
+          "end": 31.33,
+          "probability": 0.46
+        },
+        {
+          "word": "eu",
+          "start": 31.45,
+          "end": 31.63,
+          "probability": 0.92
+        },
+        {
+          "word": "espandei",
+          "start": 31.63,
+          "end": 32.21,
+          "probability": 0.57
+        },
+        {
+          "word": "a",
+          "start": 32.21,
+          "end": 32.57,
+          "probability": 0.82
+        },
+        {
+          "word": "velha.",
+          "start": 32.57,
+          "end": 32.91,
+          "probability": 0.53
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 33.13,
+      "timestamp_fim": 34.71,
+      "texto": "Simplesmente um evento ali atólico.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Simplesmente",
+          "start": 33.13,
+          "end": 33.65,
+          "probability": 0.68
+        },
+        {
+          "word": "um",
+          "start": 33.65,
+          "end": 33.83,
+          "probability": 0.62
+        },
+        {
+          "word": "evento",
+          "start": 33.83,
+          "end": 34.05,
+          "probability": 0.91
+        },
+        {
+          "word": "ali",
+          "start": 34.05,
+          "end": 34.31,
+          "probability": 0.38
+        },
+        {
+          "word": "atólico.",
+          "start": 34.31,
+          "end": 34.71,
+          "probability": 0.59
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 34.71,
+      "timestamp_fim": 37.19,
+      "texto": "Quanto isso, o Bistecuane esperava o GTA 6 abriu.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Quanto",
+          "start": 34.71,
+          "end": 34.99,
+          "probability": 0.5
+        },
+        {
+          "word": "isso,",
+          "start": 34.99,
+          "end": 35.23,
+          "probability": 0.99
+        },
+        {
+          "word": "o",
+          "start": 35.55,
+          "end": 35.55,
+          "probability": 0.24
+        },
+        {
+          "word": "Bistecuane",
+          "start": 35.55,
+          "end": 35.83,
+          "probability": 0.29
+        },
+        {
+          "word": "esperava",
+          "start": 35.83,
+          "end": 36.23,
+          "probability": 0.7
+        },
+        {
+          "word": "o",
+          "start": 36.23,
+          "end": 36.55,
+          "probability": 0.18
+        },
+        {
+          "word": "GTA",
+          "start": 36.55,
+          "end": 36.63,
+          "probability": 0.13
+        },
+        {
+          "word": "6",
+          "start": 36.63,
+          "end": 36.93,
+          "probability": 0.59
+        },
+        {
+          "word": "abriu.",
+          "start": 36.93,
+          "end": 37.19,
+          "probability": 0.26
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 37.19,
+      "timestamp_fim": 38.63,
+      "texto": "Só que eles esqueceu de um detalhe.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Só",
+          "start": 37.19,
+          "end": 37.33,
+          "probability": 0.14
+        },
+        {
+          "word": "que",
+          "start": 37.33,
+          "end": 37.43,
+          "probability": 0.35
+        },
+        {
+          "word": "eles",
+          "start": 37.43,
+          "end": 37.53,
+          "probability": 0.21
+        },
+        {
+          "word": "esqueceu",
+          "start": 37.53,
+          "end": 37.83,
+          "probability": 0.72
+        },
+        {
+          "word": "de",
+          "start": 37.83,
+          "end": 38.01,
+          "probability": 0.99
+        },
+        {
+          "word": "um",
+          "start": 38.01,
+          "end": 38.11,
+          "probability": 0.98
+        },
+        {
+          "word": "detalhe.",
+          "start": 38.11,
+          "end": 38.63,
+          "probability": 0.97
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 38.87,
+      "timestamp_fim": 39.71,
+      "texto": "Comprar o jogo.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Comprar",
+          "start": 38.87,
+          "end": 39.19,
+          "probability": 0.6
+        },
+        {
+          "word": "o",
+          "start": 39.19,
+          "end": 39.35,
+          "probability": 0.57
+        },
+        {
+          "word": "jogo.",
+          "start": 39.35,
+          "end": 39.71,
+          "probability": 0.86
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 39.79,
+      "timestamp_fim": 43.29,
+      "texto": "3, 2, 1, 2, 1!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "3,",
+          "start": 39.79,
+          "end": 40.31,
+          "probability": 0.06
+        },
+        {
+          "word": "2,",
+          "start": 40.65,
+          "end": 41.49,
+          "probability": 0.87
+        },
+        {
+          "word": "1,",
+          "start": 41.99,
+          "end": 42.25,
+          "probability": 0.26
+        },
+        {
+          "word": "2,",
+          "start": 42.25,
+          "end": 42.45,
+          "probability": 0.12
+        },
+        {
+          "word": "1!",
+          "start": 42.45,
+          "end": 43.29,
+          "probability": 0.61
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 44.68,
+      "timestamp_fim": 46.8,
+      "texto": "E no coprejo, o futeio.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "E",
+          "start": 44.68,
+          "end": 44.94,
+          "probability": 0.29
+        },
+        {
+          "word": "no",
+          "start": 44.94,
+          "end": 45.86,
+          "probability": 0.22
+        },
+        {
+          "word": "coprejo,",
+          "start": 45.86,
+          "end": 46.38,
+          "probability": 0.32
+        },
+        {
+          "word": "o",
+          "start": 46.48,
+          "end": 46.62,
+          "probability": 0.24
+        },
+        {
+          "word": "futeio.",
+          "start": 46.62,
+          "end": 46.8,
+          "probability": 0.39
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 46.84,
+      "timestamp_fim": 47.88,
+      "texto": "Vou ter que baixar o jogo.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Vou",
+          "start": 46.84,
+          "end": 46.98,
+          "probability": 0.6
+        },
+        {
+          "word": "ter",
+          "start": 46.98,
+          "end": 47.1,
+          "probability": 0.78
+        },
+        {
+          "word": "que",
+          "start": 47.1,
+          "end": 47.24,
+          "probability": 0.99
+        },
+        {
+          "word": "baixar",
+          "start": 47.24,
+          "end": 47.5,
+          "probability": 0.95
+        },
+        {
+          "word": "o",
+          "start": 47.5,
+          "end": 47.68,
+          "probability": 0.98
+        },
+        {
+          "word": "jogo.",
+          "start": 47.68,
+          "end": 47.88,
+          "probability": 1.0
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 48.04,
+      "timestamp_fim": 50.08,
+      "texto": "A polinha logo foi assaltado por NPC.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "A",
+          "start": 48.04,
+          "end": 48.2,
+          "probability": 0.04
+        },
+        {
+          "word": "polinha",
+          "start": 48.2,
+          "end": 48.36,
+          "probability": 0.41
+        },
+        {
+          "word": "logo",
+          "start": 48.36,
+          "end": 48.68,
+          "probability": 0.36
+        },
+        {
+          "word": "foi",
+          "start": 48.68,
+          "end": 48.86,
+          "probability": 0.85
+        },
+        {
+          "word": "assaltado",
+          "start": 48.86,
+          "end": 49.42,
+          "probability": 0.91
+        },
+        {
+          "word": "por",
+          "start": 49.42,
+          "end": 49.64,
+          "probability": 0.95
+        },
+        {
+          "word": "NPC.",
+          "start": 49.64,
+          "end": 50.08,
+          "probability": 0.67
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 50.14,
+      "timestamp_fim": 52.28,
+      "texto": "Só que a reação dele todo mundo já esperava.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Só",
+          "start": 50.14,
+          "end": 50.28,
+          "probability": 0.58
+        },
+        {
+          "word": "que",
+          "start": 50.28,
+          "end": 50.4,
+          "probability": 0.93
+        },
+        {
+          "word": "a",
+          "start": 50.4,
+          "end": 50.5,
+          "probability": 0.94
+        },
+        {
+          "word": "reação",
+          "start": 50.5,
+          "end": 50.76,
+          "probability": 0.94
+        },
+        {
+          "word": "dele",
+          "start": 50.76,
+          "end": 51.18,
+          "probability": 0.99
+        },
+        {
+          "word": "todo",
+          "start": 51.18,
+          "end": 51.44,
+          "probability": 0.82
+        },
+        {
+          "word": "mundo",
+          "start": 51.44,
+          "end": 51.64,
+          "probability": 0.99
+        },
+        {
+          "word": "já",
+          "start": 51.64,
+          "end": 51.8,
+          "probability": 0.97
+        },
+        {
+          "word": "esperava.",
+          "start": 51.8,
+          "end": 52.28,
+          "probability": 0.98
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 52.9,
+      "timestamp_fim": 53.6,
+      "texto": "Ai, ai.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Ai,",
+          "start": 52.9,
+          "end": 52.9,
+          "probability": 0.12
+        },
+        {
+          "word": "ai.",
+          "start": 52.9,
+          "end": 53.6,
+          "probability": 0.8
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 56.92,
+      "timestamp_fim": 57.36,
+      "texto": "O que?",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 56.92,
+          "end": 57.36,
+          "probability": 0.06
+        },
+        {
+          "word": "que?",
+          "start": 57.36,
+          "end": 57.36,
+          "probability": 0.33
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 58.9,
+      "timestamp_fim": 61.84,
+      "texto": "O gabim contra um evento ali atólico, que um avião caiman.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 58.9,
+          "end": 59.06,
+          "probability": 0.26
+        },
+        {
+          "word": "gabim",
+          "start": 59.06,
+          "end": 59.4,
+          "probability": 0.21
+        },
+        {
+          "word": "contra",
+          "start": 59.4,
+          "end": 59.66,
+          "probability": 0.36
+        },
+        {
+          "word": "um",
+          "start": 59.66,
+          "end": 59.82,
+          "probability": 0.7
+        },
+        {
+          "word": "evento",
+          "start": 59.82,
+          "end": 60.02,
+          "probability": 0.85
+        },
+        {
+          "word": "ali",
+          "start": 60.02,
+          "end": 60.36,
+          "probability": 0.32
+        },
+        {
+          "word": "atólico,",
+          "start": 60.36,
+          "end": 60.62,
+          "probability": 0.33
+        },
+        {
+          "word": "que",
+          "start": 60.62,
+          "end": 60.84,
+          "probability": 0.44
+        },
+        {
+          "word": "um",
+          "start": 60.84,
+          "end": 60.98,
+          "probability": 0.74
+        },
+        {
+          "word": "avião",
+          "start": 60.98,
+          "end": 61.38,
+          "probability": 0.92
+        },
+        {
+          "word": "caiman.",
+          "start": 61.38,
+          "end": 61.84,
+          "probability": 0.38
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 61.96,
+      "timestamp_fim": 64.56,
+      "texto": "O extremelo do arte descobriu um bug.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 61.96,
+          "end": 62.18,
+          "probability": 0.15
+        },
+        {
+          "word": "extremelo",
+          "start": 62.18,
+          "end": 63.26,
+          "probability": 0.26
+        },
+        {
+          "word": "do",
+          "start": 63.26,
+          "end": 63.54,
+          "probability": 0.37
+        },
+        {
+          "word": "arte",
+          "start": 63.54,
+          "end": 63.76,
+          "probability": 0.38
+        },
+        {
+          "word": "descobriu",
+          "start": 63.76,
+          "end": 64.18,
+          "probability": 0.71
+        },
+        {
+          "word": "um",
+          "start": 64.18,
+          "end": 64.32,
+          "probability": 0.88
+        },
+        {
+          "word": "bug.",
+          "start": 64.32,
+          "end": 64.56,
+          "probability": 0.55
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 64.7,
+      "timestamp_fim": 66.48,
+      "texto": "Você pode atirar no Pinou do carro e ele capólico.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Você",
+          "start": 64.7,
+          "end": 64.94,
+          "probability": 0.28
+        },
+        {
+          "word": "pode",
+          "start": 64.94,
+          "end": 65.16,
+          "probability": 0.87
+        },
+        {
+          "word": "atirar",
+          "start": 65.16,
+          "end": 65.52,
+          "probability": 0.6
+        },
+        {
+          "word": "no",
+          "start": 65.52,
+          "end": 65.66,
+          "probability": 0.97
+        },
+        {
+          "word": "Pinou",
+          "start": 65.66,
+          "end": 65.8,
+          "probability": 0.29
+        },
+        {
+          "word": "do",
+          "start": 65.8,
+          "end": 65.96,
+          "probability": 0.88
+        },
+        {
+          "word": "carro",
+          "start": 65.96,
+          "end": 66.12,
+          "probability": 0.18
+        },
+        {
+          "word": "e",
+          "start": 66.12,
+          "end": 66.22,
+          "probability": 0.45
+        },
+        {
+          "word": "ele",
+          "start": 66.22,
+          "end": 66.28,
+          "probability": 0.78
+        },
+        {
+          "word": "capólico.",
+          "start": 66.28,
+          "end": 66.48,
+          "probability": 0.65
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 66.48,
+      "timestamp_fim": 69.34,
+      "texto": "O Bistecuane contra um mendigo na rua e ele só o que ele faz.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 66.48,
+          "end": 66.74,
+          "probability": 0.26
+        },
+        {
+          "word": "Bistecuane",
+          "start": 66.74,
+          "end": 67.22,
+          "probability": 0.2
+        },
+        {
+          "word": "contra",
+          "start": 67.22,
+          "end": 67.56,
+          "probability": 0.64
+        },
+        {
+          "word": "um",
+          "start": 67.56,
+          "end": 67.66,
+          "probability": 0.9
+        },
+        {
+          "word": "mendigo",
+          "start": 67.66,
+          "end": 67.98,
+          "probability": 0.77
+        },
+        {
+          "word": "na",
+          "start": 67.98,
+          "end": 68.3,
+          "probability": 0.49
+        },
+        {
+          "word": "rua",
+          "start": 68.3,
+          "end": 68.44,
+          "probability": 0.83
+        },
+        {
+          "word": "e",
+          "start": 68.44,
+          "end": 68.52,
+          "probability": 0.53
+        },
+        {
+          "word": "ele",
+          "start": 68.52,
+          "end": 68.68,
+          "probability": 0.56
+        },
+        {
+          "word": "só",
+          "start": 68.68,
+          "end": 68.82,
+          "probability": 0.62
+        },
+        {
+          "word": "o",
+          "start": 68.82,
+          "end": 68.96,
+          "probability": 0.34
+        },
+        {
+          "word": "que",
+          "start": 68.96,
+          "end": 68.98,
+          "probability": 0.89
+        },
+        {
+          "word": "ele",
+          "start": 68.98,
+          "end": 69.08,
+          "probability": 0.99
+        },
+        {
+          "word": "faz.",
+          "start": 69.08,
+          "end": 69.34,
+          "probability": 0.82
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 69.44,
+      "timestamp_fim": 70.22,
+      "texto": "O mendigo é me diga me diga.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 69.44,
+          "end": 69.52,
+          "probability": 0.31
+        },
+        {
+          "word": "mendigo",
+          "start": 69.52,
+          "end": 69.76,
+          "probability": 0.94
+        },
+        {
+          "word": "é",
+          "start": 69.76,
+          "end": 69.88,
+          "probability": 0.28
+        },
+        {
+          "word": "me",
+          "start": 69.88,
+          "end": 69.98,
+          "probability": 0.45
+        },
+        {
+          "word": "diga",
+          "start": 69.98,
+          "end": 70.04,
+          "probability": 0.7
+        },
+        {
+          "word": "me",
+          "start": 70.04,
+          "end": 70.04,
+          "probability": 0.19
+        },
+        {
+          "word": "diga.",
+          "start": 70.04,
+          "end": 70.22,
+          "probability": 0.81
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 71.38,
+      "timestamp_fim": 71.82,
+      "texto": "Nossa.",
+      "buzz_score": 0.35,
+      "palavras": [
+        {
+          "word": "Nossa.",
+          "start": 71.38,
+          "end": 71.82,
+          "probability": 0.42
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 72.34,
+      "timestamp_fim": 73.14,
+      "texto": "Ó, se me um digo.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Ó,",
+          "start": 72.34,
+          "end": 72.58,
+          "probability": 0.48
+        },
+        {
+          "word": "se",
+          "start": 72.58,
+          "end": 72.72,
+          "probability": 0.23
+        },
+        {
+          "word": "me",
+          "start": 72.72,
+          "end": 72.82,
+          "probability": 0.21
+        },
+        {
+          "word": "um",
+          "start": 72.82,
+          "end": 72.9,
+          "probability": 0.2
+        },
+        {
+          "word": "digo.",
+          "start": 72.9,
+          "end": 73.14,
+          "probability": 0.53
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 77.2,
+      "timestamp_fim": 78.38,
+      "texto": "Que delícia, mano.",
+      "buzz_score": 0.35,
+      "palavras": [
+        {
+          "word": "Que",
+          "start": 77.2,
+          "end": 77.44,
+          "probability": 0.58
+        },
+        {
+          "word": "delícia,",
+          "start": 77.44,
+          "end": 78.08,
+          "probability": 0.94
+        },
+        {
+          "word": "mano.",
+          "start": 78.38,
+          "end": 78.38,
+          "probability": 0.31
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 78.42,
+      "timestamp_fim": 80.72,
+      "texto": "Bebe um gringo que roubou um avião para ver o que acontece.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Bebe",
+          "start": 78.42,
+          "end": 78.68,
+          "probability": 0.29
+        },
+        {
+          "word": "um",
+          "start": 78.68,
+          "end": 78.8,
+          "probability": 0.61
+        },
+        {
+          "word": "gringo",
+          "start": 78.8,
+          "end": 79.02,
+          "probability": 0.9
+        },
+        {
+          "word": "que",
+          "start": 79.02,
+          "end": 79.18,
+          "probability": 0.79
+        },
+        {
+          "word": "roubou",
+          "start": 79.18,
+          "end": 79.5,
+          "probability": 0.81
+        },
+        {
+          "word": "um",
+          "start": 79.5,
+          "end": 79.84,
+          "probability": 0.56
+        },
+        {
+          "word": "avião",
+          "start": 79.84,
+          "end": 79.84,
+          "probability": 1.0
+        },
+        {
+          "word": "para",
+          "start": 79.84,
+          "end": 80.06,
+          "probability": 0.29
+        },
+        {
+          "word": "ver",
+          "start": 80.06,
+          "end": 80.18,
+          "probability": 0.77
+        },
+        {
+          "word": "o",
+          "start": 80.18,
+          "end": 80.28,
+          "probability": 0.98
+        },
+        {
+          "word": "que",
+          "start": 80.28,
+          "end": 80.36,
+          "probability": 0.99
+        },
+        {
+          "word": "acontece.",
+          "start": 80.36,
+          "end": 80.72,
+          "probability": 0.85
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 80.72,
+      "timestamp_fim": 83.84,
+      "texto": "Eles me pareciam uma avião escasa de militares atrás dele.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Eles",
+          "start": 80.72,
+          "end": 80.96,
+          "probability": 0.25
+        },
+        {
+          "word": "me",
+          "start": 80.96,
+          "end": 81.1,
+          "probability": 0.16
+        },
+        {
+          "word": "pareciam",
+          "start": 81.1,
+          "end": 81.56,
+          "probability": 0.37
+        },
+        {
+          "word": "uma",
+          "start": 81.56,
+          "end": 81.82,
+          "probability": 0.21
+        },
+        {
+          "word": "avião",
+          "start": 81.82,
+          "end": 82.06,
+          "probability": 0.9
+        },
+        {
+          "word": "escasa",
+          "start": 82.06,
+          "end": 82.56,
+          "probability": 0.29
+        },
+        {
+          "word": "de",
+          "start": 82.56,
+          "end": 82.74,
+          "probability": 0.94
+        },
+        {
+          "word": "militares",
+          "start": 82.74,
+          "end": 83.2,
+          "probability": 0.93
+        },
+        {
+          "word": "atrás",
+          "start": 83.2,
+          "end": 83.5,
+          "probability": 0.9
+        },
+        {
+          "word": "dele.",
+          "start": 83.5,
+          "end": 83.84,
+          "probability": 0.89
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 83.88,
+      "timestamp_fim": 84.92,
+      "texto": "Isso foi sano.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Isso",
+          "start": 83.88,
+          "end": 84.12,
+          "probability": 0.87
+        },
+        {
+          "word": "foi",
+          "start": 84.12,
+          "end": 84.38,
+          "probability": 0.14
+        },
+        {
+          "word": "sano.",
+          "start": 84.38,
+          "end": 84.92,
+          "probability": 0.18
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 85.02,
+      "timestamp_fim": 86.94,
+      "texto": "Só que o melhor clipe de hoje foi do chorúmista.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Só",
+          "start": 85.02,
+          "end": 85.16,
+          "probability": 0.96
+        },
+        {
+          "word": "que",
+          "start": 85.16,
+          "end": 85.26,
+          "probability": 0.17
+        },
+        {
+          "word": "o",
+          "start": 85.26,
+          "end": 85.3,
+          "probability": 0.87
+        },
+        {
+          "word": "melhor",
+          "start": 85.3,
+          "end": 85.48,
+          "probability": 0.96
+        },
+        {
+          "word": "clipe",
+          "start": 85.48,
+          "end": 85.74,
+          "probability": 0.79
+        },
+        {
+          "word": "de",
+          "start": 85.74,
+          "end": 85.96,
+          "probability": 0.95
+        },
+        {
+          "word": "hoje",
+          "start": 85.96,
+          "end": 86.06,
+          "probability": 0.96
+        },
+        {
+          "word": "foi",
+          "start": 86.06,
+          "end": 86.24,
+          "probability": 0.84
+        },
+        {
+          "word": "do",
+          "start": 86.24,
+          "end": 86.4,
+          "probability": 0.92
+        },
+        {
+          "word": "chorúmista.",
+          "start": 86.4,
+          "end": 86.94,
+          "probability": 0.42
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 86.94,
+      "timestamp_fim": 87.72,
+      "texto": "E de mim, ó.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "E",
+          "start": 86.94,
+          "end": 87.08,
+          "probability": 0.11
+        },
+        {
+          "word": "de",
+          "start": 87.08,
+          "end": 87.16,
+          "probability": 0.02
+        },
+        {
+          "word": "mim,",
+          "start": 87.16,
+          "end": 87.44,
+          "probability": 0.14
+        },
+        {
+          "word": "ó.",
+          "start": 87.44,
+          "end": 87.72,
+          "probability": 0.0
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 87.86,
+      "timestamp_fim": 88.54,
+      "texto": "E de mim, ó!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "E",
+          "start": 87.86,
+          "end": 88.02,
+          "probability": 0.05
+        },
+        {
+          "word": "de",
+          "start": 88.02,
+          "end": 88.2,
+          "probability": 0.55
+        },
+        {
+          "word": "mim,",
+          "start": 88.2,
+          "end": 88.4,
+          "probability": 0.91
+        },
+        {
+          "word": "ó!",
+          "start": 88.46,
+          "end": 88.54,
+          "probability": 0.79
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 88.76,
+      "timestamp_fim": 89.16,
+      "texto": "O que é comigo, pai?",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 88.76,
+          "end": 88.76,
+          "probability": 0.02
+        },
+        {
+          "word": "que",
+          "start": 88.76,
+          "end": 88.76,
+          "probability": 0.5
+        },
+        {
+          "word": "é",
+          "start": 88.76,
+          "end": 88.76,
+          "probability": 0.3
+        },
+        {
+          "word": "comigo,",
+          "start": 88.76,
+          "end": 88.86,
+          "probability": 0.37
+        },
+        {
+          "word": "pai?",
+          "start": 89.16,
+          "end": 89.16,
+          "probability": 0.63
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 89.36,
+      "timestamp_fim": 90.74,
+      "texto": "Já eu já faço todo dia.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Já",
+          "start": 89.36,
+          "end": 89.5,
+          "probability": 0.3
+        },
+        {
+          "word": "eu",
+          "start": 89.5,
+          "end": 89.66,
+          "probability": 0.65
+        },
+        {
+          "word": "já",
+          "start": 89.66,
+          "end": 89.86,
+          "probability": 0.97
+        },
+        {
+          "word": "faço",
+          "start": 89.86,
+          "end": 90.06,
+          "probability": 0.9
+        },
+        {
+          "word": "todo",
+          "start": 90.06,
+          "end": 90.28,
+          "probability": 0.2
+        },
+        {
+          "word": "dia.",
+          "start": 90.28,
+          "end": 90.74,
+          "probability": 0.99
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 90.98,
+      "timestamp_fim": 91.74,
+      "texto": "Oi, ai.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Oi,",
+          "start": 90.98,
+          "end": 90.98,
+          "probability": 0.07
+        },
+        {
+          "word": "ai.",
+          "start": 90.98,
+          "end": 91.74,
+          "probability": 0.2
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 91.74,
+      "timestamp_fim": 92.72,
+      "texto": "Isso tá mesmo, pai.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Isso",
+          "start": 91.74,
+          "end": 92.04,
+          "probability": 0.11
+        },
+        {
+          "word": "tá",
+          "start": 92.04,
+          "end": 92.18,
+          "probability": 0.71
+        },
+        {
+          "word": "mesmo,",
+          "start": 92.18,
+          "end": 92.46,
+          "probability": 0.01
+        },
+        {
+          "word": "pai.",
+          "start": 92.72,
+          "end": 92.72,
+          "probability": 0.71
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 93.1,
+      "timestamp_fim": 94.16,
+      "texto": "O que é o que?",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 93.1,
+          "end": 93.5,
+          "probability": 0.09
+        },
+        {
+          "word": "que",
+          "start": 93.5,
+          "end": 93.5,
+          "probability": 0.45
+        },
+        {
+          "word": "é",
+          "start": 93.5,
+          "end": 93.5,
+          "probability": 0.61
+        },
+        {
+          "word": "o",
+          "start": 93.5,
+          "end": 93.52,
+          "probability": 0.23
+        },
+        {
+          "word": "que?",
+          "start": 93.52,
+          "end": 94.16,
+          "probability": 0.43
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 94.46,
+      "timestamp_fim": 95.36,
+      "texto": "O que é o que eu entendi?",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 94.46,
+          "end": 94.86,
+          "probability": 0.06
+        },
+        {
+          "word": "que",
+          "start": 94.86,
+          "end": 94.88,
+          "probability": 0.95
+        },
+        {
+          "word": "é",
+          "start": 94.88,
+          "end": 94.88,
+          "probability": 0.85
+        },
+        {
+          "word": "o",
+          "start": 94.88,
+          "end": 94.88,
+          "probability": 0.87
+        },
+        {
+          "word": "que",
+          "start": 94.88,
+          "end": 94.88,
+          "probability": 0.98
+        },
+        {
+          "word": "eu",
+          "start": 94.88,
+          "end": 94.88,
+          "probability": 0.02
+        },
+        {
+          "word": "entendi?",
+          "start": 94.88,
+          "end": 95.36,
+          "probability": 0.09
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 96.04,
+      "timestamp_fim": 97.22,
+      "texto": "Você é na mão fãs.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Você",
+          "start": 96.04,
+          "end": 96.42,
+          "probability": 0.04
+        },
+        {
+          "word": "é",
+          "start": 96.42,
+          "end": 96.54,
+          "probability": 0.24
+        },
+        {
+          "word": "na",
+          "start": 96.54,
+          "end": 96.62,
+          "probability": 0.24
+        },
+        {
+          "word": "mão",
+          "start": 96.62,
+          "end": 96.82,
+          "probability": 0.88
+        },
+        {
+          "word": "fãs.",
+          "start": 96.82,
+          "end": 97.22,
+          "probability": 0.5
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 97.5,
+      "timestamp_fim": 98.3,
+      "texto": "Você é que o ganho não tiga.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Você",
+          "start": 97.5,
+          "end": 97.66,
+          "probability": 0.74
+        },
+        {
+          "word": "é",
+          "start": 97.66,
+          "end": 97.78,
+          "probability": 0.89
+        },
+        {
+          "word": "que",
+          "start": 97.78,
+          "end": 97.8,
+          "probability": 0.2
+        },
+        {
+          "word": "o",
+          "start": 97.8,
+          "end": 97.82,
+          "probability": 0.55
+        },
+        {
+          "word": "ganho",
+          "start": 97.82,
+          "end": 97.94,
+          "probability": 0.75
+        },
+        {
+          "word": "não",
+          "start": 97.94,
+          "end": 98.1,
+          "probability": 0.42
+        },
+        {
+          "word": "tiga.",
+          "start": 98.1,
+          "end": 98.3,
+          "probability": 0.61
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 98.92,
+      "timestamp_fim": 100.2,
+      "texto": "O que é o que é o que o que o que ela for?",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 98.92,
+          "end": 99.04,
+          "probability": 0.23
+        },
+        {
+          "word": "que",
+          "start": 99.04,
+          "end": 99.04,
+          "probability": 0.4
+        },
+        {
+          "word": "é",
+          "start": 99.04,
+          "end": 99.04,
+          "probability": 0.88
+        },
+        {
+          "word": "o",
+          "start": 99.04,
+          "end": 99.2,
+          "probability": 0.72
+        },
+        {
+          "word": "que",
+          "start": 99.2,
+          "end": 99.36,
+          "probability": 0.33
+        },
+        {
+          "word": "é",
+          "start": 99.36,
+          "end": 99.36,
+          "probability": 0.35
+        },
+        {
+          "word": "o",
+          "start": 99.36,
+          "end": 99.36,
+          "probability": 0.78
+        },
+        {
+          "word": "que",
+          "start": 99.36,
+          "end": 99.38,
+          "probability": 0.55
+        },
+        {
+          "word": "o",
+          "start": 99.38,
+          "end": 99.38,
+          "probability": 0.33
+        },
+        {
+          "word": "que",
+          "start": 99.38,
+          "end": 99.6,
+          "probability": 0.28
+        },
+        {
+          "word": "o",
+          "start": 99.6,
+          "end": 99.64,
+          "probability": 0.14
+        },
+        {
+          "word": "que",
+          "start": 99.64,
+          "end": 99.78,
+          "probability": 0.19
+        },
+        {
+          "word": "ela",
+          "start": 99.78,
+          "end": 99.88,
+          "probability": 0.13
+        },
+        {
+          "word": "for?",
+          "start": 99.88,
+          "end": 100.2,
+          "probability": 0.04
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 100.28,
+      "timestamp_fim": 100.52,
+      "texto": "Você é essa.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Você",
+          "start": 100.28,
+          "end": 100.32,
+          "probability": 0.5
+        },
+        {
+          "word": "é",
+          "start": 100.32,
+          "end": 100.44,
+          "probability": 0.18
+        },
+        {
+          "word": "essa.",
+          "start": 100.44,
+          "end": 100.52,
+          "probability": 0.01
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 102.81,
+      "timestamp_fim": 103.21,
+      "texto": "Tchau.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Tchau.",
+          "start": 102.81,
+          "end": 103.21,
+          "probability": 0.17
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 103.21,
+      "timestamp_fim": 103.59,
+      "texto": "Tchau.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Tchau.",
+          "start": 103.21,
+          "end": 103.59,
+          "probability": 0.85
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 106.18,
+      "timestamp_fim": 106.98,
+      "texto": "Por quê?",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Por",
+          "start": 106.18,
+          "end": 106.58,
+          "probability": 0.17
+        },
+        {
+          "word": "quê?",
+          "start": 106.58,
+          "end": 106.98,
+          "probability": 0.28
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 107.38,
+      "timestamp_fim": 109.66,
+      "texto": "Você quer mais conteúdo de até a seis me segue aí.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Você",
+          "start": 107.38,
+          "end": 107.58,
+          "probability": 0.71
+        },
+        {
+          "word": "quer",
+          "start": 107.58,
+          "end": 107.72,
+          "probability": 0.77
+        },
+        {
+          "word": "mais",
+          "start": 107.72,
+          "end": 107.92,
+          "probability": 0.99
+        },
+        {
+          "word": "conteúdo",
+          "start": 107.92,
+          "end": 108.26,
+          "probability": 0.92
+        },
+        {
+          "word": "de",
+          "start": 108.26,
+          "end": 108.48,
+          "probability": 0.87
+        },
+        {
+          "word": "até",
+          "start": 108.48,
+          "end": 108.74,
+          "probability": 0.68
+        },
+        {
+          "word": "a",
+          "start": 108.74,
+          "end": 108.8,
+          "probability": 0.52
+        },
+        {
+          "word": "seis",
+          "start": 108.8,
+          "end": 108.96,
+          "probability": 0.65
+        },
+        {
+          "word": "me",
+          "start": 108.96,
+          "end": 109.18,
+          "probability": 0.37
+        },
+        {
+          "word": "segue",
+          "start": 109.18,
+          "end": 109.4,
+          "probability": 0.84
+        },
+        {
+          "word": "aí.",
+          "start": 109.4,
+          "end": 109.66,
+          "probability": 0.85
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    }
+  ],
+  "timeline_audio": [
+    {
+      "time": 0.25,
+      "rms": 0.1003,
+      "zcr": 0.063,
+      "centroid": 1716.8,
+      "excitement_score": 0.305
+    },
+    {
+      "time": 0.5,
+      "rms": 0.0932,
+      "zcr": 0.115,
+      "centroid": 1704.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 0.75,
+      "rms": 0.1055,
+      "zcr": 0.105,
+      "centroid": 1915.3,
+      "excitement_score": 0.328
+    },
+    {
+      "time": 1.0,
+      "rms": 0.1118,
+      "zcr": 0.082,
+      "centroid": 1782.8,
+      "excitement_score": 0.354
+    },
+    {
+      "time": 1.25,
+      "rms": 0.0951,
+      "zcr": 0.07,
+      "centroid": 1456.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 1.5,
+      "rms": 0.094,
+      "zcr": 0.107,
+      "centroid": 2010.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 1.75,
+      "rms": 0.0972,
+      "zcr": 0.115,
+      "centroid": 3503.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 2.0,
+      "rms": 0.0958,
+      "zcr": 0.06,
+      "centroid": 1775.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 2.25,
+      "rms": 0.0986,
+      "zcr": 0.107,
+      "centroid": 2491.2,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 2.5,
+      "rms": 0.0986,
+      "zcr": 0.135,
+      "centroid": 1690.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 2.75,
+      "rms": 0.1128,
+      "zcr": 0.104,
+      "centroid": 1992.1,
+      "excitement_score": 0.352
+    },
+    {
+      "time": 3.0,
+      "rms": 0.0959,
+      "zcr": 0.095,
+      "centroid": 1503.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 3.25,
+      "rms": 0.0678,
+      "zcr": 0.084,
+      "centroid": 2003.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 3.5,
+      "rms": 0.0665,
+      "zcr": 0.052,
+      "centroid": 1450.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 3.75,
+      "rms": 0.0681,
+      "zcr": 0.038,
+      "centroid": 1572.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 4.0,
+      "rms": 0.0659,
+      "zcr": 0.024,
+      "centroid": 726.8,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 4.25,
+      "rms": 0.0408,
+      "zcr": 0.042,
+      "centroid": 2035.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 4.5,
+      "rms": 0.0452,
+      "zcr": 0.044,
+      "centroid": 989.6,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 4.75,
+      "rms": 0.0509,
+      "zcr": 0.019,
+      "centroid": 1467.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 5.0,
+      "rms": 0.0533,
+      "zcr": 0.022,
+      "centroid": 707.9,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 5.25,
+      "rms": 0.0821,
+      "zcr": 0.04,
+      "centroid": 1542.2,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 5.5,
+      "rms": 0.0975,
+      "zcr": 0.064,
+      "centroid": 1548.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 5.75,
+      "rms": 0.2837,
+      "zcr": 0.096,
+      "centroid": 1561.1,
+      "excitement_score": 1.0
+    },
+    {
+      "time": 6.0,
+      "rms": 0.2817,
+      "zcr": 0.129,
+      "centroid": 1520.3,
+      "excitement_score": 1.0
+    },
+    {
+      "time": 6.25,
+      "rms": 0.0986,
+      "zcr": 0.123,
+      "centroid": 1693.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 6.5,
+      "rms": 0.0962,
+      "zcr": 0.127,
+      "centroid": 2245.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 6.75,
+      "rms": 0.081,
+      "zcr": 0.103,
+      "centroid": 1591.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 7.0,
+      "rms": 0.0943,
+      "zcr": 0.077,
+      "centroid": 1382.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 7.25,
+      "rms": 0.1149,
+      "zcr": 0.101,
+      "centroid": 1821.6,
+      "excitement_score": 0.344
+    },
+    {
+      "time": 7.5,
+      "rms": 0.1014,
+      "zcr": 0.097,
+      "centroid": 1233.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 7.75,
+      "rms": 0.0765,
+      "zcr": 0.112,
+      "centroid": 2275.2,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 8.0,
+      "rms": 0.0829,
+      "zcr": 0.155,
+      "centroid": 2370.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 8.25,
+      "rms": 0.0985,
+      "zcr": 0.146,
+      "centroid": 2581.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 8.5,
+      "rms": 0.0999,
+      "zcr": 0.135,
+      "centroid": 1846.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 8.75,
+      "rms": 0.0935,
+      "zcr": 0.157,
+      "centroid": 2306.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 9.0,
+      "rms": 0.1125,
+      "zcr": 0.108,
+      "centroid": 1924.2,
+      "excitement_score": 0.313
+    },
+    {
+      "time": 9.25,
+      "rms": 0.1181,
+      "zcr": 0.048,
+      "centroid": 973.0,
+      "excitement_score": 0.099
+    },
+    {
+      "time": 9.5,
+      "rms": 0.1136,
+      "zcr": 0.069,
+      "centroid": 1675.1,
+      "excitement_score": 0.318
+    },
+    {
+      "time": 9.75,
+      "rms": 0.1159,
+      "zcr": 0.102,
+      "centroid": 1729.7,
+      "excitement_score": 0.327
+    },
+    {
+      "time": 10.0,
+      "rms": 0.1199,
+      "zcr": 0.09,
+      "centroid": 1712.6,
+      "excitement_score": 0.346
+    },
+    {
+      "time": 10.25,
+      "rms": 0.1175,
+      "zcr": 0.081,
+      "centroid": 1381.4,
+      "excitement_score": 0.335
+    },
+    {
+      "time": 10.5,
+      "rms": 0.1025,
+      "zcr": 0.142,
+      "centroid": 1832.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 10.75,
+      "rms": 0.1014,
+      "zcr": 0.136,
+      "centroid": 1578.2,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 11.0,
+      "rms": 0.1177,
+      "zcr": 0.078,
+      "centroid": 1434.7,
+      "excitement_score": 0.332
+    },
+    {
+      "time": 11.25,
+      "rms": 0.1108,
+      "zcr": 0.104,
+      "centroid": 1758.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 11.5,
+      "rms": 0.1236,
+      "zcr": 0.087,
+      "centroid": 1212.9,
+      "excitement_score": 0.354
+    },
+    {
+      "time": 11.75,
+      "rms": 0.1505,
+      "zcr": 0.074,
+      "centroid": 1490.3,
+      "excitement_score": 0.474
+    },
+    {
+      "time": 12.0,
+      "rms": 0.1412,
+      "zcr": 0.096,
+      "centroid": 1591.1,
+      "excitement_score": 0.429
+    },
+    {
+      "time": 12.25,
+      "rms": 0.1307,
+      "zcr": 0.101,
+      "centroid": 1366.2,
+      "excitement_score": 0.377
+    },
+    {
+      "time": 12.5,
+      "rms": 0.1356,
+      "zcr": 0.101,
+      "centroid": 1682.0,
+      "excitement_score": 0.399
+    },
+    {
+      "time": 12.75,
+      "rms": 0.1402,
+      "zcr": 0.094,
+      "centroid": 1471.8,
+      "excitement_score": 0.42
+    },
+    {
+      "time": 13.0,
+      "rms": 0.1174,
+      "zcr": 0.16,
+      "centroid": 1451.4,
+      "excitement_score": 0.307
+    },
+    {
+      "time": 13.25,
+      "rms": 0.0855,
+      "zcr": 0.201,
+      "centroid": 2387.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 13.5,
+      "rms": 0.0884,
+      "zcr": 0.148,
+      "centroid": 1290.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 13.75,
+      "rms": 0.1102,
+      "zcr": 0.106,
+      "centroid": 1712.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 14.0,
+      "rms": 0.1292,
+      "zcr": 0.091,
+      "centroid": 1367.9,
+      "excitement_score": 0.44
+    },
+    {
+      "time": 14.25,
+      "rms": 0.1336,
+      "zcr": 0.083,
+      "centroid": 1467.0,
+      "excitement_score": 0.473
+    },
+    {
+      "time": 14.5,
+      "rms": 0.1149,
+      "zcr": 0.074,
+      "centroid": 1278.0,
+      "excitement_score": 0.326
+    },
+    {
+      "time": 14.75,
+      "rms": 0.0844,
+      "zcr": 0.065,
+      "centroid": 1124.4,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 15.0,
+      "rms": 0.0578,
+      "zcr": 0.054,
+      "centroid": 1724.2,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 15.25,
+      "rms": 0.0739,
+      "zcr": 0.082,
+      "centroid": 1531.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 15.5,
+      "rms": 0.1584,
+      "zcr": 0.172,
+      "centroid": 2169.6,
+      "excitement_score": 0.664
+    },
+    {
+      "time": 15.75,
+      "rms": 0.1798,
+      "zcr": 0.212,
+      "centroid": 2390.0,
+      "excitement_score": 0.832
+    },
+    {
+      "time": 16.0,
+      "rms": 0.2052,
+      "zcr": 0.194,
+      "centroid": 1857.7,
+      "excitement_score": 1.0
+    },
+    {
+      "time": 16.25,
+      "rms": 0.1819,
+      "zcr": 0.138,
+      "centroid": 1731.2,
+      "excitement_score": 0.849
+    },
+    {
+      "time": 16.5,
+      "rms": 0.076,
+      "zcr": 0.094,
+      "centroid": 1526.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 16.75,
+      "rms": 0.0828,
+      "zcr": 0.088,
+      "centroid": 1795.2,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 17.0,
+      "rms": 0.1129,
+      "zcr": 0.099,
+      "centroid": 967.1,
+      "excitement_score": 0.067
+    },
+    {
+      "time": 17.25,
+      "rms": 0.1072,
+      "zcr": 0.099,
+      "centroid": 2205.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 17.5,
+      "rms": 0.0795,
+      "zcr": 0.066,
+      "centroid": 1273.2,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 17.75,
+      "rms": 0.0982,
+      "zcr": 0.056,
+      "centroid": 1180.3,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 18.0,
+      "rms": 0.12,
+      "zcr": 0.071,
+      "centroid": 1616.9,
+      "excitement_score": 0.35
+    },
+    {
+      "time": 18.25,
+      "rms": 0.1226,
+      "zcr": 0.069,
+      "centroid": 1382.5,
+      "excitement_score": 0.363
+    },
+    {
+      "time": 18.5,
+      "rms": 0.1001,
+      "zcr": 0.046,
+      "centroid": 1101.2,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 18.75,
+      "rms": 0.0974,
+      "zcr": 0.082,
+      "centroid": 2312.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 19.0,
+      "rms": 0.1043,
+      "zcr": 0.119,
+      "centroid": 1912.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 19.25,
+      "rms": 0.1092,
+      "zcr": 0.119,
+      "centroid": 2132.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 19.5,
+      "rms": 0.1142,
+      "zcr": 0.122,
+      "centroid": 1684.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 19.75,
+      "rms": 0.1018,
+      "zcr": 0.105,
+      "centroid": 2113.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 20.0,
+      "rms": 0.1018,
+      "zcr": 0.078,
+      "centroid": 1072.1,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 20.25,
+      "rms": 0.0837,
+      "zcr": 0.075,
+      "centroid": 1332.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 20.5,
+      "rms": 0.0961,
+      "zcr": 0.113,
+      "centroid": 1931.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 20.75,
+      "rms": 0.1205,
+      "zcr": 0.158,
+      "centroid": 1632.6,
+      "excitement_score": 0.377
+    },
+    {
+      "time": 21.0,
+      "rms": 0.1087,
+      "zcr": 0.192,
+      "centroid": 1841.1,
+      "excitement_score": 0.307
+    },
+    {
+      "time": 21.25,
+      "rms": 0.1046,
+      "zcr": 0.172,
+      "centroid": 2559.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 21.5,
+      "rms": 0.1048,
+      "zcr": 0.099,
+      "centroid": 1244.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 21.75,
+      "rms": 0.1055,
+      "zcr": 0.134,
+      "centroid": 2288.8,
+      "excitement_score": 0.309
+    },
+    {
+      "time": 22.0,
+      "rms": 0.116,
+      "zcr": 0.154,
+      "centroid": 2584.8,
+      "excitement_score": 0.374
+    },
+    {
+      "time": 22.25,
+      "rms": 0.1027,
+      "zcr": 0.089,
+      "centroid": 1697.8,
+      "excitement_score": 0.313
+    },
+    {
+      "time": 22.5,
+      "rms": 0.0856,
+      "zcr": 0.077,
+      "centroid": 1278.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 22.75,
+      "rms": 0.1025,
+      "zcr": 0.069,
+      "centroid": 1470.3,
+      "excitement_score": 0.311
+    },
+    {
+      "time": 23.0,
+      "rms": 0.1139,
+      "zcr": 0.063,
+      "centroid": 1701.2,
+      "excitement_score": 0.365
+    },
+    {
+      "time": 23.25,
+      "rms": 0.1153,
+      "zcr": 0.068,
+      "centroid": 1585.5,
+      "excitement_score": 0.382
+    },
+    {
+      "time": 23.5,
+      "rms": 0.099,
+      "zcr": 0.054,
+      "centroid": 1205.6,
+      "excitement_score": 0.307
+    },
+    {
+      "time": 23.75,
+      "rms": 0.1029,
+      "zcr": 0.068,
+      "centroid": 1116.0,
+      "excitement_score": 0.09
+    },
+    {
+      "time": 24.0,
+      "rms": 0.106,
+      "zcr": 0.071,
+      "centroid": 1418.5,
+      "excitement_score": 0.346
+    },
+    {
+      "time": 24.25,
+      "rms": 0.0949,
+      "zcr": 0.09,
+      "centroid": 1732.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 24.5,
+      "rms": 0.102,
+      "zcr": 0.098,
+      "centroid": 2138.1,
+      "excitement_score": 0.306
+    },
+    {
+      "time": 24.75,
+      "rms": 0.1123,
+      "zcr": 0.081,
+      "centroid": 1572.1,
+      "excitement_score": 0.352
+    },
+    {
+      "time": 25.0,
+      "rms": 0.1275,
+      "zcr": 0.086,
+      "centroid": 1302.9,
+      "excitement_score": 0.42
+    },
+    {
+      "time": 25.25,
+      "rms": 0.1472,
+      "zcr": 0.098,
+      "centroid": 1906.0,
+      "excitement_score": 0.508
+    },
+    {
+      "time": 25.5,
+      "rms": 0.1597,
+      "zcr": 0.124,
+      "centroid": 2227.0,
+      "excitement_score": 0.568
+    },
+    {
+      "time": 25.75,
+      "rms": 0.1495,
+      "zcr": 0.114,
+      "centroid": 1320.3,
+      "excitement_score": 0.523
+    },
+    {
+      "time": 26.0,
+      "rms": 0.1241,
+      "zcr": 0.145,
+      "centroid": 2310.0,
+      "excitement_score": 0.406
+    },
+    {
+      "time": 26.25,
+      "rms": 0.1155,
+      "zcr": 0.16,
+      "centroid": 1829.8,
+      "excitement_score": 0.367
+    },
+    {
+      "time": 26.5,
+      "rms": 0.1244,
+      "zcr": 0.166,
+      "centroid": 2732.7,
+      "excitement_score": 0.408
+    },
+    {
+      "time": 26.75,
+      "rms": 0.1376,
+      "zcr": 0.148,
+      "centroid": 1661.8,
+      "excitement_score": 0.468
+    },
+    {
+      "time": 27.0,
+      "rms": 0.1291,
+      "zcr": 0.199,
+      "centroid": 1563.7,
+      "excitement_score": 0.426
+    },
+    {
+      "time": 27.25,
+      "rms": 0.111,
+      "zcr": 0.188,
+      "centroid": 2971.6,
+      "excitement_score": 0.341
+    },
+    {
+      "time": 27.5,
+      "rms": 0.0857,
+      "zcr": 0.097,
+      "centroid": 1285.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 27.75,
+      "rms": 0.0387,
+      "zcr": 0.097,
+      "centroid": 2034.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 28.0,
+      "rms": 0.0412,
+      "zcr": 0.105,
+      "centroid": 1382.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 28.25,
+      "rms": 0.0308,
+      "zcr": 0.162,
+      "centroid": 1956.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 28.5,
+      "rms": 0.0144,
+      "zcr": 0.162,
+      "centroid": 1761.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 28.75,
+      "rms": 0.0229,
+      "zcr": 0.162,
+      "centroid": 1800.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 29.0,
+      "rms": 0.0407,
+      "zcr": 0.173,
+      "centroid": 2037.2,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 29.25,
+      "rms": 0.0378,
+      "zcr": 0.144,
+      "centroid": 1498.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 29.5,
+      "rms": 0.0174,
+      "zcr": 0.12,
+      "centroid": 1573.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 29.75,
+      "rms": 0.01,
+      "zcr": 0.133,
+      "centroid": 1677.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 30.0,
+      "rms": 0.0288,
+      "zcr": 0.142,
+      "centroid": 1893.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 30.25,
+      "rms": 0.1167,
+      "zcr": 0.1,
+      "centroid": 1126.1,
+      "excitement_score": 0.137
+    },
+    {
+      "time": 30.5,
+      "rms": 0.1132,
+      "zcr": 0.097,
+      "centroid": 1164.0,
+      "excitement_score": 0.12
+    },
+    {
+      "time": 30.75,
+      "rms": 0.0095,
+      "zcr": 0.172,
+      "centroid": 2155.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 31.0,
+      "rms": 0.1272,
+      "zcr": 0.153,
+      "centroid": 1273.8,
+      "excitement_score": 0.425
+    },
+    {
+      "time": 31.25,
+      "rms": 0.1769,
+      "zcr": 0.071,
+      "centroid": 1293.6,
+      "excitement_score": 0.654
+    },
+    {
+      "time": 31.5,
+      "rms": 0.1829,
+      "zcr": 0.086,
+      "centroid": 1562.3,
+      "excitement_score": 0.68
+    },
+    {
+      "time": 31.75,
+      "rms": 0.196,
+      "zcr": 0.083,
+      "centroid": 2275.7,
+      "excitement_score": 0.735
+    },
+    {
+      "time": 32.0,
+      "rms": 0.1847,
+      "zcr": 0.078,
+      "centroid": 1587.0,
+      "excitement_score": 0.682
+    },
+    {
+      "time": 32.25,
+      "rms": 0.1448,
+      "zcr": 0.124,
+      "centroid": 2024.8,
+      "excitement_score": 0.488
+    },
+    {
+      "time": 32.5,
+      "rms": 0.1386,
+      "zcr": 0.133,
+      "centroid": 1867.3,
+      "excitement_score": 0.45
+    },
+    {
+      "time": 32.75,
+      "rms": 0.1307,
+      "zcr": 0.2,
+      "centroid": 1853.2,
+      "excitement_score": 0.418
+    },
+    {
+      "time": 33.0,
+      "rms": 0.0884,
+      "zcr": 0.222,
+      "centroid": 4297.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 33.25,
+      "rms": 0.0833,
+      "zcr": 0.219,
+      "centroid": 3065.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 33.5,
+      "rms": 0.0908,
+      "zcr": 0.243,
+      "centroid": 2704.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 33.75,
+      "rms": 0.094,
+      "zcr": 0.2,
+      "centroid": 2500.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 34.0,
+      "rms": 0.1058,
+      "zcr": 0.169,
+      "centroid": 2213.6,
+      "excitement_score": 0.313
+    },
+    {
+      "time": 34.25,
+      "rms": 0.1203,
+      "zcr": 0.139,
+      "centroid": 1831.2,
+      "excitement_score": 0.375
+    },
+    {
+      "time": 34.5,
+      "rms": 0.1326,
+      "zcr": 0.102,
+      "centroid": 1622.7,
+      "excitement_score": 0.423
+    },
+    {
+      "time": 34.75,
+      "rms": 0.1227,
+      "zcr": 0.068,
+      "centroid": 1419.8,
+      "excitement_score": 0.375
+    },
+    {
+      "time": 35.0,
+      "rms": 0.1112,
+      "zcr": 0.073,
+      "centroid": 1930.9,
+      "excitement_score": 0.323
+    },
+    {
+      "time": 35.25,
+      "rms": 0.1132,
+      "zcr": 0.112,
+      "centroid": 2182.0,
+      "excitement_score": 0.323
+    },
+    {
+      "time": 35.5,
+      "rms": 0.0941,
+      "zcr": 0.098,
+      "centroid": 1702.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 35.75,
+      "rms": 0.0719,
+      "zcr": 0.113,
+      "centroid": 2396.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 36.0,
+      "rms": 0.079,
+      "zcr": 0.129,
+      "centroid": 1718.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 36.25,
+      "rms": 0.0809,
+      "zcr": 0.101,
+      "centroid": 2307.2,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 36.5,
+      "rms": 0.0762,
+      "zcr": 0.176,
+      "centroid": 2019.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 36.75,
+      "rms": 0.0887,
+      "zcr": 0.166,
+      "centroid": 2062.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 37.0,
+      "rms": 0.109,
+      "zcr": 0.09,
+      "centroid": 1667.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 37.25,
+      "rms": 0.1035,
+      "zcr": 0.135,
+      "centroid": 1825.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 37.5,
+      "rms": 0.0789,
+      "zcr": 0.201,
+      "centroid": 3075.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 37.75,
+      "rms": 0.0942,
+      "zcr": 0.156,
+      "centroid": 2403.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 38.0,
+      "rms": 0.1056,
+      "zcr": 0.072,
+      "centroid": 1566.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 38.25,
+      "rms": 0.1219,
+      "zcr": 0.075,
+      "centroid": 1361.0,
+      "excitement_score": 0.304
+    },
+    {
+      "time": 38.5,
+      "rms": 0.1101,
+      "zcr": 0.07,
+      "centroid": 1202.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 38.75,
+      "rms": 0.0848,
+      "zcr": 0.051,
+      "centroid": 987.8,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 39.0,
+      "rms": 0.1199,
+      "zcr": 0.062,
+      "centroid": 1075.6,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 39.25,
+      "rms": 0.1352,
+      "zcr": 0.084,
+      "centroid": 1489.5,
+      "excitement_score": 0.371
+    },
+    {
+      "time": 39.5,
+      "rms": 0.1113,
+      "zcr": 0.072,
+      "centroid": 1228.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 39.75,
+      "rms": 0.1878,
+      "zcr": 0.077,
+      "centroid": 1730.5,
+      "excitement_score": 0.608
+    },
+    {
+      "time": 40.0,
+      "rms": 0.1952,
+      "zcr": 0.104,
+      "centroid": 1992.7,
+      "excitement_score": 0.632
+    },
+    {
+      "time": 40.25,
+      "rms": 0.0952,
+      "zcr": 0.067,
+      "centroid": 2276.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 40.5,
+      "rms": 0.0599,
+      "zcr": 0.035,
+      "centroid": 709.9,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 40.75,
+      "rms": 0.116,
+      "zcr": 0.056,
+      "centroid": 1375.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 41.0,
+      "rms": 0.2221,
+      "zcr": 0.086,
+      "centroid": 2196.2,
+      "excitement_score": 0.747
+    },
+    {
+      "time": 41.25,
+      "rms": 0.1951,
+      "zcr": 0.201,
+      "centroid": 1835.1,
+      "excitement_score": 0.628
+    },
+    {
+      "time": 41.5,
+      "rms": 0.0624,
+      "zcr": 0.162,
+      "centroid": 1706.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 41.75,
+      "rms": 0.0761,
+      "zcr": 0.025,
+      "centroid": 717.8,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 42.0,
+      "rms": 0.1532,
+      "zcr": 0.073,
+      "centroid": 1661.5,
+      "excitement_score": 0.448
+    },
+    {
+      "time": 42.25,
+      "rms": 0.2142,
+      "zcr": 0.119,
+      "centroid": 1710.3,
+      "excitement_score": 0.714
+    },
+    {
+      "time": 42.5,
+      "rms": 0.2147,
+      "zcr": 0.142,
+      "centroid": 2087.1,
+      "excitement_score": 0.716
+    },
+    {
+      "time": 42.75,
+      "rms": 0.1999,
+      "zcr": 0.159,
+      "centroid": 1978.6,
+      "excitement_score": 0.651
+    },
+    {
+      "time": 43.0,
+      "rms": 0.1842,
+      "zcr": 0.166,
+      "centroid": 2033.9,
+      "excitement_score": 0.583
+    },
+    {
+      "time": 43.25,
+      "rms": 0.1929,
+      "zcr": 0.125,
+      "centroid": 1719.8,
+      "excitement_score": 0.621
+    },
+    {
+      "time": 43.5,
+      "rms": 0.1706,
+      "zcr": 0.124,
+      "centroid": 1322.1,
+      "excitement_score": 0.524
+    },
+    {
+      "time": 43.75,
+      "rms": 0.1282,
+      "zcr": 0.104,
+      "centroid": 1470.4,
+      "excitement_score": 0.337
+    },
+    {
+      "time": 44.0,
+      "rms": 0.1497,
+      "zcr": 0.025,
+      "centroid": 780.7,
+      "excitement_score": 0.191
+    },
+    {
+      "time": 44.25,
+      "rms": 0.1454,
+      "zcr": 0.012,
+      "centroid": 407.4,
+      "excitement_score": 0.17
+    },
+    {
+      "time": 44.5,
+      "rms": 0.1088,
+      "zcr": 0.012,
+      "centroid": 280.9,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 44.75,
+      "rms": 0.0838,
+      "zcr": 0.04,
+      "centroid": 1145.7,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 45.0,
+      "rms": 0.0709,
+      "zcr": 0.044,
+      "centroid": 1003.5,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 45.25,
+      "rms": 0.0417,
+      "zcr": 0.037,
+      "centroid": 412.9,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 45.5,
+      "rms": 0.0315,
+      "zcr": 0.037,
+      "centroid": 359.8,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 45.75,
+      "rms": 0.0602,
+      "zcr": 0.026,
+      "centroid": 753.0,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 46.0,
+      "rms": 0.0955,
+      "zcr": 0.08,
+      "centroid": 1126.5,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 46.25,
+      "rms": 0.0901,
+      "zcr": 0.118,
+      "centroid": 1882.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 46.5,
+      "rms": 0.0887,
+      "zcr": 0.078,
+      "centroid": 1368.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 46.75,
+      "rms": 0.0959,
+      "zcr": 0.091,
+      "centroid": 1190.6,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 47.0,
+      "rms": 0.1432,
+      "zcr": 0.134,
+      "centroid": 2021.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 47.25,
+      "rms": 0.1976,
+      "zcr": 0.218,
+      "centroid": 2657.3,
+      "excitement_score": 0.454
+    },
+    {
+      "time": 47.5,
+      "rms": 0.186,
+      "zcr": 0.281,
+      "centroid": 2450.1,
+      "excitement_score": 0.418
+    },
+    {
+      "time": 47.75,
+      "rms": 0.1521,
+      "zcr": 0.194,
+      "centroid": 1955.4,
+      "excitement_score": 0.312
+    },
+    {
+      "time": 48.0,
+      "rms": 0.1271,
+      "zcr": 0.098,
+      "centroid": 1221.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 48.25,
+      "rms": 0.125,
+      "zcr": 0.081,
+      "centroid": 1680.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 48.5,
+      "rms": 0.111,
+      "zcr": 0.086,
+      "centroid": 1256.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 48.75,
+      "rms": 0.0823,
+      "zcr": 0.13,
+      "centroid": 1775.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 49.0,
+      "rms": 0.0873,
+      "zcr": 0.139,
+      "centroid": 1785.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 49.25,
+      "rms": 0.0791,
+      "zcr": 0.099,
+      "centroid": 1527.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 49.5,
+      "rms": 0.1,
+      "zcr": 0.077,
+      "centroid": 1094.2,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 49.75,
+      "rms": 0.1103,
+      "zcr": 0.099,
+      "centroid": 1461.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 50.0,
+      "rms": 0.1221,
+      "zcr": 0.12,
+      "centroid": 2549.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 50.25,
+      "rms": 0.1306,
+      "zcr": 0.103,
+      "centroid": 1736.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 50.5,
+      "rms": 0.1047,
+      "zcr": 0.132,
+      "centroid": 1536.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 50.75,
+      "rms": 0.0995,
+      "zcr": 0.111,
+      "centroid": 1580.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 51.0,
+      "rms": 0.0985,
+      "zcr": 0.066,
+      "centroid": 1656.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 51.25,
+      "rms": 0.0936,
+      "zcr": 0.065,
+      "centroid": 1258.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 51.5,
+      "rms": 0.1012,
+      "zcr": 0.074,
+      "centroid": 1530.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 51.75,
+      "rms": 0.1116,
+      "zcr": 0.076,
+      "centroid": 1922.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 52.0,
+      "rms": 0.1209,
+      "zcr": 0.073,
+      "centroid": 1263.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 52.25,
+      "rms": 0.2338,
+      "zcr": 0.046,
+      "centroid": 706.7,
+      "excitement_score": 0.305
+    },
+    {
+      "time": 52.5,
+      "rms": 0.2922,
+      "zcr": 0.063,
+      "centroid": 1876.6,
+      "excitement_score": 0.715
+    },
+    {
+      "time": 52.75,
+      "rms": 0.2431,
+      "zcr": 0.142,
+      "centroid": 2120.3,
+      "excitement_score": 0.573
+    },
+    {
+      "time": 53.0,
+      "rms": 0.2703,
+      "zcr": 0.099,
+      "centroid": 1959.8,
+      "excitement_score": 0.656
+    },
+    {
+      "time": 53.25,
+      "rms": 0.2705,
+      "zcr": 0.02,
+      "centroid": 1758.8,
+      "excitement_score": 0.661
+    },
+    {
+      "time": 53.5,
+      "rms": 0.2064,
+      "zcr": 0.037,
+      "centroid": 1036.6,
+      "excitement_score": 0.225
+    },
+    {
+      "time": 53.75,
+      "rms": 0.2698,
+      "zcr": 0.036,
+      "centroid": 1025.6,
+      "excitement_score": 0.42
+    },
+    {
+      "time": 54.0,
+      "rms": 0.2548,
+      "zcr": 0.036,
+      "centroid": 2917.5,
+      "excitement_score": 0.614
+    },
+    {
+      "time": 54.25,
+      "rms": 0.1918,
+      "zcr": 0.083,
+      "centroid": 2003.0,
+      "excitement_score": 0.421
+    },
+    {
+      "time": 54.5,
+      "rms": 0.2625,
+      "zcr": 0.055,
+      "centroid": 599.2,
+      "excitement_score": 0.397
+    },
+    {
+      "time": 54.75,
+      "rms": 0.2436,
+      "zcr": 0.033,
+      "centroid": 802.1,
+      "excitement_score": 0.34
+    },
+    {
+      "time": 55.0,
+      "rms": 0.1996,
+      "zcr": 0.086,
+      "centroid": 1165.7,
+      "excitement_score": 0.21
+    },
+    {
+      "time": 55.25,
+      "rms": 0.269,
+      "zcr": 0.058,
+      "centroid": 505.1,
+      "excitement_score": 0.425
+    },
+    {
+      "time": 55.5,
+      "rms": 0.2567,
+      "zcr": 0.045,
+      "centroid": 1626.9,
+      "excitement_score": 0.629
+    },
+    {
+      "time": 55.75,
+      "rms": 0.2355,
+      "zcr": 0.093,
+      "centroid": 1827.1,
+      "excitement_score": 0.565
+    },
+    {
+      "time": 56.0,
+      "rms": 0.2824,
+      "zcr": 0.054,
+      "centroid": 949.8,
+      "excitement_score": 0.467
+    },
+    {
+      "time": 56.25,
+      "rms": 0.2332,
+      "zcr": 0.038,
+      "centroid": 1354.8,
+      "excitement_score": 0.558
+    },
+    {
+      "time": 56.5,
+      "rms": 0.1397,
+      "zcr": 0.093,
+      "centroid": 2037.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 56.75,
+      "rms": 0.1247,
+      "zcr": 0.067,
+      "centroid": 1613.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 57.0,
+      "rms": 0.1151,
+      "zcr": 0.059,
+      "centroid": 1563.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 57.25,
+      "rms": 0.1375,
+      "zcr": 0.095,
+      "centroid": 1694.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 57.5,
+      "rms": 0.157,
+      "zcr": 0.057,
+      "centroid": 1442.0,
+      "excitement_score": 0.332
+    },
+    {
+      "time": 57.75,
+      "rms": 0.1485,
+      "zcr": 0.035,
+      "centroid": 888.6,
+      "excitement_score": 0.068
+    },
+    {
+      "time": 58.0,
+      "rms": 0.1442,
+      "zcr": 0.075,
+      "centroid": 1870.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 58.25,
+      "rms": 0.1338,
+      "zcr": 0.1,
+      "centroid": 1833.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 58.5,
+      "rms": 0.1322,
+      "zcr": 0.068,
+      "centroid": 1472.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 58.75,
+      "rms": 0.131,
+      "zcr": 0.048,
+      "centroid": 1349.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 59.0,
+      "rms": 0.1158,
+      "zcr": 0.085,
+      "centroid": 1420.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 59.25,
+      "rms": 0.0981,
+      "zcr": 0.092,
+      "centroid": 1463.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 59.5,
+      "rms": 0.0836,
+      "zcr": 0.071,
+      "centroid": 1234.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 59.75,
+      "rms": 0.088,
+      "zcr": 0.071,
+      "centroid": 1479.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 60.0,
+      "rms": 0.1008,
+      "zcr": 0.089,
+      "centroid": 1367.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 60.25,
+      "rms": 0.1105,
+      "zcr": 0.098,
+      "centroid": 1696.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 60.5,
+      "rms": 0.1015,
+      "zcr": 0.097,
+      "centroid": 1118.7,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 60.75,
+      "rms": 0.0979,
+      "zcr": 0.093,
+      "centroid": 1365.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 61.0,
+      "rms": 0.0832,
+      "zcr": 0.07,
+      "centroid": 1440.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 61.25,
+      "rms": 0.0856,
+      "zcr": 0.083,
+      "centroid": 1526.2,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 61.5,
+      "rms": 0.0952,
+      "zcr": 0.098,
+      "centroid": 1717.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 61.75,
+      "rms": 0.0755,
+      "zcr": 0.137,
+      "centroid": 1331.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 62.0,
+      "rms": 0.0866,
+      "zcr": 0.123,
+      "centroid": 2266.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 62.25,
+      "rms": 0.1068,
+      "zcr": 0.08,
+      "centroid": 2081.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 62.5,
+      "rms": 0.1178,
+      "zcr": 0.114,
+      "centroid": 1433.0,
+      "excitement_score": 0.317
+    },
+    {
+      "time": 62.75,
+      "rms": 0.114,
+      "zcr": 0.128,
+      "centroid": 2001.6,
+      "excitement_score": 0.311
+    },
+    {
+      "time": 63.0,
+      "rms": 0.0931,
+      "zcr": 0.102,
+      "centroid": 1827.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 63.25,
+      "rms": 0.1035,
+      "zcr": 0.073,
+      "centroid": 1388.6,
+      "excitement_score": 0.302
+    },
+    {
+      "time": 63.5,
+      "rms": 0.1036,
+      "zcr": 0.106,
+      "centroid": 1483.7,
+      "excitement_score": 0.32
+    },
+    {
+      "time": 63.75,
+      "rms": 0.0684,
+      "zcr": 0.164,
+      "centroid": 2750.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 64.0,
+      "rms": 0.0686,
+      "zcr": 0.111,
+      "centroid": 1240.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 64.25,
+      "rms": 0.1052,
+      "zcr": 0.047,
+      "centroid": 1033.5,
+      "excitement_score": 0.156
+    },
+    {
+      "time": 64.5,
+      "rms": 0.0968,
+      "zcr": 0.071,
+      "centroid": 1615.0,
+      "excitement_score": 0.354
+    },
+    {
+      "time": 64.75,
+      "rms": 0.0602,
+      "zcr": 0.112,
+      "centroid": 2194.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 65.0,
+      "rms": 0.0897,
+      "zcr": 0.118,
+      "centroid": 1295.2,
+      "excitement_score": 0.328
+    },
+    {
+      "time": 65.25,
+      "rms": 0.1014,
+      "zcr": 0.164,
+      "centroid": 2329.7,
+      "excitement_score": 0.412
+    },
+    {
+      "time": 65.5,
+      "rms": 0.0745,
+      "zcr": 0.157,
+      "centroid": 1396.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 65.75,
+      "rms": 0.072,
+      "zcr": 0.082,
+      "centroid": 1460.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 66.0,
+      "rms": 0.0767,
+      "zcr": 0.091,
+      "centroid": 1616.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 66.25,
+      "rms": 0.0966,
+      "zcr": 0.099,
+      "centroid": 1581.5,
+      "excitement_score": 0.431
+    },
+    {
+      "time": 66.5,
+      "rms": 0.1173,
+      "zcr": 0.111,
+      "centroid": 1391.7,
+      "excitement_score": 0.566
+    },
+    {
+      "time": 66.75,
+      "rms": 0.0952,
+      "zcr": 0.097,
+      "centroid": 2377.9,
+      "excitement_score": 0.442
+    },
+    {
+      "time": 67.0,
+      "rms": 0.0626,
+      "zcr": 0.078,
+      "centroid": 1403.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 67.25,
+      "rms": 0.0728,
+      "zcr": 0.083,
+      "centroid": 1416.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 67.5,
+      "rms": 0.0792,
+      "zcr": 0.066,
+      "centroid": 1293.6,
+      "excitement_score": 0.312
+    },
+    {
+      "time": 67.75,
+      "rms": 0.0739,
+      "zcr": 0.071,
+      "centroid": 2328.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 68.0,
+      "rms": 0.0781,
+      "zcr": 0.093,
+      "centroid": 1612.9,
+      "excitement_score": 0.306
+    },
+    {
+      "time": 68.25,
+      "rms": 0.0962,
+      "zcr": 0.085,
+      "centroid": 1204.8,
+      "excitement_score": 0.383
+    },
+    {
+      "time": 68.5,
+      "rms": 0.105,
+      "zcr": 0.149,
+      "centroid": 1830.6,
+      "excitement_score": 0.422
+    },
+    {
+      "time": 68.75,
+      "rms": 0.0984,
+      "zcr": 0.158,
+      "centroid": 1876.2,
+      "excitement_score": 0.399
+    },
+    {
+      "time": 69.0,
+      "rms": 0.1042,
+      "zcr": 0.097,
+      "centroid": 1269.9,
+      "excitement_score": 0.425
+    },
+    {
+      "time": 69.25,
+      "rms": 0.092,
+      "zcr": 0.087,
+      "centroid": 1361.3,
+      "excitement_score": 0.383
+    },
+    {
+      "time": 69.5,
+      "rms": 0.0709,
+      "zcr": 0.109,
+      "centroid": 2047.0,
+      "excitement_score": 0.308
+    },
+    {
+      "time": 69.75,
+      "rms": 0.0805,
+      "zcr": 0.146,
+      "centroid": 2045.2,
+      "excitement_score": 0.345
+    },
+    {
+      "time": 70.0,
+      "rms": 0.0842,
+      "zcr": 0.101,
+      "centroid": 2511.6,
+      "excitement_score": 0.36
+    },
+    {
+      "time": 70.25,
+      "rms": 0.0606,
+      "zcr": 0.056,
+      "centroid": 812.6,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 70.5,
+      "rms": 0.016,
+      "zcr": 0.063,
+      "centroid": 2156.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 70.75,
+      "rms": 0.0141,
+      "zcr": 0.065,
+      "centroid": 1448.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 71.0,
+      "rms": 0.0127,
+      "zcr": 0.078,
+      "centroid": 1653.2,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 71.25,
+      "rms": 0.0189,
+      "zcr": 0.106,
+      "centroid": 1526.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 71.5,
+      "rms": 0.0236,
+      "zcr": 0.251,
+      "centroid": 3831.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 71.75,
+      "rms": 0.0183,
+      "zcr": 0.25,
+      "centroid": 3271.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 72.0,
+      "rms": 0.0114,
+      "zcr": 0.117,
+      "centroid": 1768.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 72.25,
+      "rms": 0.0343,
+      "zcr": 0.11,
+      "centroid": 1117.7,
+      "excitement_score": 0.06
+    },
+    {
+      "time": 72.5,
+      "rms": 0.0407,
+      "zcr": 0.087,
+      "centroid": 1449.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 72.75,
+      "rms": 0.0398,
+      "zcr": 0.084,
+      "centroid": 1590.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 73.0,
+      "rms": 0.0383,
+      "zcr": 0.088,
+      "centroid": 1416.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 73.25,
+      "rms": 0.0211,
+      "zcr": 0.088,
+      "centroid": 1747.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 73.5,
+      "rms": 0.007,
+      "zcr": 0.052,
+      "centroid": 1793.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 73.75,
+      "rms": 0.006,
+      "zcr": 0.01,
+      "centroid": 1981.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 74.0,
+      "rms": 0.006,
+      "zcr": 0.014,
+      "centroid": 1651.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 74.25,
+      "rms": 0.0143,
+      "zcr": 0.037,
+      "centroid": 1367.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 74.5,
+      "rms": 0.0596,
+      "zcr": 0.071,
+      "centroid": 1739.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 74.75,
+      "rms": 0.2224,
+      "zcr": 0.096,
+      "centroid": 1661.2,
+      "excitement_score": 0.856
+    },
+    {
+      "time": 75.0,
+      "rms": 0.292,
+      "zcr": 0.119,
+      "centroid": 1504.0,
+      "excitement_score": 1.0
+    },
+    {
+      "time": 75.25,
+      "rms": 0.2004,
+      "zcr": 0.159,
+      "centroid": 1764.7,
+      "excitement_score": 0.776
+    },
+    {
+      "time": 75.5,
+      "rms": 0.0352,
+      "zcr": 0.216,
+      "centroid": 2304.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 75.75,
+      "rms": 0.0169,
+      "zcr": 0.224,
+      "centroid": 2508.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 76.0,
+      "rms": 0.0102,
+      "zcr": 0.182,
+      "centroid": 2413.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 76.25,
+      "rms": 0.0083,
+      "zcr": 0.185,
+      "centroid": 2869.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 76.5,
+      "rms": 0.0081,
+      "zcr": 0.196,
+      "centroid": 2919.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 76.75,
+      "rms": 0.0078,
+      "zcr": 0.174,
+      "centroid": 3092.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 77.0,
+      "rms": 0.009,
+      "zcr": 0.155,
+      "centroid": 2694.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 77.25,
+      "rms": 0.068,
+      "zcr": 0.107,
+      "centroid": 2122.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 77.5,
+      "rms": 0.0819,
+      "zcr": 0.072,
+      "centroid": 1792.5,
+      "excitement_score": 0.34
+    },
+    {
+      "time": 77.75,
+      "rms": 0.0617,
+      "zcr": 0.331,
+      "centroid": 2695.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 78.0,
+      "rms": 0.0767,
+      "zcr": 0.358,
+      "centroid": 3455.5,
+      "excitement_score": 0.317
+    },
+    {
+      "time": 78.25,
+      "rms": 0.1452,
+      "zcr": 0.119,
+      "centroid": 1429.1,
+      "excitement_score": 0.562
+    },
+    {
+      "time": 78.5,
+      "rms": 0.1558,
+      "zcr": 0.082,
+      "centroid": 1668.8,
+      "excitement_score": 0.598
+    },
+    {
+      "time": 78.75,
+      "rms": 0.1048,
+      "zcr": 0.066,
+      "centroid": 1495.9,
+      "excitement_score": 0.407
+    },
+    {
+      "time": 79.0,
+      "rms": 0.0911,
+      "zcr": 0.069,
+      "centroid": 1724.5,
+      "excitement_score": 0.352
+    },
+    {
+      "time": 79.25,
+      "rms": 0.0976,
+      "zcr": 0.063,
+      "centroid": 996.8,
+      "excitement_score": 0.133
+    },
+    {
+      "time": 79.5,
+      "rms": 0.0975,
+      "zcr": 0.084,
+      "centroid": 1085.6,
+      "excitement_score": 0.129
+    },
+    {
+      "time": 79.75,
+      "rms": 0.0953,
+      "zcr": 0.095,
+      "centroid": 1518.6,
+      "excitement_score": 0.356
+    },
+    {
+      "time": 80.0,
+      "rms": 0.0853,
+      "zcr": 0.082,
+      "centroid": 1221.8,
+      "excitement_score": 0.315
+    },
+    {
+      "time": 80.25,
+      "rms": 0.0756,
+      "zcr": 0.087,
+      "centroid": 1452.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 80.5,
+      "rms": 0.102,
+      "zcr": 0.103,
+      "centroid": 1554.9,
+      "excitement_score": 0.369
+    },
+    {
+      "time": 80.75,
+      "rms": 0.1127,
+      "zcr": 0.102,
+      "centroid": 2056.7,
+      "excitement_score": 0.405
+    },
+    {
+      "time": 81.0,
+      "rms": 0.0929,
+      "zcr": 0.108,
+      "centroid": 2053.8,
+      "excitement_score": 0.324
+    },
+    {
+      "time": 81.25,
+      "rms": 0.0762,
+      "zcr": 0.169,
+      "centroid": 1757.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 81.5,
+      "rms": 0.0925,
+      "zcr": 0.151,
+      "centroid": 2204.6,
+      "excitement_score": 0.316
+    },
+    {
+      "time": 81.75,
+      "rms": 0.11,
+      "zcr": 0.079,
+      "centroid": 1459.7,
+      "excitement_score": 0.385
+    },
+    {
+      "time": 82.0,
+      "rms": 0.0907,
+      "zcr": 0.117,
+      "centroid": 1771.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 82.25,
+      "rms": 0.078,
+      "zcr": 0.177,
+      "centroid": 2037.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 82.5,
+      "rms": 0.0769,
+      "zcr": 0.132,
+      "centroid": 2180.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 82.75,
+      "rms": 0.0771,
+      "zcr": 0.082,
+      "centroid": 1887.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 83.0,
+      "rms": 0.0865,
+      "zcr": 0.11,
+      "centroid": 1508.4,
+      "excitement_score": 0.315
+    },
+    {
+      "time": 83.25,
+      "rms": 0.0787,
+      "zcr": 0.119,
+      "centroid": 1593.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 83.5,
+      "rms": 0.0982,
+      "zcr": 0.119,
+      "centroid": 2276.7,
+      "excitement_score": 0.387
+    },
+    {
+      "time": 83.75,
+      "rms": 0.1161,
+      "zcr": 0.127,
+      "centroid": 1922.5,
+      "excitement_score": 0.51
+    },
+    {
+      "time": 84.0,
+      "rms": 0.1028,
+      "zcr": 0.122,
+      "centroid": 2300.1,
+      "excitement_score": 0.42
+    },
+    {
+      "time": 84.25,
+      "rms": 0.0892,
+      "zcr": 0.166,
+      "centroid": 1656.8,
+      "excitement_score": 0.313
+    },
+    {
+      "time": 84.5,
+      "rms": 0.0997,
+      "zcr": 0.206,
+      "centroid": 2939.3,
+      "excitement_score": 0.376
+    },
+    {
+      "time": 84.75,
+      "rms": 0.0948,
+      "zcr": 0.152,
+      "centroid": 1780.9,
+      "excitement_score": 0.319
+    },
+    {
+      "time": 85.0,
+      "rms": 0.084,
+      "zcr": 0.097,
+      "centroid": 1804.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 85.25,
+      "rms": 0.1,
+      "zcr": 0.1,
+      "centroid": 1289.4,
+      "excitement_score": 0.34
+    },
+    {
+      "time": 85.5,
+      "rms": 0.0979,
+      "zcr": 0.094,
+      "centroid": 1321.7,
+      "excitement_score": 0.306
+    },
+    {
+      "time": 85.75,
+      "rms": 0.1069,
+      "zcr": 0.086,
+      "centroid": 2051.1,
+      "excitement_score": 0.346
+    },
+    {
+      "time": 86.0,
+      "rms": 0.0974,
+      "zcr": 0.08,
+      "centroid": 1861.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 86.25,
+      "rms": 0.0881,
+      "zcr": 0.157,
+      "centroid": 2846.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 86.5,
+      "rms": 0.0974,
+      "zcr": 0.151,
+      "centroid": 1733.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 86.75,
+      "rms": 0.0789,
+      "zcr": 0.11,
+      "centroid": 2672.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 87.0,
+      "rms": 0.09,
+      "zcr": 0.12,
+      "centroid": 1713.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 87.25,
+      "rms": 0.0983,
+      "zcr": 0.069,
+      "centroid": 1418.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 87.5,
+      "rms": 0.0808,
+      "zcr": 0.066,
+      "centroid": 1462.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 87.75,
+      "rms": 0.1138,
+      "zcr": 0.158,
+      "centroid": 3120.1,
+      "excitement_score": 0.34
+    },
+    {
+      "time": 88.0,
+      "rms": 0.1379,
+      "zcr": 0.186,
+      "centroid": 2130.5,
+      "excitement_score": 0.45
+    },
+    {
+      "time": 88.25,
+      "rms": 0.1209,
+      "zcr": 0.119,
+      "centroid": 1955.5,
+      "excitement_score": 0.356
+    },
+    {
+      "time": 88.5,
+      "rms": 0.0887,
+      "zcr": 0.142,
+      "centroid": 1704.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 88.75,
+      "rms": 0.0636,
+      "zcr": 0.129,
+      "centroid": 2191.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 89.0,
+      "rms": 0.0558,
+      "zcr": 0.09,
+      "centroid": 1512.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 89.25,
+      "rms": 0.0793,
+      "zcr": 0.171,
+      "centroid": 2630.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 89.5,
+      "rms": 0.1093,
+      "zcr": 0.21,
+      "centroid": 2044.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 89.75,
+      "rms": 0.1048,
+      "zcr": 0.171,
+      "centroid": 1843.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 90.0,
+      "rms": 0.0886,
+      "zcr": 0.16,
+      "centroid": 1965.2,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 90.25,
+      "rms": 0.0842,
+      "zcr": 0.162,
+      "centroid": 2318.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 90.5,
+      "rms": 0.0643,
+      "zcr": 0.145,
+      "centroid": 1804.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 90.75,
+      "rms": 0.0515,
+      "zcr": 0.14,
+      "centroid": 1682.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 91.0,
+      "rms": 0.0545,
+      "zcr": 0.147,
+      "centroid": 2044.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 91.25,
+      "rms": 0.0299,
+      "zcr": 0.143,
+      "centroid": 1771.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 91.5,
+      "rms": 0.0436,
+      "zcr": 0.176,
+      "centroid": 2095.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 91.75,
+      "rms": 0.0982,
+      "zcr": 0.18,
+      "centroid": 2010.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 92.0,
+      "rms": 0.1579,
+      "zcr": 0.188,
+      "centroid": 2349.1,
+      "excitement_score": 0.513
+    },
+    {
+      "time": 92.25,
+      "rms": 0.1604,
+      "zcr": 0.156,
+      "centroid": 2335.3,
+      "excitement_score": 0.516
+    },
+    {
+      "time": 92.5,
+      "rms": 0.1316,
+      "zcr": 0.11,
+      "centroid": 1483.5,
+      "excitement_score": 0.38
+    },
+    {
+      "time": 92.75,
+      "rms": 0.1575,
+      "zcr": 0.123,
+      "centroid": 1428.1,
+      "excitement_score": 0.497
+    },
+    {
+      "time": 93.0,
+      "rms": 0.2058,
+      "zcr": 0.12,
+      "centroid": 1923.2,
+      "excitement_score": 0.717
+    },
+    {
+      "time": 93.25,
+      "rms": 0.2133,
+      "zcr": 0.119,
+      "centroid": 2250.8,
+      "excitement_score": 0.737
+    },
+    {
+      "time": 93.5,
+      "rms": 0.1819,
+      "zcr": 0.124,
+      "centroid": 1840.0,
+      "excitement_score": 0.575
+    },
+    {
+      "time": 93.75,
+      "rms": 0.1309,
+      "zcr": 0.139,
+      "centroid": 1699.5,
+      "excitement_score": 0.346
+    },
+    {
+      "time": 94.0,
+      "rms": 0.0885,
+      "zcr": 0.178,
+      "centroid": 1945.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 94.25,
+      "rms": 0.1506,
+      "zcr": 0.225,
+      "centroid": 2284.5,
+      "excitement_score": 0.414
+    },
+    {
+      "time": 94.5,
+      "rms": 0.1787,
+      "zcr": 0.218,
+      "centroid": 2216.5,
+      "excitement_score": 0.524
+    },
+    {
+      "time": 94.75,
+      "rms": 0.1712,
+      "zcr": 0.169,
+      "centroid": 2243.8,
+      "excitement_score": 0.49
+    },
+    {
+      "time": 95.0,
+      "rms": 0.1909,
+      "zcr": 0.162,
+      "centroid": 2450.0,
+      "excitement_score": 0.566
+    },
+    {
+      "time": 95.25,
+      "rms": 0.1816,
+      "zcr": 0.188,
+      "centroid": 2174.3,
+      "excitement_score": 0.523
+    },
+    {
+      "time": 95.5,
+      "rms": 0.1777,
+      "zcr": 0.169,
+      "centroid": 1989.2,
+      "excitement_score": 0.495
+    },
+    {
+      "time": 95.75,
+      "rms": 0.1952,
+      "zcr": 0.176,
+      "centroid": 2460.4,
+      "excitement_score": 0.549
+    },
+    {
+      "time": 96.0,
+      "rms": 0.1559,
+      "zcr": 0.168,
+      "centroid": 2084.7,
+      "excitement_score": 0.388
+    },
+    {
+      "time": 96.25,
+      "rms": 0.1152,
+      "zcr": 0.167,
+      "centroid": 2007.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 96.5,
+      "rms": 0.1322,
+      "zcr": 0.178,
+      "centroid": 2072.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 96.75,
+      "rms": 0.1287,
+      "zcr": 0.156,
+      "centroid": 1845.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 97.0,
+      "rms": 0.0882,
+      "zcr": 0.285,
+      "centroid": 2337.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 97.25,
+      "rms": 0.0355,
+      "zcr": 0.271,
+      "centroid": 3326.2,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 97.5,
+      "rms": 0.0673,
+      "zcr": 0.189,
+      "centroid": 2575.4,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 97.75,
+      "rms": 0.0905,
+      "zcr": 0.166,
+      "centroid": 1908.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 98.0,
+      "rms": 0.0845,
+      "zcr": 0.182,
+      "centroid": 2711.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 98.25,
+      "rms": 0.0776,
+      "zcr": 0.199,
+      "centroid": 2238.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 98.5,
+      "rms": 0.0985,
+      "zcr": 0.108,
+      "centroid": 1996.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 98.75,
+      "rms": 0.1248,
+      "zcr": 0.119,
+      "centroid": 1967.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 99.0,
+      "rms": 0.1171,
+      "zcr": 0.145,
+      "centroid": 1905.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 99.25,
+      "rms": 0.1006,
+      "zcr": 0.167,
+      "centroid": 2785.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 99.5,
+      "rms": 0.1386,
+      "zcr": 0.146,
+      "centroid": 2158.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 99.75,
+      "rms": 0.1699,
+      "zcr": 0.118,
+      "centroid": 2127.8,
+      "excitement_score": 0.341
+    },
+    {
+      "time": 100.0,
+      "rms": 0.1438,
+      "zcr": 0.115,
+      "centroid": 1738.3,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 100.25,
+      "rms": 0.1133,
+      "zcr": 0.119,
+      "centroid": 2032.8,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 100.5,
+      "rms": 0.1239,
+      "zcr": 0.149,
+      "centroid": 2013.6,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 100.75,
+      "rms": 0.1839,
+      "zcr": 0.208,
+      "centroid": 2548.9,
+      "excitement_score": 0.411
+    },
+    {
+      "time": 101.0,
+      "rms": 0.2224,
+      "zcr": 0.267,
+      "centroid": 2634.8,
+      "excitement_score": 0.568
+    },
+    {
+      "time": 101.25,
+      "rms": 0.2092,
+      "zcr": 0.279,
+      "centroid": 2595.3,
+      "excitement_score": 0.52
+    },
+    {
+      "time": 101.5,
+      "rms": 0.1844,
+      "zcr": 0.278,
+      "centroid": 2573.9,
+      "excitement_score": 0.426
+    },
+    {
+      "time": 101.75,
+      "rms": 0.173,
+      "zcr": 0.248,
+      "centroid": 2338.1,
+      "excitement_score": 0.379
+    },
+    {
+      "time": 102.0,
+      "rms": 0.1658,
+      "zcr": 0.231,
+      "centroid": 2193.8,
+      "excitement_score": 0.351
+    },
+    {
+      "time": 102.25,
+      "rms": 0.1517,
+      "zcr": 0.251,
+      "centroid": 2473.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 102.5,
+      "rms": 0.1584,
+      "zcr": 0.251,
+      "centroid": 2462.0,
+      "excitement_score": 0.326
+    },
+    {
+      "time": 102.75,
+      "rms": 0.1664,
+      "zcr": 0.242,
+      "centroid": 2182.7,
+      "excitement_score": 0.358
+    },
+    {
+      "time": 103.0,
+      "rms": 0.2134,
+      "zcr": 0.217,
+      "centroid": 2445.4,
+      "excitement_score": 0.534
+    },
+    {
+      "time": 103.25,
+      "rms": 0.2417,
+      "zcr": 0.234,
+      "centroid": 2915.9,
+      "excitement_score": 0.638
+    },
+    {
+      "time": 103.5,
+      "rms": 0.2214,
+      "zcr": 0.216,
+      "centroid": 2587.2,
+      "excitement_score": 0.566
+    },
+    {
+      "time": 103.75,
+      "rms": 0.2295,
+      "zcr": 0.145,
+      "centroid": 1966.9,
+      "excitement_score": 0.593
+    },
+    {
+      "time": 104.0,
+      "rms": 0.2477,
+      "zcr": 0.151,
+      "centroid": 2055.1,
+      "excitement_score": 0.655
+    },
+    {
+      "time": 104.25,
+      "rms": 0.2423,
+      "zcr": 0.178,
+      "centroid": 2076.8,
+      "excitement_score": 0.631
+    },
+    {
+      "time": 104.5,
+      "rms": 0.2248,
+      "zcr": 0.185,
+      "centroid": 2057.4,
+      "excitement_score": 0.565
+    },
+    {
+      "time": 104.75,
+      "rms": 0.2014,
+      "zcr": 0.199,
+      "centroid": 2258.1,
+      "excitement_score": 0.477
+    },
+    {
+      "time": 105.0,
+      "rms": 0.166,
+      "zcr": 0.215,
+      "centroid": 2605.3,
+      "excitement_score": 0.344
+    },
+    {
+      "time": 105.25,
+      "rms": 0.2014,
+      "zcr": 0.167,
+      "centroid": 2560.5,
+      "excitement_score": 0.471
+    },
+    {
+      "time": 105.5,
+      "rms": 0.2152,
+      "zcr": 0.132,
+      "centroid": 1807.6,
+      "excitement_score": 0.519
+    },
+    {
+      "time": 105.75,
+      "rms": 0.1347,
+      "zcr": 0.126,
+      "centroid": 1749.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 106.0,
+      "rms": 0.0805,
+      "zcr": 0.13,
+      "centroid": 2046.1,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 106.25,
+      "rms": 0.1226,
+      "zcr": 0.137,
+      "centroid": 1960.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 106.5,
+      "rms": 0.1883,
+      "zcr": 0.184,
+      "centroid": 2411.0,
+      "excitement_score": 0.397
+    },
+    {
+      "time": 106.75,
+      "rms": 0.1967,
+      "zcr": 0.231,
+      "centroid": 2589.9,
+      "excitement_score": 0.425
+    },
+    {
+      "time": 107.0,
+      "rms": 0.1898,
+      "zcr": 0.224,
+      "centroid": 2577.8,
+      "excitement_score": 0.393
+    },
+    {
+      "time": 107.25,
+      "rms": 0.2001,
+      "zcr": 0.218,
+      "centroid": 2261.2,
+      "excitement_score": 0.429
+    },
+    {
+      "time": 107.5,
+      "rms": 0.1472,
+      "zcr": 0.17,
+      "centroid": 2181.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 107.75,
+      "rms": 0.0809,
+      "zcr": 0.155,
+      "centroid": 2014.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 108.0,
+      "rms": 0.0788,
+      "zcr": 0.126,
+      "centroid": 2080.9,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 108.25,
+      "rms": 0.0778,
+      "zcr": 0.09,
+      "centroid": 1839.7,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 108.5,
+      "rms": 0.0762,
+      "zcr": 0.154,
+      "centroid": 1863.0,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 108.75,
+      "rms": 0.0923,
+      "zcr": 0.162,
+      "centroid": 2371.5,
+      "excitement_score": 0.3
+    },
+    {
+      "time": 109.0,
+      "rms": 0.1001,
+      "zcr": 0.167,
+      "centroid": 2882.6,
+      "excitement_score": 0.3
+    }
+  ]
+}

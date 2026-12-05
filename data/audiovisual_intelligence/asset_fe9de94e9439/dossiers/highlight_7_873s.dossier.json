@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #7: THIS MESSAGE IS PAID FOR BY THE ANTI-FAR...",
+  "2_categoria": "Police Chases",
+  "3_timestamp_inicial_final": "873.68s até 895.02s",
+  "4_duracao_sugerida": "21.3 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Police Chases) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] 'THIS MESSAGE IS PAID FOR BY THE ANTI-FAR...' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=883.0s — Ruptura de energia e acontecimento principal da cena.",
+  "8_desfecho": "Resolução em t=895.0s após clímax de energia em t=883.0s. Conclusão com fala de reação: \"You can push a stranded jet ski back into the water.\".",
+  "9_falas_relevantes": "\"Licensed hunters are authorized to shoot any furry on sight.\" (871.06s) | \"This message is paid for by the Anti-Farious Association.\" (874.08s) | \"Thank you.\" (876.96s) | \"I enjoy your stay in the United.\" (877.4s) | \"Alright.\" (880.96s) | \"Well, I gotta go to work.\" (882.04s) | \"You can push a stranded jet ski back into the water.\" (884.42s)",
+  "10_eventos_sonoros": "pausa_ou_silencio (884.75s)",
+  "11_eventos_visuais": "mudanca_de_cena (861.47s) | mudanca_de_cena (881.07s) | mudanca_de_cena (885.27s) | mudanca_de_cena (886.43s) | mudanca_de_cena (891.1s) | estrelas_policia_ativas (880.5s) | estrelas_policia_ativas (881.0s) | estrelas_policia_ativas (881.5s) | estrelas_policia_ativas (882.0s) | estrelas_policia_ativas (882.5s) | estrelas_policia_ativas (883.0s) | estrelas_policia_ativas (883.5s) | estrelas_policia_ativas (884.0s) | estrelas_policia_ativas (884.5s)",
+  "12_highlight_score": 61.5,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 45.0/100, Sonora 40.0/100, Surpresa 50.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 45.0/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "14_confianca_da_analise": "MODERADA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 873.68s (alinhado a pausa). Ponto ótimo de saída: 895.02s (após o desfecho). Não cortar antes de 883.00s."
+}

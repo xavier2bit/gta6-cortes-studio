@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.80,0:00:02.80,TikTokYellow,,0,0,0,,EU VI UMAS COISAS QUE A GALERA TÁ FAZENDO...
+Dialogue: 0,0:00:02.85,0:00:04.90,TikTokWhite,,0,0,0,,UM MONTE DE GENTE ACHANDO ALIENÍGENA!
+Dialogue: 0,0:00:04.95,0:00:06.80,TikTokYellow,,0,0,0,,AINDA NÃO APARECEU PRA MIM,
+Dialogue: 0,0:00:07.00,0:00:09.20,TikTokWhite,,0,0,0,,MAS AS MISSÕES PARALELAS DO GTA 6
+Dialogue: 0,0:00:09.25,0:00:11.50,TikTokYellow,,0,0,0,,ESTÃO MUITO MAIS PROFUNDAS!
+Dialogue: 0,0:00:11.55,0:00:13.80,TikTokWhite,,0,0,0,,CADA NPC QUE VOCÊ CONVERSA
+Dialogue: 0,0:00:14.00,0:00:16.20,TikTokYellow,,0,0,0,,TE DÁ UMA PISTA DIFERENTE!
+Dialogue: 0,0:00:16.25,0:00:18.50,TikTokWhite,,0,0,0,,ESSE JOGO É GIGANTESCO!
+Dialogue: 0,0:00:19.00,0:00:21.20,TikTokYellow,,0,0,0,,NÃO DÁ PRA ZERAR COM PRESSA!
+Dialogue: 0,0:00:21.50,0:00:23.80,TikTokWhite,,0,0,0,,VOCÊ TÁ FOCANDO NA HISTÓRIA
+Dialogue: 0,0:00:24.00,0:00:26.50,TikTokYellow,,0,0,0,,OU NAS MISSÕES PARALELAS?
+Dialogue: 0,0:00:27.00,0:00:29.50,TikTokWhite,,0,0,0,,DEIXA SUA RESPOSTA NOS COMENTÁRIOS!

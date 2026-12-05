@@ -1,0 +1,68 @@
+{
+  "brief_id": "brief_asset_1ed724e0f269_2",
+  "asset_id": "asset_1ed724e0f269",
+  "origem_autorizada": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_xKx6lR17rm0_xKx6lR17rm0.mp4",
+  "duracao_total_origem_segundos": 1174.26,
+  "in_point": 363.0,
+  "out_point": 378.82,
+  "duration": 15.82,
+  "duracao_corte_segundos": 15.82,
+  "climax_point": 369,
+  "category": "Police Chases",
+  "highlight_score": 77.1,
+  "hook_title": "'THIS WAS A DISASTER WAITING TO HAPPEN.'",
+  "justificativa": "Intensidade Visual 92.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 68.0/100, Entretenimento 76.4/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "video_original_id": "asset_1ed724e0f269",
+  "arquivo_local_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_xKx6lR17rm0_xKx6lR17rm0.mp4",
+  "titulo_highlight": "'THIS WAS A DISASTER WAITING TO HAPPEN.' — Police Chases",
+  "contexto_anterior": "Cena inicia em t=363.0s. Contexto preparatório antes da ruptura em t=369.0s. Abertura com diálogo: \"This was a disaster waiting to happen.\".",
+  "descricao_acontecimento": "Sequência de Police Chases em GTA VI com preparação e reação integradas.",
+  "climax": "[STATUS: VERIFICADO] Clímax em t=369.0s — Ruptura de energia e acontecimento principal da cena.",
+  "reacao_conclusao": "Resolução em t=378.8s após clímax de energia em t=369.0s.",
+  "transcricao_completa": "This was a disaster waiting to happen.",
+  "hook_sugerido": "'THIS WAS A DISASTER WAITING TO HAPPEN.'",
+  "justificativa_selecao": "Intensidade Visual 92.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 68.0/100, Entretenimento 76.4/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "score_editorial": 77.1,
+  "retencao_audiencia": {
+    "tipo": "potencial_estimado",
+    "retencao_real_disponivel": false,
+    "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+    "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+    "score_potencial_retencao": 77.2,
+    "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+    "indicadores_estimados": {
+      "picos_audio_reacao": 40.0,
+      "mudancas_visuais_bruscas": 92.0,
+      "acontecimento_inesperado": 92.0,
+      "clareza_contexto": 90.0,
+      "ritmo_sem_zonas_mortas": 80.0
+    }
+  },
+  "classificacao_explicavel_8_criterios": {
+    "potencial_retencao": 77.2,
+    "forca_gancho_inicial": 75.4,
+    "intensidade_acontecimento": 66.0,
+    "clareza_contexto": 90.0,
+    "qualidade_climax": 71.2,
+    "forca_reacao_conclusao": 68.0,
+    "independencia_narrativa": 90.0,
+    "qualidade_audiovisual": 95.0
+  },
+  "orientacao_edicao": {
+    "layout": "SPLIT_OR_PIP_9_16",
+    "safe_zone_bottom_px": 380,
+    "target_lufs": -16.0,
+    "unsharp_filter": "3:3:0.5"
+  },
+  "elementos_audio_preservar": [
+    "Voz do streamer limpa de ruídos",
+    "Efeito sonoro do impacto / explosão",
+    "Reação vocal espontânea"
+  ],
+  "faixas_duracao": {
+    "15_20s": "360.0s a 378.0s (18.0s) — Corte dinâmico ultrarrápido para Reels",
+    "20_30s": "356.5s a 381.5s (25.0s) — Recomendado GG NO CHAT — Retenção Ouro",
+    "30_45s": "350.0s a 388.0s (38.0s) — Narrativa estendida com contexto completo",
+    "45_60s": "343.0s a 395.0s (52.0s) — Apenas se houver diálogo crucial"
+  }
+}

@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.28,Default,,0,0,0,,O QUE
+Dialogue: 0,0:00:04.30,0:00:05.72,Accent,,0,0,0,,EU FAÇO
+Dialogue: 0,0:00:05.74,0:00:06.26,Default,,0,0,0,,ESSA PORRA?
+Dialogue: 0,0:00:07.48,0:00:08.42,Accent,,0,0,0,,IGUAL BICICLETA?
+Dialogue: 0,0:00:15.00,0:00:15.72,Default,,0,0,0,,E VAI
+Dialogue: 0,0:00:15.74,0:00:16.26,Accent,,0,0,0,,FAZER O
+Dialogue: 0,0:00:16.28,0:00:16.40,Default,,0,0,0,,QUE EU
+Dialogue: 0,0:00:16.42,0:00:16.64,Accent,,0,0,0,,VOU FAZER,
+Dialogue: 0,0:00:16.66,0:00:19.98,Default,,0,0,0,,SIM! O
+Dialogue: 0,0:00:20.00,0:00:20.14,Accent,,0,0,0,,QUE VOCÊ
+Dialogue: 0,0:00:20.16,0:00:20.54,Default,,0,0,0,,QUER? UM
+Dialogue: 0,0:00:20.56,0:00:20.89,Accent,,0,0,0,,POUCO DE
+Dialogue: 0,0:00:20.91,0:00:21.70,Default,,0,0,0,,FODA. NÃO
+Dialogue: 0,0:00:21.72,0:00:22.58,Accent,,0,0,0,,HÁ MAIS
+Dialogue: 0,0:00:22.60,0:00:22.93,Default,,0,0,0,,QUE FAZER.
+Dialogue: 0,0:00:24.30,0:00:24.65,Accent,,0,0,0,,O QUE
+Dialogue: 0,0:00:24.67,0:00:24.98,Default,,0,0,0,,VOCÊ QUER?
+Dialogue: 0,0:00:25.00,0:00:32.38,Accent,,0,0,0,,O QUE
+Dialogue: 0,0:00:32.40,0:00:32.73,Default,,0,0,0,,VOCÊ QUER?
+Dialogue: 0,0:00:32.75,0:00:33.00,Accent,,0,0,0,,NÃO É
+Dialogue: 0,0:00:33.02,0:00:37.26,Default,,0,0,0,,AGORA VÁ
+Dialogue: 0,0:00:37.28,0:00:37.66,Accent,,0,0,0,,AQUI PARA
+Dialogue: 0,0:00:37.68,0:00:38.28,Default,,0,0,0,,VENDER DEPOIS.
+Dialogue: 0,0:00:40.06,0:00:40.66,Accent,,0,0,0,,SE BOLAR
+Dialogue: 0,0:00:40.68,0:00:41.24,Default,,0,0,0,,COM O
+Dialogue: 0,0:00:41.26,0:00:41.98,Accent,,0,0,0,,MERGULHO AQUI...

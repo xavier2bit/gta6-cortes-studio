@@ -27,15 +27,45 @@ wheels/
 .installed.cfg
 *.egg
 
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+*cookies*.txt
+*cookies*.db
+
 # Heavy video and audio processing outputs
 *.mp4
+*.webm
+*.mkv
+*.mp3
 *.m4a
 *.wav
-*.mp3.temp
+*.ogg
+*.opus
+*.part
+*.ytdl
 temp/
+temp_*
+lives/
+input/
+scratch/
+lab/
+GTA6_HIGHLIGHTS/
+data/research_lab/probe_5days/
+*/TEMP/
+*/CALIBRACAO/
+*/RAW/
+*/RAW_20/
+*/VIDEOS/
 output/cache/
 output/previews/
+output/audiovisual_masters/
+output/novos_masters/
+output/rea_video_04/
+output/sanitized_masters/
 output/*.mp4
+output/*.jpg
 
 # OS / Editor artifacts
 .DS_Store

@@ -1,0 +1,377 @@
+{
+  "total_eventos_visuais": 8,
+  "eventos_visuais": [
+    {
+      "timestamp_inicio": 0.0,
+      "timestamp_fim": 17.98,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 17.98s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 0.0s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 6.5,
+      "timestamp_fim": 7.5,
+      "tipo_evento": "movimentacao_intensa",
+      "descricao": "Movimentação visual de alta velocidade na cena (perseguição, manobra ou ação rápida)",
+      "evidencia_observada": "Fluxo óptico/diferença de frames atingiu pico de 51.5 (média da cena: 30.1).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 8.0,
+      "timestamp_fim": 9.0,
+      "tipo_evento": "movimentacao_intensa",
+      "descricao": "Movimentação visual de alta velocidade na cena (perseguição, manobra ou ação rápida)",
+      "evidencia_observada": "Fluxo óptico/diferença de frames atingiu pico de 49.8 (média da cena: 30.1).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 6.5,
+      "timestamp_fim": 7.3,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    },
+    {
+      "timestamp_inicio": 7.0,
+      "timestamp_fim": 7.8,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    },
+    {
+      "timestamp_inicio": 7.5,
+      "timestamp_fim": 8.3,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    },
+    {
+      "timestamp_inicio": 8.5,
+      "timestamp_fim": 9.3,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    },
+    {
+      "timestamp_inicio": 10.0,
+      "timestamp_fim": 10.8,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    }
+  ],
+  "cortes_cena": [
+    {
+      "scene_idx": 1,
+      "start": 0.0,
+      "end": 17.98,
+      "duration": 17.98
+    }
+  ],
+  "timeline_amostrada": [
+    {
+      "time": 0.0,
+      "motion_score": 0.0,
+      "luminance": 91.13,
+      "fire_ratio": 0.0063,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 0.5,
+      "motion_score": 46.51,
+      "luminance": 103.86,
+      "fire_ratio": 0.0218,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 1.0,
+      "motion_score": 38.84,
+      "luminance": 98.16,
+      "fire_ratio": 0.0278,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 1.5,
+      "motion_score": 41.9,
+      "luminance": 88.46,
+      "fire_ratio": 0.0063,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 2.0,
+      "motion_score": 19.56,
+      "luminance": 89.09,
+      "fire_ratio": 0.0076,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 2.5,
+      "motion_score": 24.82,
+      "luminance": 91.22,
+      "fire_ratio": 0.009,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 3.0,
+      "motion_score": 15.38,
+      "luminance": 90.91,
+      "fire_ratio": 0.0085,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 3.5,
+      "motion_score": 25.57,
+      "luminance": 91.37,
+      "fire_ratio": 0.0076,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 4.0,
+      "motion_score": 8.12,
+      "luminance": 91.66,
+      "fire_ratio": 0.007,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 4.5,
+      "motion_score": 28.09,
+      "luminance": 91.6,
+      "fire_ratio": 0.0079,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 5.0,
+      "motion_score": 19.5,
+      "luminance": 92.45,
+      "fire_ratio": 0.0077,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 5.5,
+      "motion_score": 6.96,
+      "luminance": 92.47,
+      "fire_ratio": 0.0071,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 6.0,
+      "motion_score": 27.51,
+      "luminance": 92.04,
+      "fire_ratio": 0.0057,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 6.5,
+      "motion_score": 48.56,
+      "luminance": 100.44,
+      "fire_ratio": 0.0054,
+      "hud_events": [
+        "critical_health_or_damage"
+      ],
+      "hud_score": 0.35
+    },
+    {
+      "time": 7.0,
+      "motion_score": 51.46,
+      "luminance": 107.41,
+      "fire_ratio": 0.0061,
+      "hud_events": [
+        "critical_health_or_damage"
+      ],
+      "hud_score": 0.35
+    },
+    {
+      "time": 7.5,
+      "motion_score": 46.77,
+      "luminance": 111.86,
+      "fire_ratio": 0.0077,
+      "hud_events": [
+        "critical_health_or_damage"
+      ],
+      "hud_score": 0.35
+    },
+    {
+      "time": 8.0,
+      "motion_score": 47.38,
+      "luminance": 124.24,
+      "fire_ratio": 0.016,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 8.5,
+      "motion_score": 49.81,
+      "luminance": 105.81,
+      "fire_ratio": 0.0106,
+      "hud_events": [
+        "critical_health_or_damage"
+      ],
+      "hud_score": 0.35
+    },
+    {
+      "time": 9.0,
+      "motion_score": 35.66,
+      "luminance": 120.84,
+      "fire_ratio": 0.0117,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 9.5,
+      "motion_score": 39.38,
+      "luminance": 136.28,
+      "fire_ratio": 0.0182,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 10.0,
+      "motion_score": 58.41,
+      "luminance": 111.98,
+      "fire_ratio": 0.0345,
+      "hud_events": [
+        "critical_health_or_damage"
+      ],
+      "hud_score": 0.35
+    },
+    {
+      "time": 10.5,
+      "motion_score": 29.04,
+      "luminance": 112.27,
+      "fire_ratio": 0.0287,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 11.0,
+      "motion_score": 15.1,
+      "luminance": 111.79,
+      "fire_ratio": 0.0233,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 11.5,
+      "motion_score": 25.71,
+      "luminance": 113.73,
+      "fire_ratio": 0.0297,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 12.0,
+      "motion_score": 38.37,
+      "luminance": 112.31,
+      "fire_ratio": 0.0151,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 12.5,
+      "motion_score": 26.63,
+      "luminance": 115.92,
+      "fire_ratio": 0.0031,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 13.0,
+      "motion_score": 23.07,
+      "luminance": 116.97,
+      "fire_ratio": 0.003,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 13.5,
+      "motion_score": 20.79,
+      "luminance": 116.51,
+      "fire_ratio": 0.0122,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 14.0,
+      "motion_score": 44.52,
+      "luminance": 131.93,
+      "fire_ratio": 0.0134,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 14.5,
+      "motion_score": 45.13,
+      "luminance": 150.91,
+      "fire_ratio": 0.004,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 15.0,
+      "motion_score": 27.72,
+      "luminance": 151.42,
+      "fire_ratio": 0.0031,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 15.5,
+      "motion_score": 33.71,
+      "luminance": 149.86,
+      "fire_ratio": 0.0056,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 16.0,
+      "motion_score": 13.11,
+      "luminance": 148.46,
+      "fire_ratio": 0.0049,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 16.5,
+      "motion_score": 14.45,
+      "luminance": 147.12,
+      "fire_ratio": 0.0048,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 17.0,
+      "motion_score": 15.23,
+      "luminance": 149.63,
+      "fire_ratio": 0.0045,
+      "hud_events": [],
+      "hud_score": 0.0
+    },
+    {
+      "time": 17.5,
+      "motion_score": 31.76,
+      "luminance": 140.5,
+      "fire_ratio": 0.0039,
+      "hud_events": [],
+      "hud_score": 0.0
+    }
+  ]
+}

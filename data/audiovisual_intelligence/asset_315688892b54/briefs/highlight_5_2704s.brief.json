@@ -1,0 +1,68 @@
+{
+  "brief_id": "brief_asset_315688892b54_5",
+  "asset_id": "asset_315688892b54",
+  "origem_autorizada": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_dMfN68hBoc8_dMfN68hBoc8.mp4",
+  "duracao_total_origem_segundos": 2894.48,
+  "in_point": 2704.8,
+  "out_point": 2724.48,
+  "duration": 19.68,
+  "duracao_corte_segundos": 19.68,
+  "climax_point": 2709,
+  "category": "Police Chases",
+  "highlight_score": 91.1,
+  "hook_title": "'WHAT THE F**K ARE YOU DOING?!'",
+  "justificativa": "Intensidade Visual 89.0/100, Sonora 90.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 90.2/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "video_original_id": "asset_315688892b54",
+  "arquivo_local_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_dMfN68hBoc8_dMfN68hBoc8.mp4",
+  "titulo_highlight": "'WHAT THE F**K ARE YOU DOING?!' — Police Chases",
+  "contexto_anterior": "Cena inicia em t=2704.8s. Contexto preparatório antes da ruptura em t=2709.0s. Abertura com diálogo: \"What the f**k are you doing?!\".",
+  "descricao_acontecimento": "Sequência de Police Chases em GTA VI com preparação e reação integradas.",
+  "climax": "[STATUS: VERIFICADO] Clímax em t=2709.0s — Ruptura de energia e acontecimento principal da cena.",
+  "reacao_conclusao": "Resolução em t=2724.5s após clímax de energia em t=2709.0s. Conclusão com fala de reação: \"I'll get shot and I'll hit you to you.\".",
+  "transcricao_completa": "What the f**k are you doing?! | Man, because if I'm getting out of here, | I'll get shot and I'll hit you to you.",
+  "hook_sugerido": "'WHAT THE F**K ARE YOU DOING?!'",
+  "justificativa_selecao": "Intensidade Visual 89.0/100, Sonora 90.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 90.2/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "score_editorial": 91.1,
+  "retencao_audiencia": {
+    "tipo": "potencial_estimado",
+    "retencao_real_disponivel": false,
+    "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+    "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+    "score_potencial_retencao": 92.7,
+    "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+    "indicadores_estimados": {
+      "picos_audio_reacao": 90.0,
+      "mudancas_visuais_bruscas": 89.0,
+      "acontecimento_inesperado": 92.0,
+      "clareza_contexto": 90.0,
+      "ritmo_sem_zonas_mortas": 90.0
+    }
+  },
+  "classificacao_explicavel_8_criterios": {
+    "potencial_retencao": 92.7,
+    "forca_gancho_inicial": 91.5,
+    "intensidade_acontecimento": 89.5,
+    "clareza_contexto": 90.0,
+    "qualidade_climax": 91.2,
+    "forca_reacao_conclusao": 100.0,
+    "independencia_narrativa": 90.0,
+    "qualidade_audiovisual": 95.0
+  },
+  "orientacao_edicao": {
+    "layout": "SPLIT_OR_PIP_9_16",
+    "safe_zone_bottom_px": 380,
+    "target_lufs": -16.0,
+    "unsharp_filter": "3:3:0.5"
+  },
+  "elementos_audio_preservar": [
+    "Voz do streamer limpa de ruídos",
+    "Efeito sonoro do impacto / explosão",
+    "Reação vocal espontânea"
+  ],
+  "faixas_duracao": {
+    "15_20s": "2700.0s a 2718.0s (18.0s) — Corte dinâmico ultrarrápido para Reels",
+    "20_30s": "2696.5s a 2721.5s (25.0s) — Recomendado GG NO CHAT — Retenção Ouro",
+    "30_45s": "2690.0s a 2728.0s (38.0s) — Narrativa estendida com contexto completo",
+    "45_60s": "2683.0s a 2735.0s (52.0s) — Apenas se houver diálogo crucial"
+  }
+}

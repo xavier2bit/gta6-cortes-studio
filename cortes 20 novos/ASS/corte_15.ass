@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.52,Default,,0,0,0,,MET O
+Dialogue: 0,0:00:00.52,0:00:01.56,Accent,,0,0,0,,PÉ E
+Dialogue: 0,0:00:01.56,0:00:01.82,Default,,0,0,0,,JÁ VAMOS
+Dialogue: 0,0:00:01.82,0:00:02.32,Accent,,0,0,0,,TIRAR A
+Dialogue: 0,0:00:02.32,0:00:03.04,Default,,0,0,0,,MASTRA DE
+Dialogue: 0,0:00:03.04,0:00:05.92,Accent,,0,0,0,,IDOSO. LET'S
+Dialogue: 0,0:00:05.92,0:00:11.02,Default,,0,0,0,,GO! AGORA
+Dialogue: 0,0:00:11.02,0:00:11.68,Accent,,0,0,0,,VAMOS MUDAR,
+Dialogue: 0,0:00:11.90,0:00:14.16,Default,,0,0,0,,GALERA. PARA
+Dialogue: 0,0:00:14.16,0:00:14.80,Accent,,0,0,0,,A LUCIA.
+Dialogue: 0,0:00:15.62,0:00:16.22,Default,,0,0,0,,VAMOS PARA
+Dialogue: 0,0:00:16.22,0:00:16.66,Accent,,0,0,0,,O PRÓXIMO.
+Dialogue: 0,0:00:16.84,0:00:17.28,Default,,0,0,0,,LET'S GO!
+Dialogue: 0,0:00:22.12,0:00:22.70,Accent,,0,0,0,,ENTRA NO
+Dialogue: 0,0:00:22.70,0:00:23.04,Default,,0,0,0,,MEU BANCO.
+Dialogue: 0,0:00:23.70,0:00:24.22,Accent,,0,0,0,,SÓ VAMOS.
+Dialogue: 0,0:00:24.68,0:00:25.20,Default,,0,0,0,,VOU COM
+Dialogue: 0,0:00:25.20,0:00:25.56,Accent,,0,0,0,,A LUCIA
+Dialogue: 0,0:00:25.56,0:00:26.18,Default,,0,0,0,,BEM LOUCA
+Dialogue: 0,0:00:26.18,0:00:27.46,Accent,,0,0,0,,AQUI. JÁ
+Dialogue: 0,0:00:27.46,0:00:27.86,Default,,0,0,0,,PEGA ESSA
+Dialogue: 0,0:00:27.86,0:00:28.40,Accent,,0,0,0,,ACA AQUI.
+Dialogue: 0,0:00:29.08,0:00:32.24,Default,,0,0,0,,VAI! TODO
+Dialogue: 0,0:00:32.24,0:00:32.68,Accent,,0,0,0,,MUNDO PÔR
+Dialogue: 0,0:00:32.68,0:00:32.86,Default,,0,0,0,,NA MÃO
+Dialogue: 0,0:00:32.86,0:00:33.36,Accent,,0,0,0,,POR ALTO.
+Dialogue: 0,0:00:34.44,0:00:35.46,Default,,0,0,0,,NÃO PÔR
+Dialogue: 0,0:00:35.46,0:00:35.80,Accent,,0,0,0,,ALTO!

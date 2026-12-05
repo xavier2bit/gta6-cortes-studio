@@ -1,0 +1,68 @@
+{
+  "brief_id": "brief_asset_7bf4acedb658_5",
+  "asset_id": "asset_7bf4acedb658",
+  "origem_autorizada": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_3YETsdE8p1M_3YETsdE8p1M.mp4",
+  "duracao_total_origem_segundos": 1222.65,
+  "in_point": 57.0,
+  "out_point": 72.0,
+  "duration": 15.0,
+  "duracao_corte_segundos": 15.0,
+  "climax_point": 63,
+  "category": "Epic Moments",
+  "highlight_score": 52.8,
+  "hook_title": "MOMENTO VIRAL: REAÇÃO AO VIVO",
+  "justificativa": "Intensidade Visual 45.0/100, Sonora 40.0/100, Surpresa 50.0/100, Clareza 75.0/100, Reação 60.0/100, Entretenimento 45.0/100, Sem Contexto 65.0/100. Motivo: Momento de destaque visual com impacto equilibrado na cena.",
+  "video_original_id": "asset_7bf4acedb658",
+  "arquivo_local_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_3YETsdE8p1M_3YETsdE8p1M.mp4",
+  "titulo_highlight": "MOMENTO VIRAL: REAÇÃO AO VIVO — Epic Moments",
+  "contexto_anterior": "Cena inicia em t=57.0s. Contexto preparatório antes da ruptura em t=63.0s.",
+  "descricao_acontecimento": "Sequência de Epic Moments em GTA VI com preparação e reação integradas.",
+  "climax": "[STATUS: VERIFICADO] Clímax em t=63.0s — Ruptura de energia e acontecimento principal da cena.",
+  "reacao_conclusao": "Resolução em t=72.0s após clímax de energia em t=63.0s.",
+  "transcricao_completa": "[STATUS: NÃO DISPONÍVEL] Sem falas detectadas no trecho.",
+  "hook_sugerido": "MOMENTO VIRAL: REAÇÃO AO VIVO",
+  "justificativa_selecao": "Intensidade Visual 45.0/100, Sonora 40.0/100, Surpresa 50.0/100, Clareza 75.0/100, Reação 60.0/100, Entretenimento 45.0/100, Sem Contexto 65.0/100. Motivo: Momento de destaque visual com impacto equilibrado na cena.",
+  "score_editorial": 52.8,
+  "retencao_audiencia": {
+    "tipo": "potencial_estimado",
+    "retencao_real_disponivel": false,
+    "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+    "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+    "score_potencial_retencao": 58.0,
+    "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+    "indicadores_estimados": {
+      "picos_audio_reacao": 40.0,
+      "mudancas_visuais_bruscas": 45.0,
+      "acontecimento_inesperado": 50.0,
+      "clareza_contexto": 75.0,
+      "ritmo_sem_zonas_mortas": 75.0
+    }
+  },
+  "classificacao_explicavel_8_criterios": {
+    "potencial_retencao": 58.0,
+    "forca_gancho_inicial": 50.0,
+    "intensidade_acontecimento": 42.5,
+    "clareza_contexto": 75.0,
+    "qualidade_climax": 50.0,
+    "forca_reacao_conclusao": 60.0,
+    "independencia_narrativa": 65.0,
+    "qualidade_audiovisual": 95.0
+  },
+  "orientacao_edicao": {
+    "layout": "SPLIT_OR_PIP_9_16",
+    "safe_zone_bottom_px": 380,
+    "target_lufs": -16.0,
+    "unsharp_filter": "3:3:0.5"
+  },
+  "elementos_audio_preservar": [
+    "Voz do streamer limpa de ruídos",
+    "Efeito sonoro do impacto / explosão",
+    "Reação vocal espontânea"
+  ],
+  "faixas_duracao": {
+    "15_20s": "54.0s a 72.0s (18.0s) — Corte dinâmico ultrarrápido para Reels",
+    "20_30s": "50.5s a 75.5s (25.0s) — Recomendado GG NO CHAT — Retenção Ouro",
+    "30_45s": "44.0s a 82.0s (38.0s) — Narrativa estendida com contexto completo",
+    "45_60s": "37.0s a 89.0s (52.0s) — Apenas se houver diálogo crucial"
+  }
+}

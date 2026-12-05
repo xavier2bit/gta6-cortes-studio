@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #2: 'THIS WAS A DISASTER WAITING TO HAPPEN.'",
+  "2_categoria": "Police Chases",
+  "3_timestamp_inicial_final": "363.00s até 378.82s",
+  "4_duracao_sugerida": "15.8 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Police Chases) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] ''THIS WAS A DISASTER WAITING TO HAPPEN.'' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=369.0s — Ruptura de energia e acontecimento principal da cena.",
+  "8_desfecho": "Resolução em t=378.8s após clímax de energia em t=369.0s.",
+  "9_falas_relevantes": "\"This was a disaster waiting to happen.\" (375.84s)",
+  "10_eventos_sonoros": "[STATUS: VERIFICADO] Trilha sonora contínua sem picos isolados.",
+  "11_eventos_visuais": "mudanca_de_cena (341.6s) | mudanca_de_cena (365.4s) | mudanca_de_cena (375.67s) | mudanca_de_cena (377.07s) | movimentacao_intensa (376.0s) | explosao_ou_clarao (375.5s) | tela_morte_wasted (365.0s) | tela_morte_wasted (365.5s) | tela_morte_wasted (366.0s) | tela_morte_wasted (366.5s) | tela_morte_wasted (367.0s) | tela_morte_wasted (367.5s) | tela_morte_wasted (368.0s) | tela_morte_wasted (368.5s) | tela_morte_wasted (369.0s) | tela_morte_wasted (369.5s) | tela_morte_wasted (370.0s) | tela_morte_wasted (371.0s) | tela_morte_wasted (371.5s) | tela_morte_wasted (372.0s) | tela_morte_wasted (372.5s) | tela_morte_wasted (373.0s) | tela_morte_wasted (373.5s) | tela_morte_wasted (374.0s) | tela_morte_wasted (374.5s) | tela_morte_wasted (375.0s) | estrelas_policia_ativas (378.0s)",
+  "12_highlight_score": 77.1,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 92.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 68.0/100, Entretenimento 76.4/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "14_confianca_da_analise": "MODERADA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 363.00s (alinhado a pausa). Ponto ótimo de saída: 378.82s (após o desfecho). Não cortar antes de 369.00s."
+}

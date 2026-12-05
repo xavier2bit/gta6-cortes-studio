@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #5: 'WHAT THE F**K ARE YOU DOING?!'",
+  "2_categoria": "Police Chases",
+  "3_timestamp_inicial_final": "2704.80s até 2724.48s",
+  "4_duracao_sugerida": "19.7 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Police Chases) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] ''WHAT THE F**K ARE YOU DOING?!'' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=2709.0s — Ruptura de energia e acontecimento principal da cena.",
+  "8_desfecho": "Resolução em t=2724.5s após clímax de energia em t=2709.0s. Conclusão com fala de reação: \"I'll get shot and I'll hit you to you.\".",
+  "9_falas_relevantes": "\"What the f**k are you doing?!\" (2705.2s) | \"Man, because if I'm getting out of here,\" (2720.8s) | \"I'll get shot and I'll hit you to you.\" (2724.38s)",
+  "10_eventos_sonoros": "scream_or_shout (2715.6s) | scream_or_shout (2715.85s) | loud_burst (2717.85s)",
+  "11_eventos_visuais": "mudanca_de_cena (2701.0s) | mudanca_de_cena (2709.25s) | mudanca_de_cena (2710.75s) | mudanca_de_cena (2711.75s) | mudanca_de_cena (2716.25s) | mudanca_de_cena (2718.25s) | mudanca_de_cena (2720.25s) | movimentacao_intensa (2711.0s) | movimentacao_intensa (2715.5s) | estrelas_policia_ativas (2703.5s) | estrelas_policia_ativas (2704.0s) | estrelas_policia_ativas (2704.5s) | estrelas_policia_ativas (2705.0s) | estrelas_policia_ativas (2705.5s) | estrelas_policia_ativas (2706.0s) | estrelas_policia_ativas (2706.5s) | estrelas_policia_ativas (2707.0s) | estrelas_policia_ativas (2707.5s) | estrelas_policia_ativas (2708.0s) | estrelas_policia_ativas (2708.5s) | estrelas_policia_ativas (2709.0s) | tela_morte_wasted (2709.0s) | estrelas_policia_ativas (2709.5s) | tela_morte_wasted (2709.5s) | estrelas_policia_ativas (2710.0s) | tela_morte_wasted (2710.0s) | estrelas_policia_ativas (2710.5s) | tela_morte_wasted (2716.0s) | tela_morte_wasted (2716.5s) | tela_morte_wasted (2717.0s) | tela_morte_wasted (2717.5s) | dano_critico_vida (2723.0s)",
+  "12_highlight_score": 91.1,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 89.0/100, Sonora 90.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 90.2/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "14_confianca_da_analise": "MÉDIA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 2704.80s (alinhado a pausa). Ponto ótimo de saída: 2724.48s (após o desfecho). Não cortar antes de 2709.00s."
+}

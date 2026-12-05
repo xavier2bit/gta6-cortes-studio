@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #6: 'OH MY, OH MY, WHAT THE FUCK IS THIS?'",
+  "2_categoria": "Fails",
+  "3_timestamp_inicial_final": "93.55s até 121.43s",
+  "4_duracao_sugerida": "27.9 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Fails) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] ''OH MY, OH MY, WHAT THE FUCK IS THIS?'' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=103.0s — Ruptura de energia e acontecimento principal da cena.",
+  "8_desfecho": "Resolução em t=121.4s após clímax de energia em t=103.0s. Conclusão com fala de reação: \"You don't like that?\".",
+  "9_falas_relevantes": "\"Oh my, oh my, what the fuck is this?\" (93.95s) | \"Oh my god!\" (96.75s) | \"The only fan is the airplane down.\" (99.85s) | \"Don't you open it.\" (104.14s) | \"It doesn't matter.\" (107.8s) | \"It doesn't matter.\" (109.4s) | \"It doesn't matter.\" (110.52s) | \"Hold the fuck up, I'm gonna land this.\" (114.1s) | \"Oh my god!\" (116.52s) | \"You don't like that?\" (120.83s)",
+  "10_eventos_sonoros": "loud_burst (119.35s)",
+  "11_eventos_visuais": "mudanca_de_cena (90.3s) | mudanca_de_cena (117.83s) | movimentacao_intensa (98.5s) | tela_morte_wasted (98.5s) | tela_morte_wasted (99.0s) | dano_critico_vida (101.0s) | dano_critico_vida (101.5s) | tela_morte_wasted (102.0s) | tela_morte_wasted (102.5s) | dano_critico_vida (103.0s) | tela_morte_wasted (103.0s) | dano_critico_vida (103.5s) | tela_morte_wasted (103.5s) | tela_morte_wasted (104.0s) | dano_critico_vida (105.0s) | dano_critico_vida (105.5s) | dano_critico_vida (107.0s) | dano_critico_vida (107.5s) | dano_critico_vida (109.0s) | dano_critico_vida (109.5s) | dano_critico_vida (111.0s) | dano_critico_vida (111.5s) | dano_critico_vida (113.0s) | dano_critico_vida (113.5s) | dano_critico_vida (115.0s) | dano_critico_vida (115.5s) | dano_critico_vida (117.0s) | dano_critico_vida (117.5s) | dano_critico_vida (119.0s) | dano_critico_vida (119.5s) | tela_morte_wasted (120.5s) | dano_critico_vida (121.0s)",
+  "12_highlight_score": 74.3,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 67.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 66.4/100, Sem Contexto 90.0/100. Motivo: Morte do jogador ou falha catastrófica confirmada por desaturação da tela.",
+  "14_confianca_da_analise": "MÉDIA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 93.55s (alinhado a pausa). Ponto ótimo de saída: 121.43s (após o desfecho). Não cortar antes de 103.00s."
+}

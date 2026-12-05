@@ -1,0 +1,65 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.28,Default,,0,0,0,,QUANDO ISSO
+Dialogue: 0,0:00:00.28,0:00:01.32,Accent,,0,0,0,,ACONTECE, VOCÊ
+Dialogue: 0,0:00:01.32,0:00:01.48,Default,,0,0,0,,ESTÁ NA
+Dialogue: 0,0:00:01.48,0:00:01.84,Accent,,0,0,0,,SUA MÃO.
+Dialogue: 0,0:00:01.98,0:00:02.40,Default,,0,0,0,,VOCÊ PRECISA
+Dialogue: 0,0:00:02.40,0:00:03.02,Accent,,0,0,0,,DESCER A
+Dialogue: 0,0:00:03.02,0:00:03.18,Default,,0,0,0,,SUA FORMA.
+Dialogue: 0,0:00:03.62,0:00:04.00,Accent,,0,0,0,,NÓS NÃO
+Dialogue: 0,0:00:04.00,0:00:04.22,Default,,0,0,0,,PODEMOS AJUDAR
+Dialogue: 0,0:00:04.22,0:00:05.08,Accent,,0,0,0,,VOCÊ. NÃO
+Dialogue: 0,0:00:05.08,0:00:05.56,Default,,0,0,0,,QUERO TER
+Dialogue: 0,0:00:05.56,0:00:06.44,Accent,,0,0,0,,UMA MASSA
+Dialogue: 0,0:00:06.44,0:00:06.72,Default,,0,0,0,,DE UM
+Dialogue: 0,0:00:06.72,0:00:07.28,Accent,,0,0,0,,POUCO DE
+Dialogue: 0,0:00:07.28,0:00:07.74,Default,,0,0,0,,BILHÕES DE
+Dialogue: 0,0:00:07.74,0:00:09.36,Accent,,0,0,0,,PESSOAS. DALI.
+Dialogue: 0,0:00:09.80,0:00:11.08,Default,,0,0,0,,DALI. VAMOS
+Dialogue: 0,0:00:11.08,0:00:11.52,Accent,,0,0,0,,FAZER ISSO.
+Dialogue: 0,0:00:11.78,0:00:12.66,Default,,0,0,0,,ENTÃO, O
+Dialogue: 0,0:00:12.66,0:00:12.82,Accent,,0,0,0,,QUE ESTAMOS
+Dialogue: 0,0:00:12.82,0:00:13.72,Default,,0,0,0,,PENSANDO? VAMOS
+Dialogue: 0,0:00:13.72,0:00:14.38,Accent,,0,0,0,,DE QUE?
+Dialogue: 0,0:00:14.50,0:00:14.72,Default,,0,0,0,,PORTA DA
+Dialogue: 0,0:00:14.72,0:00:15.16,Accent,,0,0,0,,FRENTE O
+Dialogue: 0,0:00:15.16,0:00:16.12,Default,,0,0,0,,LATERAL. MANO,
+Dialogue: 0,0:00:16.18,0:00:16.56,Accent,,0,0,0,,AGORA EU
+Dialogue: 0,0:00:16.56,0:00:16.82,Default,,0,0,0,,QUE VOU
+Dialogue: 0,0:00:16.82,0:00:17.04,Accent,,0,0,0,,TER QUE
+Dialogue: 0,0:00:17.04,0:00:17.80,Default,,0,0,0,,PLANEJAR, MANO.
+Dialogue: 0,0:00:18.40,0:00:19.04,Accent,,0,0,0,,VAMOS COLOCAR
+Dialogue: 0,0:00:19.04,0:00:19.36,Default,,0,0,0,,A CABEÇA
+Dialogue: 0,0:00:19.36,0:00:20.06,Accent,,0,0,0,,PRA FUNCIONAR
+Dialogue: 0,0:00:20.06,0:00:20.68,Default,,0,0,0,,AQUI, TROPA.
+Dialogue: 0,0:00:21.08,0:00:21.40,Accent,,0,0,0,,CARA, A
+Dialogue: 0,0:00:21.40,0:00:21.72,Default,,0,0,0,,PORTA DA
+Dialogue: 0,0:00:21.72,0:00:22.20,Accent,,0,0,0,,FRENTE NUNCA
+Dialogue: 0,0:00:22.20,0:00:22.46,Default,,0,0,0,,É UMA
+Dialogue: 0,0:00:22.46,0:00:22.96,Accent,,0,0,0,,BOA, VÉI.
+Dialogue: 0,0:00:23.10,0:00:23.42,Default,,0,0,0,,NUNCA É
+Dialogue: 0,0:00:23.42,0:00:23.82,Accent,,0,0,0,,UMA BOA.
+Dialogue: 0,0:00:24.40,0:00:25.08,Default,,0,0,0,,MAS NÃO
+Dialogue: 0,0:00:25.08,0:00:26.30,Accent,,0,0,0,,É UMA
+Dialogue: 0,0:00:26.30,0:00:26.52,Default,,0,0,0,,BOA. BOM,
+Dialogue: 0,0:00:26.70,0:00:27.04,Accent,,0,0,0,,VOCÊ PODE
+Dialogue: 0,0:00:27.04,0:00:27.72,Default,,0,0,0,,QUEPAR A
+Dialogue: 0,0:00:27.72,0:00:28.30,Accent,,0,0,0,,MASCARA. VAMOS
+Dialogue: 0,0:00:28.30,0:00:28.78,Default,,0,0,0,,QUEPAR A
+Dialogue: 0,0:00:28.78,0:00:29.28,Accent,,0,0,0,,MASCARA DE
+Dialogue: 0,0:00:29.28,0:00:29.86,Default,,0,0,0,,2? VAMOS
+Dialogue: 0,0:00:29.86,0:00:30.58,Accent,,0,0,0,,QUEPAR A
+Dialogue: 0,0:00:30.58,0:00:32.84,Default,,0,0,0,,MASCARA DE
+Dialogue: 0,0:00:32.84,0:00:35.28,Accent,,0,0,0,,2?

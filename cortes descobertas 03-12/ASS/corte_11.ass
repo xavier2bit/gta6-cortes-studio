@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.26,Default,,0,0,0,,TORRE DE
+Dialogue: 0,0:00:00.28,0:00:01.44,Accent,,0,0,0,,PESQUISA ABANDONADA.
+Dialogue: 0,0:00:01.60,0:00:01.98,Default,,0,0,0,,QUE QUE
+Dialogue: 0,0:00:02.00,0:00:02.70,Accent,,0,0,0,,ISSO AQUI,
+Dialogue: 0,0:00:02.96,0:00:03.68,Default,,0,0,0,,PARCEIRO? TEM
+Dialogue: 0,0:00:03.70,0:00:03.96,Accent,,0,0,0,,UM QUE
+Dialogue: 0,0:00:03.98,0:00:04.92,Default,,0,0,0,,TÁ SUBLINHADO
+Dialogue: 0,0:00:04.94,0:00:05.30,Accent,,0,0,0,,ALI, Ó,
+Dialogue: 0,0:00:05.38,0:00:06.08,Default,,0,0,0,,EM AMARELO.
+Dialogue: 0,0:00:06.46,0:00:06.82,Accent,,0,0,0,,LEONI DA
+Dialogue: 0,0:00:06.84,0:00:08.76,Default,,0,0,0,,BLUIE. 25
+Dialogue: 0,0:00:08.78,0:00:10.06,Accent,,0,0,0,,KG, SUCESSO.
+Dialogue: 0,0:00:10.56,0:00:11.34,Default,,0,0,0,,CARAMBA, 25
+Dialogue: 0,0:00:11.36,0:00:14.32,Accent,,0,0,0,,KG! MANO,
+Dialogue: 0,0:00:14.38,0:00:14.94,Default,,0,0,0,,PERAÍ. SÃO
+Dialogue: 0,0:00:14.96,0:00:15.66,Accent,,0,0,0,,CARANGUEJOS AQUI.
+Dialogue: 0,0:00:15.94,0:00:16.12,Default,,0,0,0,,MAS, É
+Dialogue: 0,0:00:16.14,0:00:16.50,Accent,,0,0,0,,PEGAR ESSE
+Dialogue: 0,0:00:16.52,0:00:17.02,Default,,0,0,0,,CARANGUEJO AQUI.
+Dialogue: 0,0:00:19.24,0:00:19.74,Accent,,0,0,0,,DÁ PRA
+Dialogue: 0,0:00:19.76,0:00:20.02,Default,,0,0,0,,COMER O
+Dialogue: 0,0:00:20.04,0:00:20.64,Accent,,0,0,0,,CARANGUEJO? AH,
+Dialogue: 0,0:00:20.74,0:00:21.70,Default,,0,0,0,,REMESSAR, SOLTAR.
+Dialogue: 0,0:00:23.72,0:00:24.32,Accent,,0,0,0,,VELHO, SERÁ
+Dialogue: 0,0:00:24.34,0:00:24.54,Default,,0,0,0,,QUE SÃO
+Dialogue: 0,0:00:24.56,0:00:25.16,Accent,,0,0,0,,EXPERIMENTOS COM
+Dialogue: 0,0:00:25.18,0:00:26.08,Default,,0,0,0,,CARANGUEJOS, VÉI?
+Dialogue: 0,0:00:26.20,0:00:26.70,Accent,,0,0,0,,AH, MEU
+Dialogue: 0,0:00:26.72,0:00:27.16,Default,,0,0,0,,DEUS DO
+Dialogue: 0,0:00:27.18,0:00:27.82,Accent,,0,0,0,,CÉU. AH,
+Dialogue: 0,0:00:27.98,0:00:28.50,Default,,0,0,0,,ESCOU, VÉI.
+Dialogue: 0,0:00:28.58,0:00:29.04,Accent,,0,0,0,,AH, ESCOU
+Dialogue: 0,0:00:29.06,0:00:29.40,Default,,0,0,0,,DE VEZ,
+Dialogue: 0,0:00:29.52,0:00:29.94,Accent,,0,0,0,,CARA. SERÁ
+Dialogue: 0,0:00:29.96,0:00:30.18,Default,,0,0,0,,QUE É
+Dialogue: 0,0:00:30.20,0:00:30.88,Accent,,0,0,0,,ESSES BICHIGANTES?
+Dialogue: 0,0:00:32.76,0:00:33.24,Default,,0,0,0,,P***, QUE
+Dialogue: 0,0:00:33.26,0:00:33.78,Accent,,0,0,0,,VOA? ESSE
+Dialogue: 0,0:00:33.80,0:00:34.24,Default,,0,0,0,,LUGAR TÁ
+Dialogue: 0,0:00:34.26,0:00:34.70,Accent,,0,0,0,,COM CLIMA
+Dialogue: 0,0:00:34.72,0:00:35.08,Default,,0,0,0,,MEIO RUIM,
+Dialogue: 0,0:00:35.22,0:00:35.54,Accent,,0,0,0,,NÉ? QUE
+Dialogue: 0,0:00:35.56,0:00:36.88,Default,,0,0,0,,QUER REBARBADORA?
+Dialogue: 0,0:00:37.40,0:00:37.66,Accent,,0,0,0,,AH, VER
+Dialogue: 0,0:00:37.68,0:00:38.14,Default,,0,0,0,,SE TROUXE.

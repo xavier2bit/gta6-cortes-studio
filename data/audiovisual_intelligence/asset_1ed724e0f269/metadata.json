@@ -1,0 +1,21 @@
+{
+  "asset_id": "asset_1ed724e0f269",
+  "arquivo_origem": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_xKx6lR17rm0_xKx6lR17rm0.mp4",
+  "nome_arquivo": "youtube_xKx6lR17rm0_xKx6lR17rm0.mp4",
+  "tamanho_bytes": 97578685,
+  "tamanho_mb": 93.06,
+  "duracao_segundos": 1174.26,
+  "largura": 640,
+  "altura": 360,
+  "fps": 30.0,
+  "proporcao_aspecto": 1.778,
+  "is_vertical": false,
+  "orientacao_status": "FORMATO_HORIZONTAL_CONFIRMADO",
+  "codec_video": "h264",
+  "codec_audio": "aac",
+  "canais_audio": 2,
+  "sample_rate_audio": 44100,
+  "taxa_bits_total": 664786,
+  "integridade_verificada": true,
+  "ingestado_em_utc": "2026-12-01T03:02:09.342028+00:00"
+}

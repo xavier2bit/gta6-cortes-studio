@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #1: 'DAGA A MORTO!'",
+  "2_categoria": "Insane Gameplay",
+  "3_timestamp_inicial_final": "2.00s até 17.98s",
+  "4_duracao_sugerida": "16.0 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Insane Gameplay) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] ''DAGA A MORTO!'' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=8.0s — Pico de energia com ruptura do acontecimento.",
+  "8_desfecho": "[STATUS: VERIFICADO] Resolução em t=18.0s. Conclusão da manobra, estabilização do áudio ou comentário de alívio/reação.",
+  "9_falas_relevantes": "\"Daga a morto!\" (2.0s) | \"Daga a morto, porque só, porque é bramato!\" (4.02s) | \"A polícia!\" (8.08s) | \"Vamo!\" (9.42s) | \"Tô, a polícia!\" (10.0s) | \"Vou pegar essa pistola, gente.\" (12.66s) | \"Peguei!\" (14.76s) | \"Cê é louco, mandou estranho, já!\" (16.6s)",
+  "10_eventos_sonoros": "[STATUS: VERIFICADO] Trilha sonora contínua sem picos isolados.",
+  "11_eventos_visuais": "mudanca_de_cena (0.0s) | movimentacao_intensa (6.5s) | movimentacao_intensa (8.0s) | dano_critico_vida (6.5s) | dano_critico_vida (7.0s) | dano_critico_vida (7.5s) | dano_critico_vida (8.5s) | dano_critico_vida (10.0s)",
+  "12_highlight_score": 71.1,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 89.0/100, Sonora 40.0/100, Surpresa 50.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 62.6/100, Sem Contexto 80.0/100. Motivo: Movimentação rápida e manobras mecânicas contínuas na cena.",
+  "14_confianca_da_analise": "MODERADA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 2.00s (alinhado a pausa). Ponto ótimo de saída: 17.98s (após o desfecho). Não cortar antes de 8.00s."
+}

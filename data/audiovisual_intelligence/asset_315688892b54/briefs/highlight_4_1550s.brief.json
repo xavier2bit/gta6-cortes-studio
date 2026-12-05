@@ -1,0 +1,68 @@
+{
+  "brief_id": "brief_asset_315688892b54_4",
+  "asset_id": "asset_315688892b54",
+  "origem_autorizada": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_dMfN68hBoc8_dMfN68hBoc8.mp4",
+  "duracao_total_origem_segundos": 2894.48,
+  "in_point": 1550.36,
+  "out_point": 1576.84,
+  "duration": 26.48,
+  "duracao_corte_segundos": 26.48,
+  "climax_point": 1558,
+  "category": "Police Chases",
+  "highlight_score": 74.3,
+  "hook_title": "THE POLICE CAN'T POLICE, JUST GIVE ME AN...",
+  "justificativa": "Intensidade Visual 67.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 66.4/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "video_original_id": "asset_315688892b54",
+  "arquivo_local_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_dMfN68hBoc8_dMfN68hBoc8.mp4",
+  "titulo_highlight": "THE POLICE CAN'T POLICE, JUST GIVE ME AN... — Police Chases",
+  "contexto_anterior": "Cena inicia em t=1550.4s. Contexto preparatório antes da ruptura em t=1558.0s. Abertura com diálogo: \"The police can't police, just give me an alarm\".",
+  "descricao_acontecimento": "Sequência de Police Chases em GTA VI com preparação e reação integradas.",
+  "climax": "[STATUS: VERIFICADO] Clímax em t=1558.0s — Ruptura de energia e acontecimento principal da cena.",
+  "reacao_conclusao": "Resolução em t=1576.8s após clímax de energia em t=1558.0s. Conclusão com fala de reação: \"And it's got it, it's got it\".",
+  "transcricao_completa": "The police can't police, just give me an alarm | No, no, we can't be nice, be nice, damn | Police take it back home, I say my gear | Is he doing it? | And it's got it, it's got it",
+  "hook_sugerido": "THE POLICE CAN'T POLICE, JUST GIVE ME AN...",
+  "justificativa_selecao": "Intensidade Visual 67.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 66.4/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "score_editorial": 74.3,
+  "retencao_audiencia": {
+    "tipo": "potencial_estimado",
+    "retencao_real_disponivel": false,
+    "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+    "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+    "score_potencial_retencao": 80.8,
+    "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+    "indicadores_estimados": {
+      "picos_audio_reacao": 40.0,
+      "mudancas_visuais_bruscas": 67.0,
+      "acontecimento_inesperado": 92.0,
+      "clareza_contexto": 90.0,
+      "ritmo_sem_zonas_mortas": 100.0
+    }
+  },
+  "classificacao_explicavel_8_criterios": {
+    "potencial_retencao": 80.8,
+    "forca_gancho_inicial": 64.2,
+    "intensidade_acontecimento": 53.5,
+    "clareza_contexto": 90.0,
+    "qualidade_climax": 71.2,
+    "forca_reacao_conclusao": 100.0,
+    "independencia_narrativa": 90.0,
+    "qualidade_audiovisual": 95.0
+  },
+  "orientacao_edicao": {
+    "layout": "SPLIT_OR_PIP_9_16",
+    "safe_zone_bottom_px": 380,
+    "target_lufs": -16.0,
+    "unsharp_filter": "3:3:0.5"
+  },
+  "elementos_audio_preservar": [
+    "Voz do streamer limpa de ruídos",
+    "Efeito sonoro do impacto / explosão",
+    "Reação vocal espontânea"
+  ],
+  "faixas_duracao": {
+    "15_20s": "1549.0s a 1567.0s (18.0s) — Corte dinâmico ultrarrápido para Reels",
+    "20_30s": "1545.5s a 1570.5s (25.0s) — Recomendado GG NO CHAT — Retenção Ouro",
+    "30_45s": "1539.0s a 1577.0s (38.0s) — Narrativa estendida com contexto completo",
+    "45_60s": "1532.0s a 1584.0s (52.0s) — Apenas se houver diálogo crucial"
+  }
+}

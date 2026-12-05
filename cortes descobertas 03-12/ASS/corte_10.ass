@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.06,Default,,0,0,0,,O QUE
+Dialogue: 0,0:00:00.08,0:00:00.16,Accent,,0,0,0,,É ISSO?
+Dialogue: 0,0:00:00.78,0:00:01.32,Default,,0,0,0,,ESTAMOS COM
+Dialogue: 0,0:00:01.34,0:00:02.02,Accent,,0,0,0,,UM PEDAÇO
+Dialogue: 0,0:00:02.04,0:00:02.37,Default,,0,0,0,,DE ESPALHANTE
+Dialogue: 0,0:00:02.39,0:00:03.48,Accent,,0,0,0,,AGORA. MAS
+Dialogue: 0,0:00:03.50,0:00:03.72,Default,,0,0,0,,ISSO PODE
+Dialogue: 0,0:00:03.74,0:00:03.94,Accent,,0,0,0,,SER O
+Dialogue: 0,0:00:03.96,0:00:05.00,Default,,0,0,0,,CAMINHO. CASAR
+Dialogue: 0,0:00:05.02,0:00:05.66,Accent,,0,0,0,,GRANDE DA
+Dialogue: 0,0:00:05.68,0:00:07.68,Default,,0,0,0,,FEBRE. OH,
+Dialogue: 0,0:00:07.86,0:00:09.18,Accent,,0,0,0,,CHEIO, COMO
+Dialogue: 0,0:00:09.20,0:00:09.40,Default,,0,0,0,,VOCÊ É?
+Dialogue: 0,0:00:10.36,0:00:11.08,Accent,,0,0,0,,EU ESPERO
+Dialogue: 0,0:00:11.10,0:00:12.42,Default,,0,0,0,,ISSO. EU
+Dialogue: 0,0:00:12.44,0:00:12.60,Accent,,0,0,0,,VOU TE
+Dialogue: 0,0:00:12.62,0:00:13.04,Default,,0,0,0,,MOSTRAR, OK?
+Dialogue: 0,0:00:14.04,0:00:14.86,Accent,,0,0,0,,OK, GENTE.
+Dialogue: 0,0:00:15.90,0:00:16.60,Default,,0,0,0,,PRONTO PARA
+Dialogue: 0,0:00:16.62,0:00:17.88,Accent,,0,0,0,,VOCÊS. AH,
+Dialogue: 0,0:00:17.92,0:00:19.72,Default,,0,0,0,,CHEIO, MEU
+Dialogue: 0,0:00:19.74,0:00:21.46,Accent,,0,0,0,,QUARTO DESGRAÇA.
+Dialogue: 0,0:00:21.60,0:00:22.06,Default,,0,0,0,,MEU DEUS
+Dialogue: 0,0:00:22.08,0:00:22.52,Accent,,0,0,0,,DO CÉU.
+Dialogue: 0,0:00:23.08,0:00:24.30,Default,,0,0,0,,QUE QUARTO?
+Dialogue: 0,0:00:24.50,0:00:25.28,Accent,,0,0,0,,NOSSA SENHORA,
+Dialogue: 0,0:00:25.50,0:00:25.78,Default,,0,0,0,,CASA É
+Dialogue: 0,0:00:25.80,0:00:26.40,Accent,,0,0,0,,MUITO GIGANTE.
+Dialogue: 0,0:00:26.60,0:00:26.90,Default,,0,0,0,,VAI, TU
+Dialogue: 0,0:00:26.92,0:00:27.66,Accent,,0,0,0,,É DOIDO.
+Dialogue: 0,0:00:27.68,0:00:28.72,Default,,0,0,0,,EU NEM
+Dialogue: 0,0:00:28.74,0:00:29.14,Accent,,0,0,0,,IA ENTRAR
+Dialogue: 0,0:00:29.16,0:00:29.56,Default,,0,0,0,,ALI, EU
+Dialogue: 0,0:00:29.58,0:00:30.50,Accent,,0,0,0,,IA DESCER.
+Dialogue: 0,0:00:34.40,0:00:34.98,Default,,0,0,0,,IMAGINA O
+Dialogue: 0,0:00:35.00,0:00:35.30,Accent,,0,0,0,,QUE ACONTECEU,
+Dialogue: 0,0:00:35.52,0:00:35.64,Default,,0,0,0,,EU DOU
+Dialogue: 0,0:00:35.66,0:00:36.14,Accent,,0,0,0,,UM DESTUDO
+Dialogue: 0,0:00:36.16,0:00:37.18,Default,,0,0,0,,AQUI. MISERICO,
+Dialogue: 0,0:00:37.20,0:00:37.62,Accent,,0,0,0,,BOA DEMAIS,
+Dialogue: 0,0:00:37.86,0:00:38.16,Default,,0,0,0,,NÉ MANO?
+Dialogue: 0,0:00:39.72,0:00:40.18,Accent,,0,0,0,,DORMIR.

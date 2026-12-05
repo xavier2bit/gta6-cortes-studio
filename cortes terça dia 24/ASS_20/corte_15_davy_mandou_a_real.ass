@@ -1,0 +1,73 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.28,TikTokYellow,,0,0,0,,O PIOR MANDO
+Dialogue: 0,0:00:00.32,0:00:00.60,TikTokWhite,,0,0,0,,É O CICADO
+Dialogue: 0,0:00:00.64,0:00:00.94,TikTokYellow,,0,0,0,,QUE EU ACHO
+Dialogue: 0,0:00:00.98,0:00:01.30,TikTokWhite,,0,0,0,,E DIGO QUE
+Dialogue: 0,0:00:01.34,0:00:01.59,TikTokYellow,,0,0,0,,A PESSOA QUE
+Dialogue: 0,0:00:01.63,0:00:01.83,TikTokWhite,,0,0,0,,VEM NÃO É
+Dialogue: 0,0:00:01.84,0:00:02.21,TikTokYellow,,0,0,0,,DO OUTRO PARA
+Dialogue: 0,0:00:02.25,0:00:02.66,TikTokWhite,,0,0,0,,CHINGAR O FIM
+Dialogue: 0,0:00:02.70,0:00:03.30,TikTokYellow,,0,0,0,,DESSE, NÃO GOSTA,
+Dialogue: 0,0:00:03.33,0:00:03.83,TikTokWhite,,0,0,0,,SAÍVE, OU OUTRA
+Dialogue: 0,0:00:03.87,0:00:04.32,TikTokYellow,,0,0,0,,PARA A VEZ,
+Dialogue: 0,0:00:04.36,0:00:04.94,TikTokWhite,,0,0,0,,TRABALHA. CARA, MAS
+Dialogue: 0,0:00:04.98,0:00:06.25,TikTokYellow,,0,0,0,,NA VERDADE, SIM,
+Dialogue: 0,0:00:06.25,0:00:06.59,TikTokWhite,,0,0,0,,SE TEM RAZÃO
+Dialogue: 0,0:00:06.63,0:00:07.04,TikTokYellow,,0,0,0,,E ÁGUA,
+Dialogue: 0,0:00:07.71,0:00:08.28,TikTokWhite,,0,0,0,,MAS É QUE
+Dialogue: 0,0:00:08.32,0:00:08.96,TikTokYellow,,0,0,0,,A GENTE VIVE
+Dialogue: 0,0:00:09.00,0:00:10.18,TikTokWhite,,0,0,0,,UMA SOCIEDADE
+Dialogue: 0,0:00:10.22,0:00:11.14,TikTokYellow,,0,0,0,,SOCIAL MUITO QUE
+Dialogue: 0,0:00:11.17,0:00:11.84,TikTokWhite,,0,0,0,,VIVE NA BASE
+Dialogue: 0,0:00:11.88,0:00:12.44,TikTokYellow,,0,0,0,,DA INVEJA DE
+Dialogue: 0,0:00:12.48,0:00:13.20,TikTokWhite,,0,0,0,,UM MONTE FRACASSADO
+Dialogue: 0,0:00:13.24,0:00:14.00,TikTokYellow,,0,0,0,,QUE NÃO CONSEGUE
+Dialogue: 0,0:00:14.03,0:00:14.69,TikTokWhite,,0,0,0,,NADA NA VIDA,
+Dialogue: 0,0:00:14.69,0:00:15.28,TikTokYellow,,0,0,0,,E VAI DESCONTAR
+Dialogue: 0,0:00:15.32,0:00:15.92,TikTokWhite,,0,0,0,,A FRUSTRAÇÃO ENTRE
+Dialogue: 0,0:00:15.96,0:00:16.40,TikTokYellow,,0,0,0,,AS PESSOAS DE
+Dialogue: 0,0:00:16.44,0:00:17.08,TikTokWhite,,0,0,0,,SUCESSO, É MUITO
+Dialogue: 0,0:00:17.12,0:00:17.54,TikTokYellow,,0,0,0,,COMUM,
+Dialogue: 0,0:00:18.76,0:00:19.72,TikTokWhite,,0,0,0,,MAS É... É
+Dialogue: 0,0:00:19.76,0:00:21.67,TikTokYellow,,0,0,0,,TRISTE,
+Dialogue: 0,0:00:21.82,0:00:22.03,TikTokWhite,,0,0,0,,A GENTE ESTÁ
+Dialogue: 0,0:00:22.07,0:00:23.14,TikTokYellow,,0,0,0,,FALHANDO COMO SOCIEDADE,
+Dialogue: 0,0:00:23.30,0:00:23.96,TikTokWhite,,0,0,0,,TER PRODUZIDO ESSAS
+Dialogue: 0,0:00:24.00,0:00:24.80,TikTokYellow,,0,0,0,,PESSOAS, ENTENDEU?
+Dialogue: 0,0:00:25.12,0:00:25.76,TikTokWhite,,0,0,0,,PORQUE POR QUE
+Dialogue: 0,0:00:25.80,0:00:26.40,TikTokYellow,,0,0,0,,AS PESSOAS SÓ
+Dialogue: 0,0:00:26.44,0:00:27.67,TikTokWhite,,0,0,0,,NÃO MUDAM NA
+Dialogue: 0,0:00:27.71,0:00:28.44,TikTokYellow,,0,0,0,,PRÓPRIA VIDA, VÃO
+Dialogue: 0,0:00:28.48,0:00:29.47,TikTokWhite,,0,0,0,,CURTIR SUAS PARADAS
+Dialogue: 0,0:00:29.51,0:00:29.99,TikTokYellow,,0,0,0,,E TAL?
+Dialogue: 0,0:00:30.48,0:00:31.05,TikTokWhite,,0,0,0,,CARA, A ÚNICA
+Dialogue: 0,0:00:31.08,0:00:31.42,TikTokYellow,,0,0,0,,COISA QUE EU
+Dialogue: 0,0:00:31.46,0:00:31.99,TikTokWhite,,0,0,0,,ESTOU FAZENDO AQUI
+Dialogue: 0,0:00:32.03,0:00:32.85,TikTokYellow,,0,0,0,,É JOGAR O
+Dialogue: 0,0:00:32.89,0:00:34.05,TikTokWhite,,0,0,0,,MEU JOGUINHO PARA
+Dialogue: 0,0:00:34.09,0:00:35.18,TikTokYellow,,0,0,0,,VOCÊS ME DIVERTIR,
+Dialogue: 0,0:00:35.22,0:00:36.14,TikTokWhite,,0,0,0,,É SÓ ISSO.
+Dialogue: 0,0:00:36.97,0:00:37.28,TikTokYellow,,0,0,0,,EU NÃO ESTOU
+Dialogue: 0,0:00:37.32,0:00:38.10,TikTokWhite,,0,0,0,,FALANDO DE NINGUÉM,
+Dialogue: 0,0:00:38.56,0:00:38.76,TikTokYellow,,0,0,0,,EU NÃO ESTOU
+Dialogue: 0,0:00:38.79,0:00:39.78,TikTokWhite,,0,0,0,,PROVOCANDO NINGUÉM, EU
+Dialogue: 0,0:00:39.82,0:00:40.50,TikTokYellow,,0,0,0,,SÓ ESTOU JOGANDO
+Dialogue: 0,0:00:40.53,0:00:41.08,TikTokWhite,,0,0,0,,AQUI, CARA,
+Dialogue: 0,0:00:41.34,0:00:42.02,TikTokYellow,,0,0,0,,ESTOU JOGANDO O
+Dialogue: 0,0:00:42.06,0:00:42.57,TikTokWhite,,0,0,0,,MEU JOGO, AI
+Dialogue: 0,0:00:42.61,0:00:43.16,TikTokYellow,,0,0,0,,VEM ESSE CARA
+Dialogue: 0,0:00:43.20,0:00:43.80,TikTokWhite,,0,0,0,,AÍ, CARA,
+Dialogue: 0,0:00:44.25,0:00:44.64,TikTokYellow,,0,0,0,,ÓBVIO, E COMO
+Dialogue: 0,0:00:44.67,0:00:45.07,TikTokWhite,,0,0,0,,TEM UM...

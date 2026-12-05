@@ -1,0 +1,68 @@
+{
+  "brief_id": "brief_asset_fe9de94e9439_3",
+  "asset_id": "asset_fe9de94e9439",
+  "origem_autorizada": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_dUYIMa2ifWM_dUYIMa2ifWM.mp4",
+  "duracao_total_origem_segundos": 1098.21,
+  "in_point": 998.22,
+  "out_point": 1019.84,
+  "duration": 21.62,
+  "duracao_corte_segundos": 21.62,
+  "climax_point": 1004,
+  "category": "Police Chases",
+  "highlight_score": 74.3,
+  "hook_title": "'SO, IT'S...'",
+  "justificativa": "Intensidade Visual 67.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 66.4/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "video_original_id": "asset_fe9de94e9439",
+  "arquivo_local_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_dUYIMa2ifWM_dUYIMa2ifWM.mp4",
+  "titulo_highlight": "'SO, IT'S...' — Police Chases",
+  "contexto_anterior": "Cena inicia em t=998.2s. Contexto preparatório antes da ruptura em t=1004.0s. Abertura com diálogo: \"So, it's...\".",
+  "descricao_acontecimento": "Sequência de Police Chases em GTA VI com preparação e reação integradas.",
+  "climax": "[STATUS: VERIFICADO] Clímax em t=1004.0s — Ruptura de energia e acontecimento principal da cena.",
+  "reacao_conclusao": "Resolução em t=1019.8s após clímax de energia em t=1004.0s. Conclusão com fala de reação: \"Brand-new 2027 Lamborghini.\".",
+  "transcricao_completa": "So, it's... | It's... | Shit, you fool would die. | You can forget. We go and settle up now. | Hey, guys. | We're... | This is what we do. | I'm going to... | Get that shit down your throat! | We're right here. | Brand-new 2027 Lamborghini.",
+  "hook_sugerido": "'SO, IT'S...'",
+  "justificativa_selecao": "Intensidade Visual 67.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 66.4/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "score_editorial": 74.3,
+  "retencao_audiencia": {
+    "tipo": "potencial_estimado",
+    "retencao_real_disponivel": false,
+    "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+    "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+    "score_potencial_retencao": 80.8,
+    "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+    "indicadores_estimados": {
+      "picos_audio_reacao": 40.0,
+      "mudancas_visuais_bruscas": 67.0,
+      "acontecimento_inesperado": 92.0,
+      "clareza_contexto": 90.0,
+      "ritmo_sem_zonas_mortas": 100.0
+    }
+  },
+  "classificacao_explicavel_8_criterios": {
+    "potencial_retencao": 80.8,
+    "forca_gancho_inicial": 64.2,
+    "intensidade_acontecimento": 53.5,
+    "clareza_contexto": 90.0,
+    "qualidade_climax": 71.2,
+    "forca_reacao_conclusao": 100.0,
+    "independencia_narrativa": 90.0,
+    "qualidade_audiovisual": 95.0
+  },
+  "orientacao_edicao": {
+    "layout": "SPLIT_OR_PIP_9_16",
+    "safe_zone_bottom_px": 380,
+    "target_lufs": -16.0,
+    "unsharp_filter": "3:3:0.5"
+  },
+  "elementos_audio_preservar": [
+    "Voz do streamer limpa de ruídos",
+    "Efeito sonoro do impacto / explosão",
+    "Reação vocal espontânea"
+  ],
+  "faixas_duracao": {
+    "15_20s": "995.0s a 1013.0s (18.0s) — Corte dinâmico ultrarrápido para Reels",
+    "20_30s": "991.5s a 1016.5s (25.0s) — Recomendado GG NO CHAT — Retenção Ouro",
+    "30_45s": "985.0s a 1023.0s (38.0s) — Narrativa estendida com contexto completo",
+    "45_60s": "978.0s a 1030.0s (52.0s) — Apenas se houver diálogo crucial"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "9UIQS0Cimdg",
+  "url": "https://www.youtube.com/watch?v=9UIQS0Cimdg",
+  "titulo_original": "The New 6-Star Police in GTA 6 Are Actually Terrifying..",
+  "canal": "Phunix",
+  "nivel_profundidade_dados": "TRANSCRIÇÃO E METADADOS",
+  "declaracao_epistemologica": "Esta ficha é estritamente preliminar baseada em metadados públicos da API. O modelo NÃO assistiu ao vídeo. Fatos visuais e sonoros exigem decodificação de frames.",
+  "ponto_1_o_que_acontece": "[STATUS: VERIFICADA] Momento com legendas/transcrição disponíveis. Título: 'The New 6-Star Police in GTA 6 Are Actually Terrifying..'.",
+  "ponto_2_categoria": {
+    "categoria_atribuida": "Police Chases",
+    "confianca": 0.95,
+    "tipo_de_conteudo": "Conceito criado com IA",
+    "confianca_tipo": 0.92,
+    "motivo_tipo": "Detecção explícita de conceitos ou geração por IA: ['ai']",
+    "alerta_editorial": "ALERTA CRÍTICO: Conteúdo identificado como conceito/geração por IA. NÃO tratar como gameplay oficial de GTA VI.",
+    "palavras_chave_detectadas": [
+      "chase",
+      "police",
+      "Police",
+      "wanted",
+      "Cops"
+    ]
+  },
+  "ponto_3_metricas_disponiveis": {
+    "reais_confirmadas": {
+      "visualizacoes": 382305,
+      "curtidas": 3350,
+      "comentarios": 290,
+      "duracao_segundos": 1741.0,
+      "inscritos_canal": 288000,
+      "data_publicacao": "20261118"
+    },
+    "estimadas_calculadas": {
+      "score_desempenho_relativo": 61.5,
+      "classificacao_desempenho": "Desempenho intermediário",
+      "taxa_engajamento_observavel": 0.0095,
+      "razao_views_por_inscrito": 1.327,
+      "media_historica_views_hora": 3711.65,
+      "velocidade_crescimento_real_vph": "NÃO DISPONÍVEL (requer 2+ snapshots)",
+      "qualidade_dados_pct": 100.0
+    },
+    "dados_ausentes_na_fonte": []
+  },
+  "ponto_4_desempenho_relativo": "[STATUS: INFERIDA] Desempenho proporcional à base habitual do canal (1.33x inscritos).",
+  "ponto_5_elementos_curiosidade": [
+    "[STATUS: INFERIDA] Gatilhos léxicos identificados no título: chase, police, Police, wanted, Cops",
+    "[STATUS: INFERIDA] Promessa textual de clímax ou novidade no nicho de gameplay",
+    "[STATUS: VERIFICADA] Duração de 1741s compatível com formato vertical curto"
+  ],
+  "ponto_6_potencial_corte_vertical": {
+    "classificacao_desempenho": "Desempenho intermediário",
+    "score_relativo": 61.5,
+    "layout_sugerido": {
+      "tipo_layout": "GAMEPLAY_DOMINANTE_9_16",
+      "proporcao": "9:16 (1080x1920)",
+      "estrutura": "Gameplay 100% vertical com blur estético nas barras laterais ou crop centralizado no ponto focal da ação.",
+      "justificativa": "Sem webcam identificada: foco total no visual e no impacto do gameplay de GTA VI sem obstrução."
+    },
+    "gancho_visual_frame_zero": "[STATUS: NÃO DISPONÍVEL] Gancho visual no frame zero requer download e decodificação dos frames reais.",
+    "desfecho_climax": "[STATUS: NÃO DISPONÍVEL] Desfecho exato e clímax da cena não verificáveis sem inspeção direta do vídeo."
+  },
+  "ponto_7_informacoes_a_verificar": [
+    "Download do stream e inspeção visual do frame zero para determinar gancho real",
+    "Checagem visual para confirmar ausência de marcas d'água de terceiros invasivas",
+    "Verificação de procedência e licença: assegurar que o conteúdo pode ser adaptado editorialmente",
+    "Avaliação da trilha de áudio (substituição obrigatória de músicas com copyright por SFX procedural)",
+    "Confirmação de que o clímax anunciado no título ocorre de fato no vídeo"
+  ],
+  "gerado_em_utc": "2026-11-22T22:55:16.201611+00:00"
+}

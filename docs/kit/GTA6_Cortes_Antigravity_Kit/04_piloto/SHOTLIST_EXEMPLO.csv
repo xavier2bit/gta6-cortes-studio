@@ -1,0 +1,5 @@
+clip_id,source_url,source_start,source_end,output_start,output_end,beat,visual_event,audio_event,layout,caption,transition,zoom,rights_status,verified
+DEMO_A,DEMONSTRATIVO_NAO_REAL,00:10:24.0,00:10:25.2,00:00:00.0,00:00:01.2,hook,"carro se aproxima de obstaculo, verificacao pendente","fala intensa (hipotese)",reaction_stack,"ELE VAI BATER?",cut,1.06,reference_only,false
+DEMO_A,DEMONSTRATIVO_NAO_REAL,00:10:25.2,00:10:29.8,00:00:01.2,00:00:05.8,setup,"mostra direção do carro","fala da pessoa, transcrever literalmente",reaction_stack,"",cut,1.00,reference_only,false
+DEMO_A,DEMONSTRATIVO_NAO_REAL,00:10:29.8,00:10:34.2,00:00:05.8,00:00:10.2,escalation,"obstaculo no campo de visão","suspense",reaction_stack,"",cut,1.08,reference_only,false
+DEMO_A,DEMONSTRATIVO_NAO_REAL,00:10:34.2,00:10:36.7,00:00:10.2,00:00:12.7,payoff,"evento deve ser verificado","reação preservada",reaction_stack,"",cut,1.12,reference_only,false

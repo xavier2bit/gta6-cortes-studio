@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.26,Default,,0,0,0,,PELO MENOS
+Dialogue: 0,0:00:00.26,0:00:00.54,Accent,,0,0,0,,ALGUÉM QUE
+Dialogue: 0,0:00:00.54,0:00:00.86,Default,,0,0,0,,NOS TRATA
+Dialogue: 0,0:00:00.86,0:00:01.38,Accent,,0,0,0,,BEM, NÉ?
+Dialogue: 0,0:00:01.48,0:00:02.36,Default,,0,0,0,,EXATAMENTE. BOM,
+Dialogue: 0,0:00:02.56,0:00:04.58,Accent,,0,0,0,,EXATAMENTE. AGORA,
+Dialogue: 0,0:00:04.70,0:00:04.90,Default,,0,0,0,,EU QUERIA
+Dialogue: 0,0:00:04.90,0:00:05.26,Accent,,0,0,0,,FAZER UM
+Dialogue: 0,0:00:05.26,0:00:06.06,Default,,0,0,0,,PEDIDO COMO
+Dialogue: 0,0:00:06.06,0:00:06.56,Accent,,0,0,0,,CRIADOR DE
+Dialogue: 0,0:00:06.56,0:00:07.52,Default,,0,0,0,,CONTEÚDO, ESTENDER
+Dialogue: 0,0:00:07.52,0:00:08.02,Accent,,0,0,0,,ISSO PARA
+Dialogue: 0,0:00:08.02,0:00:08.38,Default,,0,0,0,,TODOS OS
+Dialogue: 0,0:00:08.38,0:00:08.94,Accent,,0,0,0,,CRIADORES DE
+Dialogue: 0,0:00:08.94,0:00:09.38,Default,,0,0,0,,CONTEÚDO QUE
+Dialogue: 0,0:00:09.38,0:00:10.20,Accent,,0,0,0,,MANDEM ESSE
+Dialogue: 0,0:00:10.20,0:00:10.66,Default,,0,0,0,,PEDIDO PARA
+Dialogue: 0,0:00:10.66,0:00:11.88,Accent,,0,0,0,,FRENTE, USANDO
+Dialogue: 0,0:00:11.88,0:00:12.24,Default,,0,0,0,,AQUI OS
+Dialogue: 0,0:00:12.24,0:00:12.64,Accent,,0,0,0,,PASTOS DO
+Dialogue: 0,0:00:12.64,0:00:13.22,Default,,0,0,0,,FLOWGAME, SE
+Dialogue: 0,0:00:13.22,0:00:13.54,Accent,,0,0,0,,NÓS TEMOS
+Dialogue: 0,0:00:13.54,0:00:16.04,Default,,0,0,0,,UM PÚBLICO
+Dialogue: 0,0:00:16.04,0:00:17.96,Accent,,0,0,0,,INCRÍVEL, FAMÍLIA.
+Dialogue: 0,0:00:18.70,0:00:19.18,Default,,0,0,0,,A ROCKSTAR
+Dialogue: 0,0:00:19.18,0:00:19.88,Accent,,0,0,0,,COLOCOU UMA
+Dialogue: 0,0:00:19.88,0:00:20.44,Default,,0,0,0,,PARADA AQUI,
+Dialogue: 0,0:00:20.68,0:00:22.58,Accent,,0,0,0,,CHAMADA DESLIGAR
+Dialogue: 0,0:00:22.58,0:00:23.38,Default,,0,0,0,,UM SOM
+Dialogue: 0,0:00:23.38,0:00:24.26,Accent,,0,0,0,,DE MÚSICAS
+Dialogue: 0,0:00:24.26,0:00:25.44,Default,,0,0,0,,LICENCIADAS, CORRETO?
+Dialogue: 0,0:00:25.56,0:00:26.26,Accent,,0,0,0,,SIM, PERFEITO.
+Dialogue: 0,0:00:26.50,0:00:26.96,Default,,0,0,0,,QUANDO VOCÊ
+Dialogue: 0,0:00:26.96,0:00:28.20,Accent,,0,0,0,,DESLIGA TEORICAMENTE,
+Dialogue: 0,0:00:28.20,0:00:29.00,Default,,0,0,0,,A PARTIR
+Dialogue: 0,0:00:29.00,0:00:29.76,Accent,,0,0,0,,DESSE MOMENTO,
+Dialogue: 0,0:00:30.00,0:00:30.44,Default,,0,0,0,,TODAS AS
+Dialogue: 0,0:00:30.44,0:00:31.46,Accent,,0,0,0,,MÚSICAS TOCADAS
+Dialogue: 0,0:00:31.46,0:00:32.62,Default,,0,0,0,,NÃO SÃO
+Dialogue: 0,0:00:32.62,0:00:33.72,Accent,,0,0,0,,LICENCIADAS. EXATAMENTE.
+Dialogue: 0,0:00:34.26,0:00:34.80,Default,,0,0,0,,O SANGUE
+Dialogue: 0,0:00:34.80,0:00:35.30,Accent,,0,0,0,,CONTA E
+Dialogue: 0,0:00:35.30,0:00:36.32,Default,,0,0,0,,QUANTOS FLAGGED
+Dialogue: 0,0:00:36.32,0:00:36.86,Accent,,0,0,0,,VOCÊ TOMOU
+Dialogue: 0,0:00:36.86,0:00:37.78,Default,,0,0,0,,EM MENU,
+Dialogue: 0,0:00:38.84,0:00:39.16,Accent,,0,0,0,,MÚSICA DE
+Dialogue: 0,0:00:39.16,0:00:40.66,Default,,0,0,0,,PERSEGUIÇÃO, E
+Dialogue: 0,0:00:40.66,0:00:41.58,Accent,,0,0,0,,MÚSICA DE
+Dialogue: 0,0:00:41.58,0:00:41.98,Default,,0,0,0,,CUTSCENE.

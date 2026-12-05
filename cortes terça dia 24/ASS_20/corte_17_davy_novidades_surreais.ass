@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.75,TikTokYellow,,0,0,0,,HOUVE UM PICO ENORME NO TRÁFEGO DA INTERNET!
+Dialogue: 0,0:00:04.67,0:00:07.33,TikTokWhite,,0,0,0,,POR SER UM JOGO PESADO DE 220 GB!
+Dialogue: 0,0:00:08.32,0:00:11.87,TikTokYellow,,0,0,0,,SE ESPECULAVA QUANTO GTA 6 IMPACTARIA A REDE!
+Dialogue: 0,0:00:12.27,0:00:15.16,TikTokWhite,,0,0,0,,E O PRELOAD COMEÇOU À MEIA-NOITE!
+Dialogue: 0,0:00:15.19,0:00:17.40,TikTokYellow,,0,0,0,,MILHÕES DE DOWNLOADS SIMULTÂNEOS!
+Dialogue: 0,0:00:18.98,0:00:21.64,TikTokWhite,,0,0,0,,DADOS DE SITES COMO CLOUDFLARE E IX.BR
+Dialogue: 0,0:00:22.14,0:00:25.00,TikTokYellow,,0,0,0,,MOSTRAM QUE HOUVE PICOS NO BRASIL E NO MUNDO!
+Dialogue: 0,0:00:28.55,0:00:32.00,TikTokWhite,,0,0,0,,TODO MUNDO BAIXANDO GTA 6 AO MESMO TEMPO!
+Dialogue: 0,0:00:35.00,0:00:39.00,TikTokYellow,,0,0,0,,O IMPACTO DESSE LANÇAMENTO É HISTÓRICO!

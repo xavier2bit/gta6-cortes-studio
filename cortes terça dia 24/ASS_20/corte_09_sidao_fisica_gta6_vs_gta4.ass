@@ -1,0 +1,78 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.55,TikTokYellow,,0,0,0,,AQUI DO EL
+Dialogue: 0,0:00:00.60,0:00:01.04,TikTokWhite,,0,0,0,,DUMBER,
+Dialogue: 0,0:00:01.41,0:00:02.35,TikTokYellow,,0,0,0,,MOSTRANDO A DIFERENÇA
+Dialogue: 0,0:00:02.39,0:00:03.60,TikTokWhite,,0,0,0,,DA EVOLUÇÃO DESSES
+Dialogue: 0,0:00:03.64,0:00:04.77,TikTokYellow,,0,0,0,,TRÊS JOGOS, NÉ?
+Dialogue: 0,0:00:04.90,0:00:05.16,TikTokWhite,,0,0,0,,EU QUERIA VER
+Dialogue: 0,0:00:05.20,0:00:05.75,TikTokYellow,,0,0,0,,MAIS UMA COMPARAÇÃO
+Dialogue: 0,0:00:05.79,0:00:06.21,TikTokWhite,,0,0,0,,DIRETA ENTRE O
+Dialogue: 0,0:00:06.25,0:00:06.67,TikTokYellow,,0,0,0,,4 E O
+Dialogue: 0,0:00:06.71,0:00:07.32,TikTokWhite,,0,0,0,,6, MAS AQUI
+Dialogue: 0,0:00:07.36,0:00:07.99,TikTokYellow,,0,0,0,,É MUITO EFICIENTE
+Dialogue: 0,0:00:08.03,0:00:08.30,TikTokWhite,,0,0,0,,O QUE ELE
+Dialogue: 0,0:00:08.33,0:00:08.63,TikTokYellow,,0,0,0,,FEZ.
+Dialogue: 0,0:00:09.01,0:00:09.66,TikTokWhite,,0,0,0,,BORA ASSISTIR!
+Dialogue: 0,0:00:09.92,0:00:10.48,TikTokYellow,,0,0,0,,CRIEDITOS A ELE
+Dialogue: 0,0:00:10.51,0:00:11.04,TikTokWhite,,0,0,0,,AQUI NO CANAL
+Dialogue: 0,0:00:11.08,0:00:11.60,TikTokYellow,,0,0,0,,DELE, JÁ DEI
+Dialogue: 0,0:00:11.64,0:00:12.60,TikTokWhite,,0,0,0,,LIKE AQUI. ASSISTA
+Dialogue: 0,0:00:12.64,0:00:13.06,TikTokYellow,,0,0,0,,O VÍDEO DELE,
+Dialogue: 0,0:00:13.09,0:00:13.48,TikTokWhite,,0,0,0,,FICOU MUITO BOM
+Dialogue: 0,0:00:13.51,0:00:14.12,TikTokYellow,,0,0,0,,TAMBÉM, TEM LINK
+Dialogue: 0,0:00:14.16,0:00:14.88,TikTokWhite,,0,0,0,,NA DESCRIÇÃO. OU
+Dialogue: 0,0:00:14.92,0:00:15.36,TikTokYellow,,0,0,0,,AÍ NA TELA
+Dialogue: 0,0:00:15.40,0:00:16.26,TikTokWhite,,0,0,0,,CRIEDITOS A ELE,
+Dialogue: 0,0:00:16.30,0:00:16.78,TikTokYellow,,0,0,0,,TÁ CERTO? PELA
+Dialogue: 0,0:00:16.82,0:00:17.62,TikTokWhite,,0,0,0,,COMPARAÇÃO BACANA EM
+Dialogue: 0,0:00:17.66,0:00:18.60,TikTokYellow,,0,0,0,,4K. BORA VER
+Dialogue: 0,0:00:18.64,0:00:19.03,TikTokWhite,,0,0,0,,AQUI, ENTÃO, DE
+Dialogue: 0,0:00:19.07,0:00:19.80,TikTokYellow,,0,0,0,,TER 4, 5
+Dialogue: 0,0:00:19.83,0:00:20.74,TikTokWhite,,0,0,0,,E 6, NÉ?
+Dialogue: 0,0:00:20.85,0:00:21.53,TikTokYellow,,0,0,0,,EVOLUÇÃO. É MAIS
+Dialogue: 0,0:00:21.57,0:00:22.01,TikTokWhite,,0,0,0,,PRA GENTE FOCAR
+Dialogue: 0,0:00:22.05,0:00:22.85,TikTokYellow,,0,0,0,,NO 4 E
+Dialogue: 0,0:00:22.89,0:00:23.58,TikTokWhite,,0,0,0,,NO 6, PORQUE
+Dialogue: 0,0:00:23.62,0:00:23.83,TikTokYellow,,0,0,0,,A GENTE JÁ
+Dialogue: 0,0:00:23.87,0:00:24.26,TikTokWhite,,0,0,0,,VIU AQUI NO
+Dialogue: 0,0:00:24.30,0:00:25.17,TikTokYellow,,0,0,0,,CANAL 5 E
+Dialogue: 0,0:00:25.21,0:00:25.96,TikTokWhite,,0,0,0,,O 6, NÉ?
+Dialogue: 0,0:00:26.05,0:00:26.48,TikTokYellow,,0,0,0,,TEM VÍDEO AÍ
+Dialogue: 0,0:00:26.51,0:00:26.94,TikTokWhite,,0,0,0,,NO CANAL, ATÉ
+Dialogue: 0,0:00:26.98,0:00:27.74,TikTokYellow,,0,0,0,,COMPARANDO O RED
+Dialogue: 0,0:00:27.78,0:00:28.62,TikTokWhite,,0,0,0,,DEAD. MAS, BORA
+Dialogue: 0,0:00:28.66,0:00:29.06,TikTokYellow,,0,0,0,,VER, TEM QUE
+Dialogue: 0,0:00:29.10,0:00:29.76,TikTokWhite,,0,0,0,,ENTÃO, COM 4
+Dialogue: 0,0:00:29.80,0:00:30.35,TikTokYellow,,0,0,0,,TAMBÉM, QUE PRA
+Dialogue: 0,0:00:30.39,0:00:30.96,TikTokWhite,,0,0,0,,MUITOS, É O
+Dialogue: 0,0:00:31.00,0:00:31.58,TikTokYellow,,0,0,0,,MAIS REALISTA DA
+Dialogue: 0,0:00:31.62,0:00:32.52,TikTokWhite,,0,0,0,,FRANQUIA ATÉ HOJE.
+Dialogue: 0,0:00:32.70,0:00:33.03,TikTokYellow,,0,0,0,,E TEM COISAS
+Dialogue: 0,0:00:33.07,0:00:33.60,TikTokWhite,,0,0,0,,QUE ELE SEGURA
+Dialogue: 0,0:00:33.64,0:00:34.38,TikTokYellow,,0,0,0,,AS PONTA, VIU?
+Dialogue: 0,0:00:34.43,0:00:35.07,TikTokWhite,,0,0,0,,VAMOS LÁ, JT4,
+Dialogue: 0,0:00:35.11,0:00:36.38,TikTokYellow,,0,0,0,,PRAIA DO JT4.
+Dialogue: 0,0:00:36.93,0:00:37.25,TikTokWhite,,0,0,0,,OLHA, ELE VAI
+Dialogue: 0,0:00:37.29,0:00:37.78,TikTokYellow,,0,0,0,,MUITO RÁPIDO, ELE
+Dialogue: 0,0:00:37.82,0:00:38.02,TikTokWhite,,0,0,0,,PODE SER NO
+Dialogue: 0,0:00:38.03,0:00:38.67,TikTokYellow,,0,0,0,,COMECINHO, A PRAIA
+Dialogue: 0,0:00:38.71,0:00:39.56,TikTokWhite,,0,0,0,,DO JT4,
+Dialogue: 0,0:00:39.97,0:00:40.84,TikTokYellow,,0,0,0,,BASICAMENTE SEM NPC
+Dialogue: 0,0:00:40.88,0:00:41.74,TikTokWhite,,0,0,0,,NENHUM, TEM 13
+Dialogue: 0,0:00:41.78,0:00:42.64,TikTokYellow,,0,0,0,,NPC NA PRAIA
+Dialogue: 0,0:00:42.67,0:00:43.02,TikTokWhite,,0,0,0,,AQUI,
+Dialogue: 0,0:00:43.28,0:00:44.02,TikTokYellow,,0,0,0,,E MAIS NADA,
+Dialogue: 0,0:00:44.14,0:00:44.66,TikTokWhite,,0,0,0,,NÉ? E NÃO
+Dialogue: 0,0:00:44.70,0:00:45.07,TikTokYellow,,0,0,0,,TEM VEM...

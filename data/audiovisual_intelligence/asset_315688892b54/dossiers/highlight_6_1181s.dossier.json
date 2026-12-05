@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #6: 'THEY'RE NOT TOO RISKY.'",
+  "2_categoria": "Police Chases",
+  "3_timestamp_inicial_final": "1181.44s até 1197.00s",
+  "4_duracao_sugerida": "15.6 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Police Chases) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] ''THEY'RE NOT TOO RISKY.'' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=1188.0s — Ruptura de energia e acontecimento principal da cena.",
+  "8_desfecho": "Resolução em t=1197.0s após clímax de energia em t=1188.0s. Conclusão com fala de reação: \"Oh no.\".",
+  "9_falas_relevantes": "\"They're not too risky.\" (1181.84s) | \"No.\" (1185.05s) | \"No, no, no.\" (1185.19s) | \"Try to size it.\" (1187.21s) | \"I couldn't navigate.\" (1188.57s) | \"I couldn't.\" (1189.61s) | \"That's the bat.\" (1189.99s) | \"You're not going to clip that.\" (1190.93s) | \"That's it.\" (1191.67s) | \"I don't already know.\" (1192.17s) | \"Oh no.\" (1193.05s)",
+  "10_eventos_sonoros": "loud_burst (1185.1s) | scream_or_shout (1185.35s) | loud_burst (1185.85s)",
+  "11_eventos_visuais": "mudanca_de_cena (1174.75s) | mudanca_de_cena (1187.0s) | mudanca_de_cena (1188.0s) | mudanca_de_cena (1189.0s) | mudanca_de_cena (1193.0s) | movimentacao_intensa (1188.0s) | dano_critico_vida (1182.0s) | dano_critico_vida (1182.5s) | dano_critico_vida (1184.0s) | dano_critico_vida (1184.5s) | dano_critico_vida (1185.0s) | dano_critico_vida (1185.5s) | dano_critico_vida (1186.0s) | dano_critico_vida (1186.5s) | dano_critico_vida (1187.5s) | estrelas_policia_ativas (1187.5s) | estrelas_policia_ativas (1188.0s) | estrelas_policia_ativas (1188.5s) | dano_critico_vida (1189.0s) | estrelas_policia_ativas (1189.0s) | dano_critico_vida (1189.5s) | estrelas_policia_ativas (1189.5s) | dano_critico_vida (1190.0s) | estrelas_policia_ativas (1190.0s) | estrelas_policia_ativas (1190.5s) | estrelas_policia_ativas (1191.0s) | estrelas_policia_ativas (1191.5s) | estrelas_policia_ativas (1192.0s) | tela_morte_wasted (1192.5s) | estrelas_policia_ativas (1193.0s) | estrelas_policia_ativas (1193.5s) | estrelas_policia_ativas (1194.0s) | estrelas_policia_ativas (1194.5s) | estrelas_policia_ativas (1195.0s) | estrelas_policia_ativas (1195.5s) | estrelas_policia_ativas (1196.0s) | estrelas_policia_ativas (1196.5s) | estrelas_policia_ativas (1197.0s)",
+  "12_highlight_score": 80.1,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 67.0/100, Sonora 65.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 73.9/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "14_confianca_da_analise": "MÉDIA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 1181.44s (alinhado a pausa). Ponto ótimo de saída: 1197.00s (após o desfecho). Não cortar antes de 1188.00s."
+}

@@ -1,0 +1,83 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.60,Default,,0,0,0,,É, AQUI
+Dialogue: 0,0:00:00.62,0:00:00.72,Accent,,0,0,0,,A GENTE
+Dialogue: 0,0:00:00.74,0:00:01.00,Default,,0,0,0,,JÁ TÁ
+Dialogue: 0,0:00:01.02,0:00:01.36,Accent,,0,0,0,,MEIO QUE
+Dialogue: 0,0:00:01.38,0:00:01.82,Default,,0,0,0,,NA REGIÃO
+Dialogue: 0,0:00:01.84,0:00:02.88,Accent,,0,0,0,,EXTERNA, SÓ
+Dialogue: 0,0:00:02.90,0:00:03.08,Default,,0,0,0,,QUE EU
+Dialogue: 0,0:00:03.10,0:00:03.28,Accent,,0,0,0,,NÃO SEI
+Dialogue: 0,0:00:03.30,0:00:03.44,Default,,0,0,0,,SE A
+Dialogue: 0,0:00:03.46,0:00:03.80,Accent,,0,0,0,,GENTE CONSEGUE
+Dialogue: 0,0:00:03.82,0:00:04.34,Default,,0,0,0,,ENTRAR NELE,
+Dialogue: 0,0:00:04.40,0:00:05.68,Accent,,0,0,0,,NÃO. PARECE
+Dialogue: 0,0:00:05.70,0:00:05.98,Default,,0,0,0,,QUE NÃO
+Dialogue: 0,0:00:06.00,0:00:06.24,Accent,,0,0,0,,DÁ PRA
+Dialogue: 0,0:00:06.26,0:00:06.74,Default,,0,0,0,,ENTRAR NELE,
+Dialogue: 0,0:00:06.80,0:00:08.60,Accent,,0,0,0,,CARA. NÃO,
+Dialogue: 0,0:00:08.64,0:00:08.98,Default,,0,0,0,,NÃO, NÃO,
+Dialogue: 0,0:00:09.06,0:00:09.12,Accent,,0,0,0,,NÃO, ME
+Dialogue: 0,0:00:09.14,0:00:09.68,Default,,0,0,0,,ARREPENDI, ME
+Dialogue: 0,0:00:09.70,0:00:11.90,Accent,,0,0,0,,ARREPENDI. MEU
+Dialogue: 0,0:00:11.92,0:00:12.28,Default,,0,0,0,,DEUS, QUE
+Dialogue: 0,0:00:12.30,0:00:12.76,Accent,,0,0,0,,FOI ISSO,
+Dialogue: 0,0:00:12.86,0:00:13.04,Default,,0,0,0,,EU PENSEI
+Dialogue: 0,0:00:13.06,0:00:13.22,Accent,,0,0,0,,QUE TINHA
+Dialogue: 0,0:00:13.24,0:00:13.40,Default,,0,0,0,,UM CANTO
+Dialogue: 0,0:00:13.42,0:00:13.78,Accent,,0,0,0,,LÁ EMBAIXO.
+Dialogue: 0,0:00:13.92,0:00:14.54,Default,,0,0,0,,PORRA, CARA,
+Dialogue: 0,0:00:14.62,0:00:14.78,Accent,,0,0,0,,QUE ELE
+Dialogue: 0,0:00:14.80,0:00:15.22,Default,,0,0,0,,AINDA PULOU
+Dialogue: 0,0:00:15.24,0:00:15.56,Accent,,0,0,0,,IGUAL, MAS
+Dialogue: 0,0:00:15.58,0:00:16.02,Default,,0,0,0,,QUEM PULOU
+Dialogue: 0,0:00:16.04,0:00:16.78,Accent,,0,0,0,,NA PISCINA,
+Dialogue: 0,0:00:16.90,0:00:17.24,Default,,0,0,0,,NÉ, BICHO.
+Dialogue: 0,0:00:17.30,0:00:17.42,Accent,,0,0,0,,ISSO É
+Dialogue: 0,0:00:17.44,0:00:17.88,Default,,0,0,0,,O SENSO
+Dialogue: 0,0:00:17.90,0:00:18.60,Accent,,0,0,0,,DE SOBREVIVÊNCIA
+Dialogue: 0,0:00:18.62,0:00:18.84,Default,,0,0,0,,DO MEU
+Dialogue: 0,0:00:18.86,0:00:19.66,Accent,,0,0,0,,MANDEIO. A
+Dialogue: 0,0:00:19.68,0:00:20.14,Default,,0,0,0,,ENTRADA É
+Dialogue: 0,0:00:20.16,0:00:20.70,Accent,,0,0,0,,AQUI, MANO.
+Dialogue: 0,0:00:21.10,0:00:21.38,Default,,0,0,0,,SÓ QUE
+Dialogue: 0,0:00:21.40,0:00:21.60,Accent,,0,0,0,,EU ACHO
+Dialogue: 0,0:00:21.62,0:00:21.76,Default,,0,0,0,,QUE ELA
+Dialogue: 0,0:00:21.78,0:00:22.36,Accent,,0,0,0,,É FECHADA,
+Dialogue: 0,0:00:22.40,0:00:23.12,Default,,0,0,0,,NÉ? HOJE
+Dialogue: 0,0:00:23.14,0:00:23.28,Accent,,0,0,0,,A GENTE
+Dialogue: 0,0:00:23.30,0:00:23.94,Default,,0,0,0,,TÁ FECHADA.
+Dialogue: 0,0:00:24.54,0:00:25.34,Accent,,0,0,0,,MARCAR. ESSE
+Dialogue: 0,0:00:25.36,0:00:25.74,Default,,0,0,0,,MARCAR É
+Dialogue: 0,0:00:25.76,0:00:26.12,Accent,,0,0,0,,OUTRA COISA,
+Dialogue: 0,0:00:26.26,0:00:26.44,Default,,0,0,0,,EU PENSEI
+Dialogue: 0,0:00:26.46,0:00:27.10,Accent,,0,0,0,,QUE ERA...
+Dialogue: 0,0:00:27.12,0:00:27.40,Default,,0,0,0,,A CAPA
+Dialogue: 0,0:00:27.42,0:00:27.74,Accent,,0,0,0,,VIU, TU
+Dialogue: 0,0:00:27.76,0:00:29.04,Default,,0,0,0,,ENGANO. NÃO
+Dialogue: 0,0:00:29.06,0:00:29.22,Accent,,0,0,0,,DÁ UMA
+Dialogue: 0,0:00:29.24,0:00:29.62,Default,,0,0,0,,VOLTINHA, SÓ
+Dialogue: 0,0:00:29.64,0:00:29.96,Accent,,0,0,0,,PRA VER
+Dialogue: 0,0:00:29.98,0:00:30.76,Default,,0,0,0,,SE REALMENTE
+Dialogue: 0,0:00:30.78,0:00:31.14,Accent,,0,0,0,,NÃO TEM
+Dialogue: 0,0:00:31.16,0:00:31.80,Default,,0,0,0,,NENHUM ENTRADA,
+Dialogue: 0,0:00:31.82,0:00:32.18,Accent,,0,0,0,,PORQUE EU
+Dialogue: 0,0:00:32.20,0:00:32.68,Default,,0,0,0,,VI AQUI.
+Dialogue: 0,0:00:34.36,0:00:34.90,Accent,,0,0,0,,ESSA AQUI
+Dialogue: 0,0:00:34.92,0:00:35.08,Default,,0,0,0,,TÁ COM
+Dialogue: 0,0:00:35.10,0:00:35.36,Accent,,0,0,0,,CARA AQUI,
+Dialogue: 0,0:00:35.44,0:00:35.70,Default,,0,0,0,,ENTRA, HEIN.
+Dialogue: 0,0:00:35.98,0:00:37.16,Accent,,0,0,0,,NARA. ACÁ,
+Dialogue: 0,0:00:37.18,0:00:37.48,Default,,0,0,0,,AQUI O
+Dialogue: 0,0:00:37.50,0:00:37.78,Accent,,0,0,0,,TIME.

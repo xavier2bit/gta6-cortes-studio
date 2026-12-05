@@ -1,0 +1,76 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.46,0:00:01.11,TikTokYellow,,0,0,0,,JUNTOS HOJE AQUI
+Dialogue: 0,0:00:01.15,0:00:02.00,TikTokWhite,,0,0,0,,NO CANAL GAMEV
+Dialogue: 0,0:00:02.04,0:00:02.41,TikTokYellow,,0,0,0,,QUE FEZ UMA
+Dialogue: 0,0:00:02.46,0:00:03.84,TikTokWhite,,0,0,0,,COMPARAÇÃO IRADA,
+Dialogue: 0,0:00:03.92,0:00:04.44,TikTokYellow,,0,0,0,,NÉ? OS PRINCIPAIS
+Dialogue: 0,0:00:04.48,0:00:05.66,TikTokWhite,,0,0,0,,DETALHES COMPARANDO
+Dialogue: 0,0:00:05.70,0:00:06.09,TikTokYellow,,0,0,0,,A RADIDADE DE
+Dialogue: 0,0:00:06.13,0:00:06.97,TikTokWhite,,0,0,0,,2 COM O
+Dialogue: 0,0:00:07.01,0:00:07.97,TikTokYellow,,0,0,0,,GTA6.
+Dialogue: 0,0:00:08.27,0:00:08.94,TikTokWhite,,0,0,0,,CREDIDOS AO CANAL
+Dialogue: 0,0:00:08.98,0:00:09.36,TikTokYellow,,0,0,0,,DELE, O VÍDEO
+Dialogue: 0,0:00:09.40,0:00:10.22,TikTokWhite,,0,0,0,,FICOU MUITO COMPLETO
+Dialogue: 0,0:00:10.25,0:00:10.70,TikTokYellow,,0,0,0,,NA TOCA TÁ
+Dialogue: 0,0:00:10.74,0:00:11.54,TikTokWhite,,0,0,0,,BOMBANDO PRA CARAMBA,
+Dialogue: 0,0:00:11.58,0:00:11.92,TikTokYellow,,0,0,0,,EU QUERO VER
+Dialogue: 0,0:00:11.96,0:00:12.46,TikTokWhite,,0,0,0,,AQUI COM VOCÊS
+Dialogue: 0,0:00:12.50,0:00:13.56,TikTokYellow,,0,0,0,,HOJE. E TAMBÉM
+Dialogue: 0,0:00:13.59,0:00:14.04,TikTokWhite,,0,0,0,,BREVE A GENTE
+Dialogue: 0,0:00:14.08,0:00:14.84,TikTokYellow,,0,0,0,,VÊ COMPARAÇÕES ENTRE
+Dialogue: 0,0:00:14.88,0:00:15.52,TikTokWhite,,0,0,0,,O GTA6 E
+Dialogue: 0,0:00:15.56,0:00:16.74,TikTokYellow,,0,0,0,,OUTROS JOGOS, NÉ
+Dialogue: 0,0:00:16.78,0:00:17.38,TikTokWhite,,0,0,0,,CARA? COM O
+Dialogue: 0,0:00:17.42,0:00:18.30,TikTokYellow,,0,0,0,,GTA5 OU 4,
+Dialogue: 0,0:00:18.33,0:00:18.67,TikTokWhite,,0,0,0,,SEI LÁ, VAMOS
+Dialogue: 0,0:00:18.71,0:00:18.96,TikTokYellow,,0,0,0,,VER O QUE
+Dialogue: 0,0:00:19.00,0:00:19.80,TikTokWhite,,0,0,0,,TEM PELA FRENTE.
+Dialogue: 0,0:00:19.89,0:00:20.40,TikTokYellow,,0,0,0,,SE INSCREVE AQUI
+Dialogue: 0,0:00:20.44,0:00:20.90,TikTokWhite,,0,0,0,,NO CANAL, ATIVE
+Dialogue: 0,0:00:20.94,0:00:21.50,TikTokYellow,,0,0,0,,O SININHO, DEIXA
+Dialogue: 0,0:00:21.53,0:00:21.98,TikTokWhite,,0,0,0,,O LIKE, QUE
+Dialogue: 0,0:00:22.01,0:00:22.51,TikTokYellow,,0,0,0,,A NOSSA COBERTURA
+Dialogue: 0,0:00:22.55,0:00:23.19,TikTokWhite,,0,0,0,,DE GTA6 TÁ
+Dialogue: 0,0:00:23.23,0:00:23.69,TikTokYellow,,0,0,0,,EM CENA, VAI
+Dialogue: 0,0:00:23.73,0:00:24.62,TikTokWhite,,0,0,0,,TER MUITO VÍDEO
+Dialogue: 0,0:00:24.66,0:00:24.94,TikTokYellow,,0,0,0,,AINDA DE PRA
+Dialogue: 0,0:00:24.98,0:00:25.56,TikTokWhite,,0,0,0,,GENTE FAZER E
+Dialogue: 0,0:00:25.60,0:00:25.96,TikTokYellow,,0,0,0,,VER AQUI NO
+Dialogue: 0,0:00:26.00,0:00:26.82,TikTokWhite,,0,0,0,,CANAL JUNTOS. É
+Dialogue: 0,0:00:26.85,0:00:27.26,TikTokYellow,,0,0,0,,CLARO QUE PEGA
+Dialogue: 0,0:00:27.30,0:00:27.88,TikTokWhite,,0,0,0,,O SEU GTA6
+Dialogue: 0,0:00:27.92,0:00:28.46,TikTokYellow,,0,0,0,,MAIS BARATO NO
+Dialogue: 0,0:00:28.50,0:00:28.96,TikTokWhite,,0,0,0,,NOSSO GRUPO DE
+Dialogue: 0,0:00:29.00,0:00:29.53,TikTokYellow,,0,0,0,,PROMOÇÕES, A GENTE
+Dialogue: 0,0:00:29.57,0:00:30.28,TikTokWhite,,0,0,0,,TÁ MANDANDO DIARIAMENTE
+Dialogue: 0,0:00:30.32,0:00:31.08,TikTokYellow,,0,0,0,,ELE PRO 350
+Dialogue: 0,0:00:31.12,0:00:31.74,TikTokWhite,,0,0,0,,OU MENOS, VAI
+Dialogue: 0,0:00:31.78,0:00:32.60,TikTokYellow,,0,0,0,,LÁ. PARTIU ENTÃO,
+Dialogue: 0,0:00:32.64,0:00:33.38,TikTokWhite,,0,0,0,,COMEÇANDO AQUI, ELE
+Dialogue: 0,0:00:33.42,0:00:33.84,TikTokYellow,,0,0,0,,VAI COMEÇAR COM
+Dialogue: 0,0:00:33.88,0:00:34.50,TikTokWhite,,0,0,0,,A RADIDADE DE
+Dialogue: 0,0:00:34.53,0:00:34.92,TikTokYellow,,0,0,0,,2.
+Dialogue: 0,0:00:35.29,0:00:35.96,TikTokWhite,,0,0,0,,AH, COM UM
+Dialogue: 0,0:00:36.00,0:00:37.00,TikTokYellow,,0,0,0,,CROCODILO.
+Dialogue: 0,0:00:38.28,0:00:38.92,TikTokWhite,,0,0,0,,OLHA MANO, A
+Dialogue: 0,0:00:38.96,0:00:39.46,TikTokYellow,,0,0,0,,RADIDADE DE 3,
+Dialogue: 0,0:00:39.50,0:00:39.82,TikTokWhite,,0,0,0,,A RADIDADE DE
+Dialogue: 0,0:00:39.85,0:00:40.06,TikTokYellow,,0,0,0,,2 É UM
+Dialogue: 0,0:00:40.07,0:00:40.75,TikTokWhite,,0,0,0,,JOGO DE 2018,
+Dialogue: 0,0:00:40.79,0:00:41.42,TikTokYellow,,0,0,0,,CARA.
+Dialogue: 0,0:00:41.67,0:00:42.64,TikTokWhite,,0,0,0,,FAZ 8 ANOS
+Dialogue: 0,0:00:42.67,0:00:43.11,TikTokYellow,,0,0,0,,QUE ELE SAIU,
+Dialogue: 0,0:00:43.15,0:00:43.92,TikTokWhite,,0,0,0,,NÃO PARECE, NÉ?
+Dialogue: 0,0:00:44.47,0:00:45.07,TikTokYellow,,0,0,0,,ENTÃO, UM ABSURDO.

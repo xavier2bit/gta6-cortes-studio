@@ -1,0 +1,68 @@
+{
+  "brief_id": "brief_asset_7bf4acedb658_6",
+  "asset_id": "asset_7bf4acedb658",
+  "origem_autorizada": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_3YETsdE8p1M_3YETsdE8p1M.mp4",
+  "duracao_total_origem_segundos": 1222.65,
+  "in_point": 188.0,
+  "out_point": 203.0,
+  "duration": 15.0,
+  "duracao_corte_segundos": 15.0,
+  "climax_point": 194,
+  "category": "Insane Gameplay",
+  "highlight_score": 64.2,
+  "hook_title": "'YOU WANNA GO OUT?'",
+  "justificativa": "Intensidade Visual 67.0/100, Sonora 40.0/100, Surpresa 50.0/100, Clareza 90.0/100, Reação 84.0/100, Entretenimento 53.8/100, Sem Contexto 80.0/100. Motivo: Movimentação rápida e manobras mecânicas contínuas na cena.",
+  "video_original_id": "asset_7bf4acedb658",
+  "arquivo_local_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_3YETsdE8p1M_3YETsdE8p1M.mp4",
+  "titulo_highlight": "'YOU WANNA GO OUT?' — Insane Gameplay",
+  "contexto_anterior": "Cena inicia em t=188.0s. Contexto preparatório antes da ruptura em t=194.0s. Abertura com diálogo: \"You wanna go out?\".",
+  "descricao_acontecimento": "Sequência de Insane Gameplay em GTA VI com preparação e reação integradas.",
+  "climax": "[STATUS: VERIFICADO] Clímax em t=194.0s — Ruptura de energia e acontecimento principal da cena.",
+  "reacao_conclusao": "Resolução em t=203.0s após clímax de energia em t=194.0s. Conclusão com fala de reação: \"Hell yeah.\".",
+  "transcricao_completa": "You wanna go out? | Get in the sofa? | Hell yeah.",
+  "hook_sugerido": "'YOU WANNA GO OUT?'",
+  "justificativa_selecao": "Intensidade Visual 67.0/100, Sonora 40.0/100, Surpresa 50.0/100, Clareza 90.0/100, Reação 84.0/100, Entretenimento 53.8/100, Sem Contexto 80.0/100. Motivo: Movimentação rápida e manobras mecânicas contínuas na cena.",
+  "score_editorial": 64.2,
+  "retencao_audiencia": {
+    "tipo": "potencial_estimado",
+    "retencao_real_disponivel": false,
+    "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+    "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+    "score_potencial_retencao": 70.8,
+    "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+    "indicadores_estimados": {
+      "picos_audio_reacao": 40.0,
+      "mudancas_visuais_bruscas": 67.0,
+      "acontecimento_inesperado": 50.0,
+      "clareza_contexto": 90.0,
+      "ritmo_sem_zonas_mortas": 90.0
+    }
+  },
+  "classificacao_explicavel_8_criterios": {
+    "potencial_retencao": 70.8,
+    "forca_gancho_inicial": 64.2,
+    "intensidade_acontecimento": 53.5,
+    "clareza_contexto": 90.0,
+    "qualidade_climax": 50.0,
+    "forca_reacao_conclusao": 84.0,
+    "independencia_narrativa": 80.0,
+    "qualidade_audiovisual": 95.0
+  },
+  "orientacao_edicao": {
+    "layout": "SPLIT_OR_PIP_9_16",
+    "safe_zone_bottom_px": 380,
+    "target_lufs": -16.0,
+    "unsharp_filter": "3:3:0.5"
+  },
+  "elementos_audio_preservar": [
+    "Voz do streamer limpa de ruídos",
+    "Efeito sonoro do impacto / explosão",
+    "Reação vocal espontânea"
+  ],
+  "faixas_duracao": {
+    "15_20s": "185.0s a 203.0s (18.0s) — Corte dinâmico ultrarrápido para Reels",
+    "20_30s": "181.5s a 206.5s (25.0s) — Recomendado GG NO CHAT — Retenção Ouro",
+    "30_45s": "175.0s a 213.0s (38.0s) — Narrativa estendida com contexto completo",
+    "45_60s": "168.0s a 220.0s (52.0s) — Apenas se houver diálogo crucial"
+  }
+}

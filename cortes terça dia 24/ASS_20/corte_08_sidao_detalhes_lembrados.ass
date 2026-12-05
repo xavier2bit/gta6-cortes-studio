@@ -1,0 +1,68 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.19,TikTokYellow,,0,0,0,,MAS NESSE VÍDEO
+Dialogue: 0,0:00:01.24,0:00:01.70,TikTokWhite,,0,0,0,,EU QUERO MOSTRAR
+Dialogue: 0,0:00:01.74,0:00:02.43,TikTokYellow,,0,0,0,,ALGUNS DETALHES QUE
+Dialogue: 0,0:00:02.48,0:00:03.08,TikTokWhite,,0,0,0,,EU JÁ PERCEBI
+Dialogue: 0,0:00:03.12,0:00:04.39,TikTokYellow,,0,0,0,,ALI BRINCANDO, MEXENDO,
+Dialogue: 0,0:00:04.51,0:00:05.21,TikTokWhite,,0,0,0,,OLHANDO UM POUCO
+Dialogue: 0,0:00:05.25,0:00:06.13,TikTokYellow,,0,0,0,,O GTA6, QUE
+Dialogue: 0,0:00:06.17,0:00:06.90,TikTokWhite,,0,0,0,,SÃO DETALHES DAQUELAS
+Dialogue: 0,0:00:06.94,0:00:07.70,TikTokYellow,,0,0,0,,ATENDÇÕES AO DETALHE
+Dialogue: 0,0:00:07.74,0:00:07.94,TikTokWhite,,0,0,0,,AÍ QUE EU
+Dialogue: 0,0:00:07.98,0:00:08.38,TikTokYellow,,0,0,0,,VOU ACOSTAR A
+Dialogue: 0,0:00:08.41,0:00:09.30,TikTokWhite,,0,0,0,,COLOCA E QUE
+Dialogue: 0,0:00:09.33,0:00:09.98,TikTokYellow,,0,0,0,,SÃO BEM LEGAIS
+Dialogue: 0,0:00:10.01,0:00:10.68,TikTokWhite,,0,0,0,,DE OBSERVAR. ENTÃO
+Dialogue: 0,0:00:10.72,0:00:11.10,TikTokYellow,,0,0,0,,A GENTE COMEÇAR
+Dialogue: 0,0:00:11.14,0:00:11.75,TikTokWhite,,0,0,0,,O VÍDEO,
+Dialogue: 0,0:00:12.06,0:00:12.66,TikTokYellow,,0,0,0,,QUERO CONVIDAR TODOS
+Dialogue: 0,0:00:12.69,0:00:13.20,TikTokWhite,,0,0,0,,OS ANTERNAÇOS QUE
+Dialogue: 0,0:00:13.24,0:00:13.68,TikTokYellow,,0,0,0,,EU JÁ APERTA,
+Dialogue: 0,0:00:13.72,0:00:14.32,TikTokWhite,,0,0,0,,DEIXAR SEU LIKE,
+Dialogue: 0,0:00:14.61,0:00:15.42,TikTokYellow,,0,0,0,,SE INSCREVER NO
+Dialogue: 0,0:00:15.46,0:00:15.82,TikTokWhite,,0,0,0,,CANAL,
+Dialogue: 0,0:00:16.28,0:00:16.76,TikTokYellow,,0,0,0,,E VAMOS FALAR
+Dialogue: 0,0:00:16.80,0:00:17.82,TikTokWhite,,0,0,0,,AQUI DO NOSSO
+Dialogue: 0,0:00:17.85,0:00:19.82,TikTokYellow,,0,0,0,,QUERIDÍSSIMO GTA6.
+Dialogue: 0,0:00:19.85,0:00:20.67,TikTokWhite,,0,0,0,,LEMBRA, NÃO TEM
+Dialogue: 0,0:00:20.71,0:00:21.78,TikTokYellow,,0,0,0,,SPOILERS, NÃO TEM
+Dialogue: 0,0:00:21.82,0:00:22.70,TikTokWhite,,0,0,0,,SPOILERS DE HISTÓRIA,
+Dialogue: 0,0:00:22.76,0:00:23.06,TikTokYellow,,0,0,0,,NÃO TEM NADA,
+Dialogue: 0,0:00:23.10,0:00:23.96,TikTokWhite,,0,0,0,,SÃO DETALHES, DO
+Dialogue: 0,0:00:24.00,0:00:25.30,TikTokYellow,,0,0,0,,JOGO. ENTÃO SE
+Dialogue: 0,0:00:25.33,0:00:25.74,TikTokWhite,,0,0,0,,VOCÊ AINDA NÃO
+Dialogue: 0,0:00:25.78,0:00:26.30,TikTokYellow,,0,0,0,,JOGOU, VOCÊ SÓ
+Dialogue: 0,0:00:26.33,0:00:27.08,TikTokWhite,,0,0,0,,QUER VER DETALHES,
+Dialogue: 0,0:00:27.28,0:00:28.08,TikTokYellow,,0,0,0,,NÃO TEM SPOILERS
+Dialogue: 0,0:00:28.12,0:00:29.01,TikTokWhite,,0,0,0,,AQUI, TÁ? MAS
+Dialogue: 0,0:00:29.05,0:00:29.38,TikTokYellow,,0,0,0,,AÍ SE VOCÊ
+Dialogue: 0,0:00:29.42,0:00:29.74,TikTokWhite,,0,0,0,,É AQUELE CARA
+Dialogue: 0,0:00:29.78,0:00:31.01,TikTokYellow,,0,0,0,,ULTRA SENSÍVEL, QUE
+Dialogue: 0,0:00:31.05,0:00:32.35,TikTokWhite,,0,0,0,,SEI LÁ, UMA
+Dialogue: 0,0:00:32.39,0:00:33.35,TikTokYellow,,0,0,0,,MECÂNICA DE JOGO
+Dialogue: 0,0:00:33.39,0:00:34.46,TikTokWhite,,0,0,0,,DE NPC DETALHES
+Dialogue: 0,0:00:34.50,0:00:34.85,TikTokYellow,,0,0,0,,EM UM POSTO
+Dialogue: 0,0:00:34.89,0:00:35.75,TikTokWhite,,0,0,0,,DE TRAGAÇA, EXPERIÊNCIA,
+Dialogue: 0,0:00:35.84,0:00:36.54,TikTokYellow,,0,0,0,,TUDO BEM, TÁ?
+Dialogue: 0,0:00:36.78,0:00:37.39,TikTokWhite,,0,0,0,,MAS ESTÁ AVISADO
+Dialogue: 0,0:00:37.43,0:00:38.12,TikTokYellow,,0,0,0,,EM UM CONTEÚDO,
+Dialogue: 0,0:00:38.28,0:00:38.92,TikTokWhite,,0,0,0,,VAMBORA.
+Dialogue: 0,0:00:39.21,0:00:39.89,TikTokYellow,,0,0,0,,CHEGOU A HORA
+Dialogue: 0,0:00:39.93,0:00:40.60,TikTokWhite,,0,0,0,,DE ECONOMIZAR E
+Dialogue: 0,0:00:40.64,0:00:41.60,TikTokYellow,,0,0,0,,PAGAR SÓ 150
+Dialogue: 0,0:00:41.64,0:00:42.25,TikTokWhite,,0,0,0,,REAIS EM UM
+Dialogue: 0,0:00:42.29,0:00:42.98,TikTokYellow,,0,0,0,,JOGO E FALAR
+Dialogue: 0,0:00:43.02,0:00:43.78,TikTokWhite,,0,0,0,,PRA PATROU, QUE
+Dialogue: 0,0:00:43.82,0:00:44.66,TikTokYellow,,0,0,0,,CUSTOU 30.

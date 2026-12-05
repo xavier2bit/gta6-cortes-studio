@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.74,TikTokYellow,,0,0,0,,NÃO VER QUASE
+Dialogue: 0,0:00:00.78,0:00:01.78,TikTokWhite,,0,0,0,,NENHUM SINGLE PLAYER
+Dialogue: 0,0:00:01.82,0:00:02.56,TikTokYellow,,0,0,0,,ENTREGA ISSO,
+Dialogue: 0,0:00:03.04,0:00:03.24,TikTokWhite,,0,0,0,,NÉ?
+Dialogue: 0,0:00:03.74,0:00:04.36,TikTokYellow,,0,0,0,,NESSE NÍVEL TECH
+Dialogue: 0,0:00:04.40,0:00:05.50,TikTokWhite,,0,0,0,,NUNCA, NUNCA. E
+Dialogue: 0,0:00:05.54,0:00:05.92,TikTokYellow,,0,0,0,,A GENTE VAI
+Dialogue: 0,0:00:05.96,0:00:07.12,TikTokWhite,,0,0,0,,ANALISAR, FREME
+Dialogue: 0,0:00:07.16,0:00:08.32,TikTokYellow,,0,0,0,,A DETALHE, FREME
+Dialogue: 0,0:00:08.35,0:00:08.88,TikTokWhite,,0,0,0,,A FREME A
+Dialogue: 0,0:00:08.92,0:00:09.63,TikTokYellow,,0,0,0,,GRAÇA, GALERA,
+Dialogue: 0,0:00:10.32,0:00:11.60,TikTokWhite,,0,0,0,,PORQUE OFICIALMENTE ESSA
+Dialogue: 0,0:00:11.64,0:00:12.04,TikTokYellow,,0,0,0,,LIVE JÁ É
+Dialogue: 0,0:00:12.08,0:00:12.46,TikTokWhite,,0,0,0,,UMA LIVE QUE
+Dialogue: 0,0:00:12.50,0:00:12.69,TikTokYellow,,0,0,0,,A GENTE JÁ
+Dialogue: 0,0:00:12.66,0:00:13.02,TikTokWhite,,0,0,0,,FEZ NA NOSSA
+Dialogue: 0,0:00:13.06,0:00:13.56,TikTokYellow,,0,0,0,,HISTÓRIA,
+Dialogue: 0,0:00:13.88,0:00:14.58,TikTokWhite,,0,0,0,,TÁ? A GENTE
+Dialogue: 0,0:00:14.61,0:00:15.08,TikTokYellow,,0,0,0,,TÁ AÍ COM
+Dialogue: 0,0:00:15.11,0:00:16.44,TikTokWhite,,0,0,0,,130 MIL PESSOAS
+Dialogue: 0,0:00:16.48,0:00:17.26,TikTokYellow,,0,0,0,,NO FLOWGAME, 50
+Dialogue: 0,0:00:17.30,0:00:18.06,TikTokWhite,,0,0,0,,MIL GAMEPLAY, JÁ
+Dialogue: 0,0:00:18.10,0:00:18.85,TikTokYellow,,0,0,0,,COM 200 MIL
+Dialogue: 0,0:00:18.89,0:00:19.80,TikTokWhite,,0,0,0,,PESSOAS AO VIVO,
+Dialogue: 0,0:00:20.21,0:00:21.16,TikTokYellow,,0,0,0,,NOS ASSISTINDO AQUI,
+Dialogue: 0,0:00:21.19,0:00:21.74,TikTokWhite,,0,0,0,,MEU CHUTE.
+Dialogue: 0,0:00:22.05,0:00:22.72,TikTokYellow,,0,0,0,,E AGORA,
+Dialogue: 0,0:00:24.05,0:00:25.33,TikTokWhite,,0,0,0,,QUATRO HORAS DA
+Dialogue: 0,0:00:25.37,0:00:26.23,TikTokYellow,,0,0,0,,TARDE QUE PASSOU
+Dialogue: 0,0:00:26.26,0:00:27.01,TikTokWhite,,0,0,0,,FAZ MELHOR, QUE
+Dialogue: 0,0:00:27.05,0:00:28.07,TikTokYellow,,0,0,0,,DIZER, CARA. AH,
+Dialogue: 0,0:00:28.21,0:00:28.49,TikTokWhite,,0,0,0,,VOCÊ TEM UM
+Dialogue: 0,0:00:28.53,0:00:29.19,TikTokYellow,,0,0,0,,QUE DIZER, CARA,
+Dialogue: 0,0:00:29.23,0:00:29.71,TikTokWhite,,0,0,0,,VOCÊ VAI, FALA
+Dialogue: 0,0:00:29.75,0:00:29.94,TikTokYellow,,0,0,0,,AÍ, EU NÃO
+Dialogue: 0,0:00:29.92,0:00:30.35,TikTokWhite,,0,0,0,,SEI DIZER.
+Dialogue: 0,0:00:30.85,0:00:31.67,TikTokYellow,,0,0,0,,MEU AMIGO, QUATRO
+Dialogue: 0,0:00:31.71,0:00:32.55,TikTokWhite,,0,0,0,,HORAS DA TARDE,
+Dialogue: 0,0:00:32.85,0:00:33.81,TikTokYellow,,0,0,0,,CAIU, O MEU,
+Dialogue: 0,0:00:33.85,0:00:34.41,TikTokWhite,,0,0,0,,EM BARCO. OH,
+Dialogue: 0,0:00:34.57,0:00:34.77,TikTokYellow,,0,0,0,,PAR!
+Dialogue: 0,0:00:35.99,0:00:36.25,TikTokWhite,,0,0,0,,OH,
+Dialogue: 0,0:00:36.46,0:00:37.53,TikTokYellow,,0,0,0,,CALMA AÍ! ENTÃO
+Dialogue: 0,0:00:37.57,0:00:38.87,TikTokWhite,,0,0,0,,AGORA, VAMOS EMBORA.
+Dialogue: 0,0:00:39.09,0:00:40.10,TikTokYellow,,0,0,0,,REVELAÇÕES. AGORA, EU
+Dialogue: 0,0:00:40.14,0:00:41.28,TikTokWhite,,0,0,0,,POSSO REVELAR COISAS
+Dialogue: 0,0:00:41.32,0:00:43.00,TikTokYellow,,0,0,0,,A VOCÊS, TÁ?
+Dialogue: 0,0:00:43.20,0:00:44.00,TikTokWhite,,0,0,0,,ENTÃO VAMOS LÁ,
+Dialogue: 0,0:00:44.00,0:00:44.42,TikTokYellow,,0,0,0,,PASSEADA.

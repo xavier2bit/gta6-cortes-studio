@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #1: MOMENTO VIRAL: REAÇÃO AO VIVO",
+  "2_categoria": "Police Chases",
+  "3_timestamp_inicial_final": "36.00s até 51.00s",
+  "4_duracao_sugerida": "15.0 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Police Chases) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] 'MOMENTO VIRAL: REAÇÃO AO VIVO' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=42.0s — Ruptura de energia e acontecimento principal da cena.",
+  "8_desfecho": "Resolução em t=51.0s após clímax de energia em t=42.0s.",
+  "9_falas_relevantes": "[STATUS: NÃO DISPONÍVEL] Sem falas detectadas no trecho.",
+  "10_eventos_sonoros": "[STATUS: VERIFICADO] Trilha sonora contínua sem picos isolados.",
+  "11_eventos_visuais": "mudanca_de_cena (25.43s) | mudanca_de_cena (37.1s) | mudanca_de_cena (46.2s) | mudanca_de_cena (47.6s) | mudanca_de_cena (49.47s) | dano_critico_vida (37.5s) | dano_critico_vida (38.0s) | dano_critico_vida (38.5s) | dano_critico_vida (39.0s) | dano_critico_vida (39.5s) | dano_critico_vida (40.0s) | estrelas_policia_ativas (40.0s) | dano_critico_vida (40.5s) | estrelas_policia_ativas (40.5s) | dano_critico_vida (41.0s) | estrelas_policia_ativas (41.0s) | dano_critico_vida (41.5s) | estrelas_policia_ativas (41.5s) | dano_critico_vida (42.0s) | estrelas_policia_ativas (42.0s) | dano_critico_vida (42.5s) | estrelas_policia_ativas (42.5s) | estrelas_policia_ativas (43.0s) | dano_critico_vida (43.5s) | dano_critico_vida (44.0s) | estrelas_policia_ativas (44.0s) | dano_critico_vida (45.5s) | dano_critico_vida (46.0s)",
+  "12_highlight_score": 55.2,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 45.0/100, Sonora 40.0/100, Surpresa 50.0/100, Clareza 75.0/100, Reação 60.0/100, Entretenimento 45.0/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "14_confianca_da_analise": "MODERADA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 36.00s (alinhado a pausa). Ponto ótimo de saída: 51.00s (após o desfecho). Não cortar antes de 42.00s."
+}

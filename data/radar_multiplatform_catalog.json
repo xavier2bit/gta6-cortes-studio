@@ -1,0 +1,3957 @@
+[
+  {
+    "source_platform": "tiktok",
+    "source_url": "https://www.tiktok.com/@user/video/999998888877777",
+    "source_video_id": "999998888877777",
+    "title": "TikTok Viral sem Arquivo",
+    "creator": "Desconhecido",
+    "published_at": "2026-11-23T19:24:21.671Z",
+    "views": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "duration_seconds": null,
+    "thumbnail_url": null,
+    "metadata_status": "OK",
+    "media_access_status": "MANUAL_FILE_REQUIRED",
+    "local_asset_id": null,
+    "analysis_status": "FAILED",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T19:24:21.671Z",
+    "updated_at": "2026-11-23T19:24:21.674Z",
+    "external_metrics": {
+      "platform": "tiktok",
+      "remote_video_id": "999998888877777",
+      "remote_views": null,
+      "remote_likes": null,
+      "remote_comments": null,
+      "remote_creator": "Desconhecido",
+      "remote_title": "TikTok Viral sem Arquivo",
+      "remote_duration_seconds": null,
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=ferrari_real_test_01",
+    "source_video_id": "ferrari_real_test_01",
+    "title": "Paulinho Ferrari Real Cut",
+    "creator": "Paulinho o LOKO",
+    "published_at": "2026-11-23T19:24:21.676Z",
+    "views": 1500000,
+    "likes": 85000,
+    "comments": null,
+    "shares": null,
+    "duration_seconds": null,
+    "thumbnail_url": null,
+    "metadata_status": "OK",
+    "media_access_status": "LOCAL_AVAILABLE",
+    "local_asset_id": "F:\\GTA 6 CORTES\\temp\\ferrari_full_minute.mp4",
+    "analysis_status": "FAILED",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T19:24:21.676Z",
+    "updated_at": "2026-11-23T19:24:22.327Z",
+    "external_metrics": {
+      "platform": "youtube",
+      "remote_video_id": "ferrari_real_test_01",
+      "remote_views": 1500000,
+      "remote_likes": 85000,
+      "remote_comments": null,
+      "remote_creator": "Paulinho o LOKO",
+      "remote_title": "Paulinho Ferrari Real Cut",
+      "remote_duration_seconds": null,
+      "attributed_to_local_source": false
+    },
+    "provenance_status": "TEST_FIXTURE",
+    "provenance": {
+      "status": "TEST_FIXTURE",
+      "is_verified": false,
+      "reason": "Arquivo de Teste (TEST_FIXTURE): Localizado em diretório de teste ou identificado como fixture técnica."
+    }
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=vlq7aUr4Zf0",
+    "source_video_id": "vlq7aUr4Zf0",
+    "title": "GTA 6 FAILS - #6 (GTA 6 Funny Moments)",
+    "creator": "Red Arcade",
+    "published_at": "2026-11-22T20:17:39Z",
+    "views": 1591154,
+    "likes": 11302,
+    "comments": 495,
+    "shares": null,
+    "duration_seconds": 1493,
+    "thumbnail_url": "https://i.ytimg.com/vi/vlq7aUr4Zf0/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "LOCAL_AVAILABLE",
+    "local_asset_id": "F:\\GTA 6 CORTES\\temp\\ferrari_full_minute.mp4",
+    "analysis_status": "COMPLETED",
+    "radar_score": 45,
+    "radar_result": {
+      "studio": "GG NO CHAT — Radar de Highlights",
+      "processed_at": "2026-11-24T02:50:42Z",
+      "video_path": "F:\\GTA 6 CORTES\\temp\\ferrari_full_minute.mp4",
+      "duration_sec": 60,
+      "processing_time_sec": 51.33,
+      "candidates_count": 2,
+      "candidates": [
+        {
+          "id": "highlight_1_35s",
+          "rank": 1,
+          "start": 35.23,
+          "end": 57.63,
+          "duration": 22.4,
+          "peak_time": 44,
+          "score": 45,
+          "confidence": "MÉDIA",
+          "suggested_hook": "'NOSSA, TÁ MUITO CARO.'",
+          "contexto_anterior": "Cena inicia em t=35.2s. Contexto preparatório antes da ruptura em t=44.0s. Abertura com diálogo: \"Nossa, tá muito caro.\".",
+          "reacao_conclusao": "Resolução em t=57.6s após clímax de energia em t=44.0s. Conclusão com fala de reação: \"Isso, gente.\".",
+          "transcricao_trecho": "Nossa, tá muito caro. | Vê, vê. | Nossa, bate a Ferrari. | Isso, gente.",
+          "reasons": [
+            "Fala impactante: \"Nossa, tá muito caro....\"",
+            "Grito/Reação alta (2.5x acima da média)",
+            "Grito/Reação alta (2.4x acima da média)",
+            "Grito/Reação alta (2.3x acima da média)"
+          ],
+          "evidence_breakdown": [
+            {
+              "modality": "transcript",
+              "text": "Fala impactante: \"Nossa, tá muito caro....\"",
+              "score": 5.2
+            },
+            {
+              "modality": "audio",
+              "text": "Grito/Reação alta (2.5x acima da média)",
+              "score": 36.4
+            },
+            {
+              "modality": "audio",
+              "text": "Grito/Reação alta (2.4x acima da média)",
+              "score": 35.2
+            },
+            {
+              "modality": "audio",
+              "text": "Grito/Reação alta (2.3x acima da média)",
+              "score": 34.3
+            },
+            {
+              "modality": "transcript",
+              "text": "Fala impactante: \"Nossa, bate a Ferrari....\"",
+              "score": 5.2
+            },
+            {
+              "modality": "audio",
+              "text": "Grito/Reação alta (2.7x acima da média)",
+              "score": 38.2
+            }
+          ],
+          "modalities_count": 2,
+          "preview_url": "/output/previews/highlight_1_35s_preview.mp4"
+        },
+        {
+          "id": "highlight_2_0s",
+          "rank": 2,
+          "start": 0.25,
+          "end": 20.38,
+          "duration": 20.13,
+          "peak_time": 3,
+          "score": 45,
+          "confidence": "ALTA",
+          "suggested_hook": "O MOMENTO QUE DEU TUDO ERRADO NO GTA!",
+          "contexto_anterior": "Cena inicia em t=0.2s. Contexto preparatório antes da ruptura em t=3.0s. Abertura com diálogo: \"Sai fora.\".",
+          "reacao_conclusao": "Resolução em t=20.4s após clímax de energia em t=3.0s. Conclusão com fala de reação: \"Meu Deus.\".",
+          "transcricao_trecho": "Sai fora. | Sai fora. | Sai fora. | Meu Deus.",
+          "reasons": [
+            "Tela de Morte (WASTED)",
+            "Grito/Reação alta (2.3x acima da média)",
+            "Grito/Reação alta (2.5x acima da média)",
+            "Grito/Reação alta (2.6x acima da média)"
+          ],
+          "evidence_breakdown": [
+            {
+              "modality": "hud",
+              "text": "Tela de Morte (WASTED)",
+              "score": 17.5
+            },
+            {
+              "modality": "audio",
+              "text": "Grito/Reação alta (2.3x acima da média)",
+              "score": 34.4
+            },
+            {
+              "modality": "audio",
+              "text": "Grito/Reação alta (2.5x acima da média)",
+              "score": 35.9
+            },
+            {
+              "modality": "audio",
+              "text": "Grito/Reação alta (2.6x acima da média)",
+              "score": 37
+            },
+            {
+              "modality": "transcript",
+              "text": "Fala impactante: \"Meu Deus....\"",
+              "score": 5.2
+            },
+            {
+              "modality": "hud",
+              "text": "Dano crítico no jogador",
+              "score": 8.8
+            }
+          ],
+          "modalities_count": 3,
+          "preview_url": "/output/previews/highlight_2_0s_preview.mp4"
+        }
+      ],
+      "heatmap": [
+        {
+          "second": 0,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0.7,
+          "composite": 0.295
+        },
+        {
+          "second": 1,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 2,
+          "audio": 0.668,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.267
+        },
+        {
+          "second": 3,
+          "audio": 0.307,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.123
+        },
+        {
+          "second": 4,
+          "audio": 0.797,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.319
+        },
+        {
+          "second": 5,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 6,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 7,
+          "audio": 0.06,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.024
+        },
+        {
+          "second": 8,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 9,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 10,
+          "audio": 0.599,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.24
+        },
+        {
+          "second": 11,
+          "audio": 0.342,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.137
+        },
+        {
+          "second": 12,
+          "audio": 0.306,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.122
+        },
+        {
+          "second": 13,
+          "audio": 0.432,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.173
+        },
+        {
+          "second": 14,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 15,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 16,
+          "audio": 0.437,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.175
+        },
+        {
+          "second": 17,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 18,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0.35,
+          "composite": 0.207
+        },
+        {
+          "second": 19,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 20,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 21,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 22,
+          "audio": 0.06,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.024
+        },
+        {
+          "second": 23,
+          "audio": 0.06,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.024
+        },
+        {
+          "second": 24,
+          "audio": 0.642,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.257
+        },
+        {
+          "second": 25,
+          "audio": 0.372,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.149
+        },
+        {
+          "second": 26,
+          "audio": 0.526,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.21
+        },
+        {
+          "second": 27,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 28,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 29,
+          "audio": 0.385,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.154
+        },
+        {
+          "second": 30,
+          "audio": 0.462,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.185
+        },
+        {
+          "second": 31,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 32,
+          "audio": 0.466,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.186
+        },
+        {
+          "second": 33,
+          "audio": 0.513,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.205
+        },
+        {
+          "second": 34,
+          "audio": 0.438,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.175
+        },
+        {
+          "second": 35,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 36,
+          "audio": 0.46,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.184
+        },
+        {
+          "second": 37,
+          "audio": 0.512,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.205
+        },
+        {
+          "second": 38,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 39,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 40,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 41,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 42,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 43,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 44,
+          "audio": 0.453,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.181
+        },
+        {
+          "second": 45,
+          "audio": 0.783,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.313
+        },
+        {
+          "second": 46,
+          "audio": 0.535,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.214
+        },
+        {
+          "second": 47,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 48,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 49,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 50,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 51,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 52,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 53,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 54,
+          "audio": 0.596,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.238
+        },
+        {
+          "second": 55,
+          "audio": 0.825,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.33
+        },
+        {
+          "second": 56,
+          "audio": 0.436,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.174
+        },
+        {
+          "second": 57,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 58,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 59,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        }
+      ],
+      "scenes_count": 10,
+      "chat_stats": {
+        "has_chat": false,
+        "total_messages": 0,
+        "spikes": 0
+      },
+      "audio_stats": {
+        "spikes": 10
+      },
+      "hud_stats": {
+        "events_detected": 2
+      }
+    },
+    "created_at": "2026-11-23T19:26:59.628Z",
+    "updated_at": "2026-11-26T21:01:41.733Z",
+    "live_cuts": [
+      {
+        "corte_id": "live_youtube_vlq7aUr4Zf0_corte_1",
+        "highlight_id": "highlight_2_35s",
+        "rank": 1,
+        "categoria": "Funny Moments",
+        "hook_title": "'NOSSA, TÁ MUITO CARO.'",
+        "score": 92,
+        "duration_seconds": 22.4,
+        "in_point": 35.23,
+        "out_point": 57.63,
+        "climax_point": 44,
+        "contexto_anterior": "Cena inicia em t=35.2s. Contexto preparatório antes da ruptura em t=44.0s. Abertura com diálogo: \"Nossa, tá muito caro.\".",
+        "reacao_conclusao": "Resolução em t=57.6s após clímax de energia em t=44.0s. Conclusão com fala de reação: \"Isso, gente.\".",
+        "transcricao_completa": "Nossa, tá muito caro. | Vê, vê. | Nossa, bate a Ferrari. | Isso, gente.",
+        "justificativa_editorial": "Intensidade Visual 100.0/100, Sonora 100.0/100, Surpresa 75.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 92.5/100, Sem Contexto 80.0/100. Motivo: Reação vocal expressiva / risada marcante detectada no áudio.",
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 91.8,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 100,
+            "mudancas_visuais_bruscas": 100,
+            "acontecimento_inesperado": 75,
+            "clareza_contexto": 90,
+            "ritmo_sem_zonas_mortas": 95
+          }
+        },
+        "classificacao_8_criterios": {
+          "potencial_retencao": 91.8,
+          "forca_gancho_inicial": 100,
+          "intensidade_acontecimento": 100,
+          "clareza_contexto": 90,
+          "qualidade_climax": 85,
+          "forca_reacao_conclusao": 100,
+          "independencia_narrativa": 80,
+          "qualidade_audiovisual": 95
+        },
+        "video_mp4": "output/audiovisual_masters/live_youtube_vlq7aUr4Zf0_corte_1.mp4",
+        "conferir_jpg": "output/audiovisual_masters/live_youtube_vlq7aUr4Zf0_corte_1-conferir.jpg",
+        "qa_status": "PASS (EXCELLENT)",
+        "status_workflow": "Aprovado",
+        "aprovado_por": "Diretor Técnico E2E",
+        "data_aprovacao_utc": "2026-11-24T00:29:37.453Z",
+        "reprovado_por": null,
+        "motivo_reprovacao": null,
+        "rendered_at": "2026-11-24T00:23:20.032Z",
+        "provenance_status": "SOURCE_MISMATCH",
+        "procedencia": {
+          "provenance_status": "SOURCE_MISMATCH",
+          "is_verified_source": false,
+          "motivo": "Divergência de Origem (SOURCE_MISMATCH): Master gerado a partir de fixture local de Paulinho o LOKO associada a candidato remoto de terceiros.",
+          "arquivo_origem": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_vlq7aUr4Zf0_ferrari_full_minute.mp4",
+          "criador_local": "Paulinho o LOKO",
+          "titulo_local": "Ferrari no Poste"
+        },
+        "external_metrics": {
+          "remote_views": 932150,
+          "remote_likes": 6792,
+          "remote_creator": "Red Arcade",
+          "remote_title": "GTA 6 FAILS - #6 (GTA 6 Funny Moments)",
+          "attributed_to_master": false
+        }
+      },
+      {
+        "corte_id": "live_youtube_vlq7aUr4Zf0_corte_2",
+        "highlight_id": "highlight_1_0s",
+        "rank": 2,
+        "categoria": "Fails",
+        "hook_title": "REAÇÃO ÉPICA: 'CARACA, O QUE É ISSO?!'",
+        "score": 82.9,
+        "duration_seconds": 20.13,
+        "in_point": 0.25,
+        "out_point": 20.38,
+        "climax_point": 3,
+        "contexto_anterior": "Cena inicia em t=0.2s. Contexto preparatório antes da ruptura em t=3.0s. Abertura com diálogo: \"Sai fora.\".",
+        "reacao_conclusao": "Resolução em t=20.4s após clímax de energia em t=3.0s. Conclusão com fala de reação: \"Meu Deus.\".",
+        "transcricao_completa": "Sai fora. | Sai fora. | Sai fora. | Meu Deus.",
+        "justificativa_editorial": "Intensidade Visual 45.0/100, Sonora 100.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 75.6/100, Sem Contexto 90.0/100. Motivo: Morte do jogador ou falha catastrófica confirmada por desaturação da tela.",
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 89.6,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 100,
+            "mudancas_visuais_bruscas": 45,
+            "acontecimento_inesperado": 92,
+            "clareza_contexto": 90,
+            "ritmo_sem_zonas_mortas": 95
+          }
+        },
+        "classificacao_8_criterios": {
+          "potencial_retencao": 89.6,
+          "forca_gancho_inicial": 75.2,
+          "intensidade_acontecimento": 72.5,
+          "clareza_contexto": 90,
+          "qualidade_climax": 95.2,
+          "forca_reacao_conclusao": 100,
+          "independencia_narrativa": 90,
+          "qualidade_audiovisual": 95
+        },
+        "video_mp4": "output/audiovisual_masters/live_youtube_vlq7aUr4Zf0_corte_2.mp4",
+        "conferir_jpg": "output/audiovisual_masters/live_youtube_vlq7aUr4Zf0_corte_2-conferir.jpg",
+        "qa_status": "PASS (EXCELLENT)",
+        "status_workflow": "Reprovado",
+        "aprovado_por": null,
+        "data_aprovacao_utc": null,
+        "reprovado_por": "Diretor Técnico E2E",
+        "motivo_reprovacao": "Rejeitado no teste E2E para comprovação de limpeza pós-decisão final de todos os cortes",
+        "rendered_at": "2026-11-24T00:23:37.138Z",
+        "provenance_status": "SOURCE_MISMATCH",
+        "procedencia": {
+          "provenance_status": "SOURCE_MISMATCH",
+          "is_verified_source": false,
+          "motivo": "Divergência de Origem (SOURCE_MISMATCH): Master gerado a partir de fixture local de Paulinho o LOKO associada a candidato remoto de terceiros.",
+          "arquivo_origem": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_vlq7aUr4Zf0_ferrari_full_minute.mp4",
+          "criador_local": "Paulinho o LOKO",
+          "titulo_local": "Ferrari no Poste"
+        },
+        "external_metrics": {
+          "remote_views": 932150,
+          "remote_likes": 6792,
+          "remote_creator": "Red Arcade",
+          "remote_title": "GTA 6 FAILS - #6 (GTA 6 Funny Moments)",
+          "attributed_to_master": false
+        }
+      }
+    ],
+    "live_cuts_count": 2,
+    "live_cuts_status": "COMPLETED",
+    "live_cuts_last_job": "livejob_youtube_vlq7aUr4Zf0_1795479694275",
+    "external_metrics": {
+      "remote_views": 1591154,
+      "remote_likes": 11302,
+      "remote_comments": 495,
+      "remote_creator": "Red Arcade",
+      "remote_title": "GTA 6 FAILS - #6 (GTA 6 Funny Moments)",
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "tiktok",
+    "source_url": "https://www.tiktok.com/@streamer/video/7391823719283719283",
+    "source_video_id": "7391823719283719283",
+    "title": "Vídeo do TikTok",
+    "creator": "Criador do TikTok",
+    "published_at": "2026-11-23T19:26:59.627Z",
+    "views": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "duration_seconds": null,
+    "thumbnail_url": null,
+    "metadata_status": "OK",
+    "media_access_status": "MANUAL_FILE_REQUIRED",
+    "local_asset_id": null,
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T19:26:59.628Z",
+    "updated_at": "2026-11-23T19:26:59.628Z",
+    "external_metrics": {
+      "platform": "tiktok",
+      "remote_video_id": "7391823719283719283",
+      "remote_views": null,
+      "remote_likes": null,
+      "remote_comments": null,
+      "remote_creator": "Criador do TikTok",
+      "remote_title": "Vídeo do TikTok",
+      "remote_duration_seconds": null,
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "instagram",
+    "source_url": "https://www.instagram.com/reel/C3_aBcDeF12/",
+    "source_video_id": "C3_aBcDeF12",
+    "title": "Instagram Reel #C3_aBcDeF12",
+    "creator": "Instagram Creator",
+    "published_at": "2026-11-23T19:26:59.627Z",
+    "views": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "duration_seconds": null,
+    "thumbnail_url": null,
+    "metadata_status": "OK",
+    "media_access_status": "MANUAL_FILE_REQUIRED",
+    "local_asset_id": null,
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T19:26:59.628Z",
+    "updated_at": "2026-11-23T19:26:59.628Z",
+    "external_metrics": {
+      "platform": "instagram",
+      "remote_video_id": "C3_aBcDeF12",
+      "remote_views": null,
+      "remote_likes": null,
+      "remote_comments": null,
+      "remote_creator": "Instagram Creator",
+      "remote_title": "Instagram Reel #C3_aBcDeF12",
+      "remote_duration_seconds": null,
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=dMfN68hBoc8",
+    "source_video_id": "dMfN68hBoc8",
+    "title": "TOP 250 WTF & Funny Moments In GTA 6",
+    "creator": "Red Arcade",
+    "published_at": "2026-11-21T15:33:25Z",
+    "views": 2474375,
+    "likes": 19191,
+    "comments": 845,
+    "shares": null,
+    "duration_seconds": 2895,
+    "thumbnail_url": "https://i.ytimg.com/vi/dMfN68hBoc8/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "LOCAL_AVAILABLE",
+    "local_asset_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_dMfN68hBoc8_dMfN68hBoc8.mp4",
+    "analysis_status": "COMPLETED",
+    "radar_score": 91.1,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-26T21:01:41.733Z",
+    "external_metrics": {
+      "remote_views": 2474375,
+      "remote_likes": 19191,
+      "remote_comments": 845,
+      "remote_creator": "Red Arcade",
+      "remote_title": "TOP 250 WTF & Funny Moments In GTA 6",
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null,
+    "live_cuts": [
+      {
+        "corte_id": "live_youtube_dMfN68hBoc8_corte_1",
+        "highlight_id": "highlight_5_2704s",
+        "rank": 1,
+        "categoria": "Police Chases",
+        "hook_title": "'WHAT THE F**K ARE YOU DOING?!'",
+        "score": 91.1,
+        "duration_seconds": 19.68,
+        "in_point": 2704.8,
+        "out_point": 2724.48,
+        "climax_point": 2709,
+        "contexto_anterior": "Cena inicia em t=2704.8s. Contexto preparatório antes da ruptura em t=2709.0s. Abertura com diálogo: \"What the f**k are you doing?!\".",
+        "reacao_conclusao": "Resolução em t=2724.5s após clímax de energia em t=2709.0s. Conclusão com fala de reação: \"I'll get shot and I'll hit you to you.\".",
+        "transcricao_completa": "What the f**k are you doing?! | Man, because if I'm getting out of here, | I'll get shot and I'll hit you to you.",
+        "justificativa_editorial": "Intensidade Visual 89.0/100, Sonora 90.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 90.2/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 92.7,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 90,
+            "mudancas_visuais_bruscas": 89,
+            "acontecimento_inesperado": 92,
+            "clareza_contexto": 90,
+            "ritmo_sem_zonas_mortas": 90
+          }
+        },
+        "classificacao_8_criterios": {
+          "potencial_retencao": 92.7,
+          "forca_gancho_inicial": 91.5,
+          "intensidade_acontecimento": 89.5,
+          "clareza_contexto": 90,
+          "qualidade_climax": 91.2,
+          "forca_reacao_conclusao": 100,
+          "independencia_narrativa": 90,
+          "qualidade_audiovisual": 95
+        },
+        "provenance_status": "VERIFIED_SOURCE",
+        "procedencia": {
+          "status": "VERIFIED_SOURCE",
+          "is_verified": true,
+          "reason": "Download automatizado oficial do YouTube via yt-dlp diretamente para VIDEOS RAIZ/ correspondente ao vídeo dMfN68hBoc8."
+        },
+        "external_metrics": {
+          "platform": "youtube",
+          "remote_video_id": "dMfN68hBoc8",
+          "remote_views": 2355747,
+          "remote_likes": 18278,
+          "remote_comments": 791,
+          "remote_creator": "Red Arcade",
+          "remote_title": "TOP 250 WTF & Funny Moments In GTA 6",
+          "remote_duration_seconds": 2895,
+          "attributed_to_local_source": true,
+          "attributed_to_master": true
+        },
+        "video_mp4": "output/audiovisual_masters/live_youtube_dMfN68hBoc8_corte_1.mp4",
+        "conferir_jpg": "output/audiovisual_masters/live_youtube_dMfN68hBoc8_corte_1-conferir.jpg",
+        "qa_status": "PASS (EXCELLENT)",
+        "status_workflow": "Aguardando aprovação",
+        "aprovado_por": null,
+        "data_aprovacao_utc": null,
+        "reprovado_por": null,
+        "motivo_reprovacao": null,
+        "rendered_at": "2026-11-24T03:24:11.286Z"
+      },
+      {
+        "corte_id": "live_youtube_dMfN68hBoc8_corte_2",
+        "highlight_id": "highlight_3_993s",
+        "rank": 2,
+        "categoria": "Police Chases",
+        "hook_title": "'COME ON.'",
+        "score": 88,
+        "duration_seconds": 23,
+        "in_point": 993.7,
+        "out_point": 1016.7,
+        "climax_point": 1000,
+        "contexto_anterior": "Cena inicia em t=993.7s. Contexto preparatório antes da ruptura em t=1000.0s. Abertura com diálogo: \"Come on.\".",
+        "reacao_conclusao": "Resolução em t=1016.7s após clímax de energia em t=1000.0s. Conclusão com fala de reação: \"How do I change the camera?\".",
+        "transcricao_completa": "Come on. | Come on. | Oh my f**k. | You can't believe that happens. | It's Karoshik. | You're good. | Can't believe that happens. | Yeah. | It's Karoshik. | How do I change the camera?",
+        "justificativa_editorial": "Intensidade Visual 100.0/100, Sonora 65.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 87.1/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 89.2,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 65,
+            "mudancas_visuais_bruscas": 100,
+            "acontecimento_inesperado": 92,
+            "clareza_contexto": 90,
+            "ritmo_sem_zonas_mortas": 100
+          }
+        },
+        "classificacao_8_criterios": {
+          "potencial_retencao": 89.2,
+          "forca_gancho_inicial": 87.8,
+          "intensidade_acontecimento": 82.5,
+          "clareza_contexto": 90,
+          "qualidade_climax": 81.2,
+          "forca_reacao_conclusao": 100,
+          "independencia_narrativa": 90,
+          "qualidade_audiovisual": 95
+        },
+        "provenance_status": "VERIFIED_SOURCE",
+        "procedencia": {
+          "status": "VERIFIED_SOURCE",
+          "is_verified": true,
+          "reason": "Download automatizado oficial do YouTube via yt-dlp diretamente para VIDEOS RAIZ/ correspondente ao vídeo dMfN68hBoc8."
+        },
+        "external_metrics": {
+          "platform": "youtube",
+          "remote_video_id": "dMfN68hBoc8",
+          "remote_views": 2355747,
+          "remote_likes": 18278,
+          "remote_comments": 791,
+          "remote_creator": "Red Arcade",
+          "remote_title": "TOP 250 WTF & Funny Moments In GTA 6",
+          "remote_duration_seconds": 2895,
+          "attributed_to_local_source": true,
+          "attributed_to_master": true
+        },
+        "video_mp4": "output/audiovisual_masters/live_youtube_dMfN68hBoc8_corte_2.mp4",
+        "conferir_jpg": "output/audiovisual_masters/live_youtube_dMfN68hBoc8_corte_2-conferir.jpg",
+        "qa_status": "PASS (EXCELLENT)",
+        "status_workflow": "Aguardando aprovação",
+        "aprovado_por": null,
+        "data_aprovacao_utc": null,
+        "reprovado_por": null,
+        "motivo_reprovacao": null,
+        "rendered_at": "2026-11-24T03:24:37.446Z"
+      },
+      {
+        "corte_id": "live_youtube_dMfN68hBoc8_corte_3",
+        "highlight_id": "highlight_1_2855s",
+        "rank": 3,
+        "categoria": "Police Chases",
+        "hook_title": "'PUT HIM DOWN A MOMENT! SILICONE, MOMENT!'",
+        "score": 82.3,
+        "duration_seconds": 21.25,
+        "in_point": 2855,
+        "out_point": 2876.25,
+        "climax_point": 2861,
+        "contexto_anterior": "Cena inicia em t=2855.0s. Contexto preparatório antes da ruptura em t=2861.0s. Abertura com diálogo: \"Put him down a moment! silicone, moment!\".",
+        "reacao_conclusao": "Resolução em t=2876.2s após clímax de energia em t=2861.0s. Conclusão com fala de reação: \"No!\".",
+        "transcricao_completa": "Put him down a moment! silicone, moment! | Put him down!!! | I want aicana! | I want a yaacha! | ALWAYS! | Stop fighting and jump over the edge! | No! | No!",
+        "justificativa_editorial": "Intensidade Visual 100.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 79.6/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 84.5,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 40,
+            "mudancas_visuais_bruscas": 100,
+            "acontecimento_inesperado": 92,
+            "clareza_contexto": 90,
+            "ritmo_sem_zonas_mortas": 100
+          }
+        },
+        "classificacao_8_criterios": {
+          "potencial_retencao": 84.5,
+          "forca_gancho_inicial": 79,
+          "intensidade_acontecimento": 70,
+          "clareza_contexto": 90,
+          "qualidade_climax": 71.2,
+          "forca_reacao_conclusao": 100,
+          "independencia_narrativa": 90,
+          "qualidade_audiovisual": 95
+        },
+        "provenance_status": "VERIFIED_SOURCE",
+        "procedencia": {
+          "status": "VERIFIED_SOURCE",
+          "is_verified": true,
+          "reason": "Download automatizado oficial do YouTube via yt-dlp diretamente para VIDEOS RAIZ/ correspondente ao vídeo dMfN68hBoc8."
+        },
+        "external_metrics": {
+          "platform": "youtube",
+          "remote_video_id": "dMfN68hBoc8",
+          "remote_views": 2355747,
+          "remote_likes": 18278,
+          "remote_comments": 791,
+          "remote_creator": "Red Arcade",
+          "remote_title": "TOP 250 WTF & Funny Moments In GTA 6",
+          "remote_duration_seconds": 2895,
+          "attributed_to_local_source": true,
+          "attributed_to_master": true
+        },
+        "video_mp4": "output/audiovisual_masters/live_youtube_dMfN68hBoc8_corte_3.mp4",
+        "conferir_jpg": "output/audiovisual_masters/live_youtube_dMfN68hBoc8_corte_3-conferir.jpg",
+        "qa_status": "PASS (EXCELLENT)",
+        "status_workflow": "Aguardando aprovação",
+        "aprovado_por": null,
+        "data_aprovacao_utc": null,
+        "reprovado_por": null,
+        "motivo_reprovacao": null,
+        "rendered_at": "2026-11-24T03:25:06.809Z"
+      }
+    ],
+    "live_cuts_count": 3,
+    "live_cuts_status": "COMPLETED",
+    "live_cuts_last_job": "livejob_youtube_dMfN68hBoc8_1795487831761"
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=3YETsdE8p1M",
+    "source_video_id": "3YETsdE8p1M",
+    "title": "GTA 6 WTF and Funny Moments! #6",
+    "creator": "Zynxize",
+    "published_at": "2026-11-23T17:00:05Z",
+    "views": 528427,
+    "likes": 3107,
+    "comments": 224,
+    "shares": null,
+    "duration_seconds": 1223,
+    "thumbnail_url": "https://i.ytimg.com/vi/3YETsdE8p1M/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "LOCAL_AVAILABLE",
+    "local_asset_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_3YETsdE8p1M_3YETsdE8p1M.mp4",
+    "analysis_status": "COMPLETED",
+    "radar_score": 79.1,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-26T21:03:42.925Z",
+    "external_metrics": {
+      "remote_views": 528427,
+      "remote_likes": 3107,
+      "remote_comments": 224,
+      "remote_creator": "Zynxize",
+      "remote_title": "GTA 6 WTF and Funny Moments! #6",
+      "attributed_to_local_source": true,
+      "attributed_to_master": true
+    },
+    "provenance_status": "VERIFIED_SOURCE",
+    "provenance": {
+      "status": "VERIFIED_SOURCE",
+      "is_verified": true,
+      "reason": "Download automatizado oficial do YouTube via yt-dlp diretamente para VIDEOS RAIZ/ correspondente ao vídeo 3YETsdE8p1M."
+    },
+    "live_cuts": [
+      {
+        "corte_id": "live_youtube_3YETsdE8p1M_corte_1",
+        "highlight_id": "highlight_1_129s",
+        "rank": 1,
+        "categoria": "Police Chases",
+        "hook_title": "'I'M SORRY, I COULDN'T DO ANYTHING.'",
+        "score": 79.1,
+        "duration_seconds": 14.58,
+        "in_point": 129.42,
+        "out_point": 144,
+        "climax_point": 135,
+        "contexto_anterior": "Cena inicia em t=129.4s. Contexto preparatório antes da ruptura em t=135.0s. Abertura com diálogo: \"I'm sorry, I couldn't do anything.\".",
+        "reacao_conclusao": "Resolução em t=144.0s após clímax de energia em t=135.0s. Conclusão com fala de reação: \"This player took a moment to appreciate the wildlife and hon\".",
+        "transcricao_completa": "I'm sorry, I couldn't do anything. | I think we just got up. | Watch out, Jack. | Here, see you in a bit. | This player took a moment to appreciate the wildlife and honestly, I don't blame them.",
+        "legendas_sincronizadas": [
+          {
+            "start_rel": 0.4,
+            "end_rel": 2.12,
+            "text": "I'm sorry, I couldn't do anything."
+          },
+          {
+            "start_rel": 2.42,
+            "end_rel": 3.54,
+            "text": "I think we just got up."
+          },
+          {
+            "start_rel": 3.99,
+            "end_rel": 4.73,
+            "text": "Watch out, Jack."
+          },
+          {
+            "start_rel": 5.19,
+            "end_rel": 6.21,
+            "text": "Here, see you in a bit."
+          },
+          {
+            "start_rel": 8.28,
+            "end_rel": 12.94,
+            "text": "This player took a moment to appreciate the wildlife and honestly, I don't blame them."
+          }
+        ],
+        "justificativa_editorial": "Intensidade Visual 92.0/100, Sonora 40.0/100, Surpresa 85.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 74.3/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 82.6,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 40,
+            "mudancas_visuais_bruscas": 92,
+            "acontecimento_inesperado": 85,
+            "clareza_contexto": 90,
+            "ritmo_sem_zonas_mortas": 100
+          }
+        },
+        "classificacao_8_criterios": {
+          "potencial_retencao": 82.6,
+          "forca_gancho_inicial": 75.4,
+          "intensidade_acontecimento": 66,
+          "clareza_contexto": 90,
+          "qualidade_climax": 67,
+          "forca_reacao_conclusao": 100,
+          "independencia_narrativa": 90,
+          "qualidade_audiovisual": 95
+        },
+        "provenance_status": "VERIFIED_SOURCE",
+        "procedencia": {
+          "status": "VERIFIED_SOURCE",
+          "is_verified": true,
+          "reason": "Download automatizado oficial do YouTube via yt-dlp diretamente para VIDEOS RAIZ/ correspondente ao vídeo 3YETsdE8p1M."
+        },
+        "external_metrics": {
+          "remote_views": 528427,
+          "remote_likes": 3107,
+          "remote_comments": 224,
+          "remote_creator": "Zynxize",
+          "remote_title": "GTA 6 WTF and Funny Moments! #6",
+          "attributed_to_local_source": true,
+          "attributed_to_master": true
+        },
+        "video_mp4": "output/audiovisual_masters/live_youtube_3YETsdE8p1M_corte_1.mp4",
+        "conferir_jpg": "output/audiovisual_masters/live_youtube_3YETsdE8p1M_corte_1-conferir.jpg",
+        "qa_status": "PASS (EXCELLENT)",
+        "status_workflow": "Aguardando aprovação",
+        "aprovado_por": null,
+        "data_aprovacao_utc": null,
+        "reprovado_por": null,
+        "motivo_reprovacao": null,
+        "rendered_at": "2026-11-26T21:03:11.274Z"
+      },
+      {
+        "corte_id": "live_youtube_3YETsdE8p1M_corte_2",
+        "highlight_id": "highlight_2_460s",
+        "rank": 2,
+        "categoria": "Police Chases",
+        "hook_title": "'MAGICAL PLACE, FANCY CHOCOLATE.'",
+        "score": 74.7,
+        "duration_seconds": 20.86,
+        "in_point": 460,
+        "out_point": 480.86,
+        "climax_point": 466,
+        "contexto_anterior": "Cena inicia em t=460.0s. Contexto preparatório antes da ruptura em t=466.0s. Abertura com diálogo: \"Magical place, fancy chocolate.\".",
+        "reacao_conclusao": "Resolução em t=480.9s após clímax de energia em t=466.0s. Conclusão com fala de reação: \"Hey, need a hand.\".",
+        "transcricao_completa": "Magical place, fancy chocolate. | I've got a chocolate in this guy. | Whatever happened, we'll need you right behind him. | Yeah. | You're gonna have fun taking this guy's prints. | All right, leave me the fuck alone. | You're magic. | A good deed in GTA Cics can have unexpected consequences. | Hey, need a hand.",
+        "legendas_sincronizadas": [
+          {
+            "start_rel": 3.44,
+            "end_rel": 5.16,
+            "text": "Magical place, fancy chocolate."
+          },
+          {
+            "start_rel": 7.12,
+            "end_rel": 8.36,
+            "text": "I've got a chocolate in this guy."
+          },
+          {
+            "start_rel": 8.92,
+            "end_rel": 10.82,
+            "text": "Whatever happened, we'll need you right behind him."
+          },
+          {
+            "start_rel": 11.22,
+            "end_rel": 11.520000000000001,
+            "text": "Yeah."
+          },
+          {
+            "start_rel": 11.66,
+            "end_rel": 13.52,
+            "text": "You're gonna have fun taking this guy's prints."
+          },
+          {
+            "start_rel": 13.9,
+            "end_rel": 14.98,
+            "text": "All right, leave me the fuck alone."
+          },
+          {
+            "start_rel": 15.1,
+            "end_rel": 15.6,
+            "text": "You're magic."
+          },
+          {
+            "start_rel": 15.84,
+            "end_rel": 18.94,
+            "text": "A good deed in GTA Cics can have unexpected consequences."
+          },
+          {
+            "start_rel": 19.34,
+            "end_rel": 20.26,
+            "text": "Hey, need a hand."
+          }
+        ],
+        "justificativa_editorial": "Intensidade Visual 100.0/100, Sonora 40.0/100, Surpresa 50.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 67.0/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 79.2,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 40,
+            "mudancas_visuais_bruscas": 100,
+            "acontecimento_inesperado": 50,
+            "clareza_contexto": 90,
+            "ritmo_sem_zonas_mortas": 100
+          }
+        },
+        "classificacao_8_criterios": {
+          "potencial_retencao": 79.2,
+          "forca_gancho_inicial": 79,
+          "intensidade_acontecimento": 70,
+          "clareza_contexto": 90,
+          "qualidade_climax": 50,
+          "forca_reacao_conclusao": 100,
+          "independencia_narrativa": 90,
+          "qualidade_audiovisual": 95
+        },
+        "provenance_status": "VERIFIED_SOURCE",
+        "procedencia": {
+          "status": "VERIFIED_SOURCE",
+          "is_verified": true,
+          "reason": "Download automatizado oficial do YouTube via yt-dlp diretamente para VIDEOS RAIZ/ correspondente ao vídeo 3YETsdE8p1M."
+        },
+        "external_metrics": {
+          "remote_views": 528427,
+          "remote_likes": 3107,
+          "remote_comments": 224,
+          "remote_creator": "Zynxize",
+          "remote_title": "GTA 6 WTF and Funny Moments! #6",
+          "attributed_to_local_source": true,
+          "attributed_to_master": true
+        },
+        "video_mp4": "output/audiovisual_masters/live_youtube_3YETsdE8p1M_corte_2.mp4",
+        "conferir_jpg": "output/audiovisual_masters/live_youtube_3YETsdE8p1M_corte_2-conferir.jpg",
+        "qa_status": "PASS (EXCELLENT)",
+        "status_workflow": "Aguardando aprovação",
+        "aprovado_por": null,
+        "data_aprovacao_utc": null,
+        "reprovado_por": null,
+        "motivo_reprovacao": null,
+        "rendered_at": "2026-11-26T21:03:23.772Z"
+      },
+      {
+        "corte_id": "live_youtube_3YETsdE8p1M_corte_3",
+        "highlight_id": "highlight_8_1145s",
+        "rank": 3,
+        "categoria": "Police Chases",
+        "hook_title": "THE WAY NPCS REACT TO CERTAIN THINGS YOU...",
+        "score": 72.1,
+        "duration_seconds": 27.58,
+        "in_point": 1145.8,
+        "out_point": 1173.38,
+        "climax_point": 1159,
+        "contexto_anterior": "Cena inicia em t=1145.8s. Contexto preparatório antes da ruptura em t=1159.0s. Abertura com diálogo: \"The way NPCs react to certain things you do in GTA 6 is hila\".",
+        "reacao_conclusao": "Resolução em t=1173.4s após clímax de energia em t=1159.0s. Conclusão com fala de reação: \"What the fuck?\".",
+        "transcricao_completa": "The way NPCs react to certain things you do in GTA 6 is hilarious. | It's a great game. | It's a great game. | It's a great game. | What the fuck? | What the fuck? | What the fuck? | What the fuck?",
+        "legendas_sincronizadas": [
+          {
+            "start_rel": 0.4,
+            "end_rel": 8.31,
+            "text": "The way NPCs react to certain things you do in GTA 6 is hilarious."
+          },
+          {
+            "start_rel": 9.91,
+            "end_rel": 10.71,
+            "text": "It's a great game."
+          },
+          {
+            "start_rel": 11.77,
+            "end_rel": 16.87,
+            "text": "It's a great game."
+          },
+          {
+            "start_rel": 20.44,
+            "end_rel": 20.740000000000002,
+            "text": "It's a great game."
+          },
+          {
+            "start_rel": 20.72,
+            "end_rel": 21.5,
+            "text": "What the fuck?"
+          },
+          {
+            "start_rel": 21.72,
+            "end_rel": 22.76,
+            "text": "What the fuck?"
+          },
+          {
+            "start_rel": 22.96,
+            "end_rel": 24.58,
+            "text": "What the fuck?"
+          },
+          {
+            "start_rel": 25.1,
+            "end_rel": 26.98,
+            "text": "What the fuck?"
+          }
+        ],
+        "justificativa_editorial": "Intensidade Visual 89.0/100, Sonora 40.0/100, Surpresa 50.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 62.6/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 78,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 40,
+            "mudancas_visuais_bruscas": 89,
+            "acontecimento_inesperado": 50,
+            "clareza_contexto": 90,
+            "ritmo_sem_zonas_mortas": 100
+          }
+        },
+        "classificacao_8_criterios": {
+          "potencial_retencao": 78,
+          "forca_gancho_inicial": 74.1,
+          "intensidade_acontecimento": 64.5,
+          "clareza_contexto": 90,
+          "qualidade_climax": 50,
+          "forca_reacao_conclusao": 100,
+          "independencia_narrativa": 90,
+          "qualidade_audiovisual": 95
+        },
+        "provenance_status": "VERIFIED_SOURCE",
+        "procedencia": {
+          "status": "VERIFIED_SOURCE",
+          "is_verified": true,
+          "reason": "Download automatizado oficial do YouTube via yt-dlp diretamente para VIDEOS RAIZ/ correspondente ao vídeo 3YETsdE8p1M."
+        },
+        "external_metrics": {
+          "remote_views": 528427,
+          "remote_likes": 3107,
+          "remote_comments": 224,
+          "remote_creator": "Zynxize",
+          "remote_title": "GTA 6 WTF and Funny Moments! #6",
+          "attributed_to_local_source": true,
+          "attributed_to_master": true
+        },
+        "video_mp4": "output/audiovisual_masters/live_youtube_3YETsdE8p1M_corte_3.mp4",
+        "conferir_jpg": "output/audiovisual_masters/live_youtube_3YETsdE8p1M_corte_3-conferir.jpg",
+        "qa_status": "PASS (EXCELLENT)",
+        "status_workflow": "Aguardando aprovação",
+        "aprovado_por": null,
+        "data_aprovacao_utc": null,
+        "reprovado_por": null,
+        "motivo_reprovacao": null,
+        "rendered_at": "2026-11-26T21:03:42.918Z"
+      }
+    ],
+    "live_cuts_count": 3,
+    "live_cuts_status": "COMPLETED",
+    "live_cuts_last_job": "livejob_youtube_3YETsdE8p1M_1795726921507"
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=mewsIHj4xmw",
+    "source_video_id": "mewsIHj4xmw",
+    "title": "GTA 6 FAILS - #7 (GTA 6 Funny Moments)",
+    "creator": "Red Arcade",
+    "published_at": "2026-11-23T19:04:52Z",
+    "views": 848411,
+    "likes": 6900,
+    "comments": 393,
+    "shares": null,
+    "duration_seconds": 1364,
+    "thumbnail_url": "https://i.ytimg.com/vi/mewsIHj4xmw/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-26T21:01:41.733Z",
+    "external_metrics": {
+      "remote_views": 848411,
+      "remote_likes": 6900,
+      "remote_comments": 393,
+      "remote_creator": "Red Arcade",
+      "remote_title": "GTA 6 FAILS - #7 (GTA 6 Funny Moments)",
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=dUYIMa2ifWM",
+    "source_video_id": "dUYIMa2ifWM",
+    "title": "GTA 6 WTF and Funny Moments! #2",
+    "creator": "Zynxize",
+    "published_at": "2026-11-19T17:00:28Z",
+    "views": 4943503,
+    "likes": 30727,
+    "comments": 1462,
+    "shares": null,
+    "duration_seconds": 1099,
+    "thumbnail_url": "https://i.ytimg.com/vi/dUYIMa2ifWM/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "LOCAL_AVAILABLE",
+    "local_asset_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_dUYIMa2ifWM_dUYIMa2ifWM.mp4",
+    "analysis_status": "COMPLETED",
+    "radar_score": 96.1,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-26T21:01:41.733Z",
+    "external_metrics": {
+      "remote_views": 4943503,
+      "remote_likes": 30727,
+      "remote_comments": 1462,
+      "remote_creator": "Zynxize",
+      "remote_title": "GTA 6 WTF and Funny Moments! #2",
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null,
+    "live_cuts": [
+      {
+        "corte_id": "live_youtube_dUYIMa2ifWM_corte_1",
+        "highlight_id": "highlight_1_131s",
+        "rank": 1,
+        "categoria": "Police Chases",
+        "hook_title": "'YOUR BOY, SHERBRO!'",
+        "score": 96.1,
+        "duration_seconds": 18.4,
+        "in_point": 131.16,
+        "out_point": 149.56,
+        "climax_point": 137,
+        "contexto_anterior": "Cena inicia em t=131.2s. Contexto preparatório antes da ruptura em t=137.0s. Abertura com diálogo: \"Your boy, Sherbro!\".",
+        "reacao_conclusao": "Resolução em t=149.6s após clímax de energia em t=137.0s. Conclusão com fala de reação: \"They live to risk.\".",
+        "transcricao_completa": "Your boy, Sherbro! | Fuck! | Fast, fast, baby! | Oh my god! | You're ready to announce what is happening? | They're not going to shoot if I'm close to civilians. | They live to risk.",
+        "legendas_sincronizadas": [
+          {
+            "start_rel": 0.4,
+            "end_rel": 1.62,
+            "text": "Your boy, Sherbro!"
+          },
+          {
+            "start_rel": 4.29,
+            "end_rel": 4.73,
+            "text": "Fuck!"
+          },
+          {
+            "start_rel": 5.53,
+            "end_rel": 6.45,
+            "text": "Fast, fast, baby!"
+          },
+          {
+            "start_rel": 6.89,
+            "end_rel": 7.47,
+            "text": "Oh my god!"
+          },
+          {
+            "start_rel": 9.77,
+            "end_rel": 12.05,
+            "text": "You're ready to announce what is happening?"
+          },
+          {
+            "start_rel": 14.56,
+            "end_rel": 16.14,
+            "text": "They're not going to shoot if I'm close to civilians."
+          },
+          {
+            "start_rel": 17.16,
+            "end_rel": 17.8,
+            "text": "They live to risk."
+          }
+        ],
+        "justificativa_editorial": "Intensidade Visual 100.0/100, Sonora 100.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 97.6/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 95.8,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 100,
+            "mudancas_visuais_bruscas": 100,
+            "acontecimento_inesperado": 92,
+            "clareza_contexto": 90,
+            "ritmo_sem_zonas_mortas": 100
+          }
+        },
+        "classificacao_8_criterios": {
+          "potencial_retencao": 95.8,
+          "forca_gancho_inicial": 100,
+          "intensidade_acontecimento": 100,
+          "clareza_contexto": 90,
+          "qualidade_climax": 95.2,
+          "forca_reacao_conclusao": 100,
+          "independencia_narrativa": 90,
+          "qualidade_audiovisual": 95
+        },
+        "provenance_status": "VERIFIED_SOURCE",
+        "procedencia": {
+          "status": "VERIFIED_SOURCE",
+          "is_verified": true,
+          "reason": "Download automatizado oficial do YouTube via yt-dlp diretamente para VIDEOS RAIZ/ correspondente ao vídeo dUYIMa2ifWM."
+        },
+        "external_metrics": {
+          "remote_views": 4772299,
+          "remote_likes": 30189,
+          "remote_comments": 1437,
+          "remote_creator": "Zynxize",
+          "remote_title": "GTA 6 WTF and Funny Moments! #2",
+          "attributed_to_local_source": true,
+          "attributed_to_master": true
+        },
+        "video_mp4": "output/audiovisual_masters/live_youtube_dUYIMa2ifWM_corte_1.mp4",
+        "conferir_jpg": "output/audiovisual_masters/live_youtube_dUYIMa2ifWM_corte_1-conferir.jpg",
+        "qa_status": "PASS (EXCELLENT)",
+        "status_workflow": "Aguardando aprovação",
+        "aprovado_por": null,
+        "data_aprovacao_utc": null,
+        "reprovado_por": null,
+        "motivo_reprovacao": null,
+        "rendered_at": "2026-11-24T17:56:58.069Z"
+      },
+      {
+        "corte_id": "live_youtube_dUYIMa2ifWM_corte_2",
+        "highlight_id": "highlight_8_754s",
+        "rank": 2,
+        "categoria": "GTA VI Chaos",
+        "hook_title": "'OKAY, WE'RE ON THE RUNWAY.'",
+        "score": 90.6,
+        "duration_seconds": 17.5,
+        "in_point": 754.5,
+        "out_point": 772,
+        "climax_point": 758,
+        "contexto_anterior": "Cena inicia em t=754.5s. Contexto preparatório antes da ruptura em t=758.0s. Abertura com diálogo: \"Okay, we're on the runway.\".",
+        "reacao_conclusao": "Resolução em t=772.0s após clímax de energia em t=758.0s. Conclusão com fala de reação: \"We lost our landing gear.\".",
+        "transcricao_completa": "Okay, we're on the runway. | Go! | Pull up! | Okay, we're off the ground. | We have no wheels on our plane, by the way. | We lost our landing gear.",
+        "legendas_sincronizadas": [
+          {
+            "start_rel": 0.4,
+            "end_rel": 1.3,
+            "text": "Okay, we're on the runway."
+          },
+          {
+            "start_rel": 3.27,
+            "end_rel": 3.57,
+            "text": "Go!"
+          },
+          {
+            "start_rel": 3.71,
+            "end_rel": 9.28,
+            "text": "Pull up!"
+          },
+          {
+            "start_rel": 9.98,
+            "end_rel": 11.44,
+            "text": "Okay, we're off the ground."
+          },
+          {
+            "start_rel": 12,
+            "end_rel": 13.86,
+            "text": "We have no wheels on our plane, by the way."
+          },
+          {
+            "start_rel": 13.96,
+            "end_rel": 15.14,
+            "text": "We lost our landing gear."
+          }
+        ],
+        "justificativa_editorial": "Intensidade Visual 92.0/100, Sonora 90.0/100, Surpresa 85.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 89.3/100, Sem Contexto 90.0/100. Motivo: Combinação de explosões visuais com movimentação caótica em alta velocidade.",
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 92,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 90,
+            "mudancas_visuais_bruscas": 92,
+            "acontecimento_inesperado": 85,
+            "clareza_contexto": 90,
+            "ritmo_sem_zonas_mortas": 100
+          }
+        },
+        "classificacao_8_criterios": {
+          "potencial_retencao": 92,
+          "forca_gancho_inicial": 92.9,
+          "intensidade_acontecimento": 91,
+          "clareza_contexto": 90,
+          "qualidade_climax": 87,
+          "forca_reacao_conclusao": 100,
+          "independencia_narrativa": 90,
+          "qualidade_audiovisual": 95
+        },
+        "provenance_status": "VERIFIED_SOURCE",
+        "procedencia": {
+          "status": "VERIFIED_SOURCE",
+          "is_verified": true,
+          "reason": "Download automatizado oficial do YouTube via yt-dlp diretamente para VIDEOS RAIZ/ correspondente ao vídeo dUYIMa2ifWM."
+        },
+        "external_metrics": {
+          "remote_views": 4772299,
+          "remote_likes": 30189,
+          "remote_comments": 1437,
+          "remote_creator": "Zynxize",
+          "remote_title": "GTA 6 WTF and Funny Moments! #2",
+          "attributed_to_local_source": true,
+          "attributed_to_master": true
+        },
+        "video_mp4": "output/audiovisual_masters/live_youtube_dUYIMa2ifWM_corte_2.mp4",
+        "conferir_jpg": "output/audiovisual_masters/live_youtube_dUYIMa2ifWM_corte_2-conferir.jpg",
+        "qa_status": "PASS (EXCELLENT)",
+        "status_workflow": "Aguardando aprovação",
+        "aprovado_por": null,
+        "data_aprovacao_utc": null,
+        "reprovado_por": null,
+        "motivo_reprovacao": null,
+        "rendered_at": "2026-11-24T17:57:08.807Z"
+      },
+      {
+        "corte_id": "live_youtube_dUYIMa2ifWM_corte_3",
+        "highlight_id": "highlight_2_801s",
+        "rank": 3,
+        "categoria": "Police Chases",
+        "hook_title": "MOMENTO VIRAL: REAÇÃO AO VIVO",
+        "score": 80.6,
+        "duration_seconds": 17.09,
+        "in_point": 801.89,
+        "out_point": 818.98,
+        "climax_point": 807,
+        "contexto_anterior": "Cena inicia em t=801.9s. Contexto preparatório antes da ruptura em t=807.0s. Abertura com diálogo: \"Oh!\".",
+        "reacao_conclusao": "Resolução em t=819.0s após clímax de energia em t=807.0s. Conclusão com fala de reação: \"Come on.\".",
+        "transcricao_completa": "Oh! | To the one guy who said the beach wasn't packed, | I think the speaks for itself. | You were fancy, baby. | Can't see. | Save me. | What? | Come on.",
+        "legendas_sincronizadas": [
+          {
+            "start_rel": 0.4,
+            "end_rel": 0.7,
+            "text": "Oh!"
+          },
+          {
+            "start_rel": 0.82,
+            "end_rel": 2.86,
+            "text": "To the one guy who said the beach wasn't packed,"
+          },
+          {
+            "start_rel": 3.08,
+            "end_rel": 4.48,
+            "text": "I think the speaks for itself."
+          },
+          {
+            "start_rel": 6.85,
+            "end_rel": 7.79,
+            "text": "You were fancy, baby."
+          },
+          {
+            "start_rel": 7.97,
+            "end_rel": 8.57,
+            "text": "Can't see."
+          },
+          {
+            "start_rel": 11.31,
+            "end_rel": 12.05,
+            "text": "Save me."
+          },
+          {
+            "start_rel": 12.17,
+            "end_rel": 12.47,
+            "text": "What?"
+          },
+          {
+            "start_rel": 15.69,
+            "end_rel": 16.49,
+            "text": "Come on."
+          }
+        ],
+        "justificativa_editorial": "Intensidade Visual 45.0/100, Sonora 90.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 72.6/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 87.8,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 90,
+            "mudancas_visuais_bruscas": 45,
+            "acontecimento_inesperado": 92,
+            "clareza_contexto": 90,
+            "ritmo_sem_zonas_mortas": 100
+          }
+        },
+        "classificacao_8_criterios": {
+          "potencial_retencao": 87.8,
+          "forca_gancho_inicial": 71.8,
+          "intensidade_acontecimento": 67.5,
+          "clareza_contexto": 90,
+          "qualidade_climax": 91.2,
+          "forca_reacao_conclusao": 100,
+          "independencia_narrativa": 90,
+          "qualidade_audiovisual": 95
+        },
+        "provenance_status": "VERIFIED_SOURCE",
+        "procedencia": {
+          "status": "VERIFIED_SOURCE",
+          "is_verified": true,
+          "reason": "Download automatizado oficial do YouTube via yt-dlp diretamente para VIDEOS RAIZ/ correspondente ao vídeo dUYIMa2ifWM."
+        },
+        "external_metrics": {
+          "remote_views": 4772299,
+          "remote_likes": 30189,
+          "remote_comments": 1437,
+          "remote_creator": "Zynxize",
+          "remote_title": "GTA 6 WTF and Funny Moments! #2",
+          "attributed_to_local_source": true,
+          "attributed_to_master": true
+        },
+        "video_mp4": "output/audiovisual_masters/live_youtube_dUYIMa2ifWM_corte_3.mp4",
+        "conferir_jpg": "output/audiovisual_masters/live_youtube_dUYIMa2ifWM_corte_3-conferir.jpg",
+        "qa_status": "PASS (EXCELLENT)",
+        "status_workflow": "Aguardando aprovação",
+        "aprovado_por": null,
+        "data_aprovacao_utc": null,
+        "reprovado_por": null,
+        "motivo_reprovacao": null,
+        "rendered_at": "2026-11-24T17:57:21.404Z"
+      }
+    ],
+    "live_cuts_count": 3,
+    "live_cuts_status": "COMPLETED",
+    "live_cuts_last_job": "livejob_youtube_dUYIMa2ifWM_1795542929563"
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=4h1qSZuVS3A",
+    "source_video_id": "4h1qSZuVS3A",
+    "title": "Top 50 WTF and Funny Moments in GTA 6",
+    "creator": "Peely",
+    "published_at": "2026-11-22T16:13:05Z",
+    "views": 33136,
+    "likes": 127,
+    "comments": 2,
+    "shares": null,
+    "duration_seconds": 605,
+    "thumbnail_url": "https://i.ytimg.com/vi/4h1qSZuVS3A/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-26T21:01:41.733Z",
+    "external_metrics": {
+      "remote_views": 33136,
+      "remote_likes": 127,
+      "remote_comments": 2,
+      "remote_creator": "Peely",
+      "remote_title": "Top 50 WTF and Funny Moments in GTA 6",
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=IO9NlaC1yGw",
+    "source_video_id": "IO9NlaC1yGw",
+    "title": "GTA 6 WTF and Funny Moments! #1",
+    "creator": "Zynxize",
+    "published_at": "2026-11-18T18:31:09Z",
+    "views": 1288687,
+    "likes": 13333,
+    "comments": 1060,
+    "shares": null,
+    "duration_seconds": 686,
+    "thumbnail_url": "https://i.ytimg.com/vi/IO9NlaC1yGw/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-26T21:01:41.733Z",
+    "external_metrics": {
+      "remote_views": 1288687,
+      "remote_likes": 13333,
+      "remote_comments": 1060,
+      "remote_creator": "Zynxize",
+      "remote_title": "GTA 6 WTF and Funny Moments! #1",
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=GMZzFJsf844",
+    "source_video_id": "GMZzFJsf844",
+    "title": "GTA 6 WTF and Funny Moments! #3",
+    "creator": "Zynxize",
+    "published_at": "2026-11-20T17:00:04Z",
+    "views": 4150353,
+    "likes": 21255,
+    "comments": 1174,
+    "shares": null,
+    "duration_seconds": 1128,
+    "thumbnail_url": "https://i.ytimg.com/vi/GMZzFJsf844/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-26T21:01:41.733Z",
+    "external_metrics": {
+      "remote_views": 4150353,
+      "remote_likes": 21255,
+      "remote_comments": 1174,
+      "remote_creator": "Zynxize",
+      "remote_title": "GTA 6 WTF and Funny Moments! #3",
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=KUBvlAz44xI",
+    "source_video_id": "KUBvlAz44xI",
+    "title": "GTA 6 WTF and Funny Moments! #1",
+    "creator": "Jäger Himself Too",
+    "published_at": "2026-11-19T19:00:26Z",
+    "views": 51768,
+    "likes": 342,
+    "comments": 52,
+    "shares": null,
+    "duration_seconds": 625,
+    "thumbnail_url": "https://i.ytimg.com/vi/KUBvlAz44xI/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-24T17:54:57.867Z",
+    "external_metrics": {
+      "remote_views": 51768,
+      "remote_likes": 342,
+      "remote_comments": 52,
+      "remote_creator": "Jäger Himself Too",
+      "remote_title": "GTA 6 WTF and Funny Moments! #1",
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=fXjLbxn2mB4",
+    "source_video_id": "fXjLbxn2mB4",
+    "title": "Best of CaseOh GTA 6! (FUNNY MOMENTS) #5",
+    "creator": "AverageBumClips",
+    "published_at": "2026-11-23T13:00:06Z",
+    "views": 84184,
+    "likes": 826,
+    "comments": 62,
+    "shares": null,
+    "duration_seconds": 3241,
+    "thumbnail_url": "https://i.ytimg.com/vi/fXjLbxn2mB4/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-24T17:54:57.867Z",
+    "external_metrics": {
+      "remote_views": 84184,
+      "remote_likes": 826,
+      "remote_comments": 62,
+      "remote_creator": "AverageBumClips",
+      "remote_title": "Best of CaseOh GTA 6! (FUNNY MOMENTS) #5",
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=fo-gNxmAetE",
+    "source_video_id": "fo-gNxmAetE",
+    "title": "GTA 6 FUNNY MOMENTS & EPIC FAILS #3",
+    "creator": "ReplayNext Games",
+    "published_at": "2026-11-21T21:03:17Z",
+    "views": 19262,
+    "likes": 106,
+    "comments": 11,
+    "shares": null,
+    "duration_seconds": 652,
+    "thumbnail_url": "https://i.ytimg.com/vi/fo-gNxmAetE/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-23T22:23:47.279Z",
+    "external_metrics": {
+      "platform": "youtube",
+      "remote_video_id": "fo-gNxmAetE",
+      "remote_views": 19262,
+      "remote_likes": 106,
+      "remote_comments": 11,
+      "remote_creator": "ReplayNext Games",
+      "remote_title": "GTA 6 FUNNY MOMENTS & EPIC FAILS #3",
+      "remote_duration_seconds": 652,
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=esrTupJNmvs",
+    "source_video_id": "esrTupJNmvs",
+    "title": "xQc is CRYING LAUGHING over GTA 6's FUNNIEST MOMENTS | xQc Reacts",
+    "creator": "xQc Clips",
+    "published_at": "2026-11-23T00:01:13Z",
+    "views": 115263,
+    "likes": 1057,
+    "comments": 76,
+    "shares": null,
+    "duration_seconds": 490,
+    "thumbnail_url": "https://i.ytimg.com/vi/esrTupJNmvs/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-23T22:23:47.279Z",
+    "external_metrics": {
+      "platform": "youtube",
+      "remote_video_id": "esrTupJNmvs",
+      "remote_views": 115263,
+      "remote_likes": 1057,
+      "remote_comments": 76,
+      "remote_creator": "xQc Clips",
+      "remote_title": "xQc is CRYING LAUGHING over GTA 6's FUNNIEST MOMENTS | xQc Reacts",
+      "remote_duration_seconds": 490,
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=4ggwTEKq9MA",
+    "source_video_id": "4ggwTEKq9MA",
+    "title": "GTA 6 FAILS - #3 (GTA 6 Funny Moments)",
+    "creator": "Red Arcade",
+    "published_at": "2026-11-20T00:01:43Z",
+    "views": 187242,
+    "likes": 2055,
+    "comments": 85,
+    "shares": null,
+    "duration_seconds": 668,
+    "thumbnail_url": "https://i.ytimg.com/vi/4ggwTEKq9MA/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-23T22:23:47.279Z",
+    "external_metrics": {
+      "platform": "youtube",
+      "remote_video_id": "4ggwTEKq9MA",
+      "remote_views": 187242,
+      "remote_likes": 2055,
+      "remote_comments": 85,
+      "remote_creator": "Red Arcade",
+      "remote_title": "GTA 6 FAILS - #3 (GTA 6 Funny Moments)",
+      "remote_duration_seconds": 668,
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=vyRmOPrxYcs",
+    "source_video_id": "vyRmOPrxYcs",
+    "title": "Best of CaseOh GTA 6! (FUNNY MOMENTS) #3",
+    "creator": "AverageBumClips",
+    "published_at": "2026-11-21T13:00:33Z",
+    "views": 108469,
+    "likes": 1350,
+    "comments": 53,
+    "shares": null,
+    "duration_seconds": 3711,
+    "thumbnail_url": "https://i.ytimg.com/vi/vyRmOPrxYcs/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-23T22:23:47.279Z",
+    "external_metrics": {
+      "platform": "youtube",
+      "remote_video_id": "vyRmOPrxYcs",
+      "remote_views": 108469,
+      "remote_likes": 1350,
+      "remote_comments": 53,
+      "remote_creator": "AverageBumClips",
+      "remote_title": "Best of CaseOh GTA 6! (FUNNY MOMENTS) #3",
+      "remote_duration_seconds": 3711,
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=87rmi1tAc5E",
+    "source_video_id": "87rmi1tAc5E",
+    "title": "Reacting To GTA 6 Funny Moments and Fails",
+    "creator": "Corey Reacts",
+    "published_at": "2026-11-23T15:40:29Z",
+    "views": 4130,
+    "likes": 141,
+    "comments": 20,
+    "shares": null,
+    "duration_seconds": 635,
+    "thumbnail_url": "https://i.ytimg.com/vi/87rmi1tAc5E/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-23T22:23:47.279Z",
+    "external_metrics": {
+      "platform": "youtube",
+      "remote_video_id": "87rmi1tAc5E",
+      "remote_views": 4130,
+      "remote_likes": 141,
+      "remote_comments": 20,
+      "remote_creator": "Corey Reacts",
+      "remote_title": "Reacting To GTA 6 Funny Moments and Fails",
+      "remote_duration_seconds": 635,
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=rRLET-lWrfU",
+    "source_video_id": "rRLET-lWrfU",
+    "title": "MOMENTOS ENGRACADO DOS STREAMERS NO GTA 6 #gta6",
+    "creator": "JaoPixel",
+    "published_at": "2026-11-18T21:28:38Z",
+    "views": 1074851,
+    "likes": 60124,
+    "comments": 275,
+    "shares": null,
+    "duration_seconds": 110,
+    "thumbnail_url": "https://i.ytimg.com/vi/rRLET-lWrfU/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "LOCAL_AVAILABLE",
+    "local_asset_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_rRLET-lWrfU_rRLET-lWrfU.mp4",
+    "analysis_status": "COMPLETED",
+    "radar_score": 45,
+    "radar_result": {
+      "studio": "GG NO CHAT — Radar de Highlights",
+      "processed_at": "2026-11-24T02:51:09Z",
+      "video_path": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_rRLET-lWrfU_rRLET-lWrfU.mp4",
+      "duration_sec": 109.691066,
+      "processing_time_sec": 88.7,
+      "candidates_count": 2,
+      "candidates": [
+        {
+          "id": "highlight_1_5s",
+          "rank": 1,
+          "start": 5.24,
+          "end": 28.5,
+          "duration": 23.26,
+          "peak_time": 14,
+          "score": 45,
+          "confidence": "ALTA",
+          "suggested_hook": "FUGA INSANA: A POLÍCIA NÃO DEU TRÉGUA!",
+          "contexto_anterior": "Cena inicia em t=5.2s. Contexto preparatório antes da ruptura em t=14.0s. Abertura com diálogo: \"A! Começando pelo alanozóca que decidiu testar a sua obstati\".",
+          "reacao_conclusao": "Resolução em t=28.5s após clímax de energia em t=14.0s. Conclusão com fala de reação: \"E estrime!\".",
+          "transcricao_trecho": "A! Começando pelo alanozóca que decidiu testar a sua obstatira o Bug da geladeira. | E o mais engraçado foi a reação dele. | Ah, tinha o momento da verdade para ver se eles corrigiram a geladeira, mano. | Já o coche que encontrou primeiro Bug e do GTA 6. | Quando ele abriu a porta do carro, a travessou a NPC. | E estrime do aqui o dever, é uma fora de uma NPC velha. | Asveia! Dá pra você passar até só vozou um bado ser. | E estrime!",
+          "reasons": [
+            "Explosão de áudio (4.2x acima da média)",
+            "Fala impactante: \"Ah, tinha o momento da verdade para ver ...\"",
+            "Grito/Reação alta (2.7x acima da média)",
+            "Grito/Reação alta (3.7x acima da média)"
+          ],
+          "evidence_breakdown": [
+            {
+              "modality": "audio",
+              "text": "Explosão de áudio (4.2x acima da média)",
+              "score": 45
+            },
+            {
+              "modality": "transcript",
+              "text": "Fala impactante: \"Ah, tinha o momento da verdade para ver ...\"",
+              "score": 5.2
+            },
+            {
+              "modality": "audio",
+              "text": "Grito/Reação alta (2.7x acima da média)",
+              "score": 37.4
+            },
+            {
+              "modality": "audio",
+              "text": "Grito/Reação alta (3.7x acima da média)",
+              "score": 45
+            },
+            {
+              "modality": "audio",
+              "text": "Explosão de áudio (2.8x acima da média)",
+              "score": 38.2
+            },
+            {
+              "modality": "hud",
+              "text": "Estrelas de Polícia ativas",
+              "score": 11.2
+            }
+          ],
+          "modalities_count": 3,
+          "preview_url": "/output/previews/highlight_1_5s_preview.mp4"
+        },
+        {
+          "id": "highlight_2_63s",
+          "rank": 2,
+          "start": 63.68,
+          "end": 88.88,
+          "duration": 25.2,
+          "peak_time": 73,
+          "score": 45,
+          "confidence": "MODERADA",
+          "suggested_hook": "QUE VOCÊ PODE ATIRAR NO PINOU DO CARRO E...",
+          "contexto_anterior": "Cena inicia em t=63.7s. Contexto preparatório antes da ruptura em t=73.0s. Abertura com diálogo: \"O estrime é louro do artes.\".",
+          "reacao_conclusao": "Resolução em t=88.9s após clímax de energia em t=73.0s. Conclusão com fala de reação: \"O que é?\".",
+          "transcricao_trecho": "O estrime é louro do artes. | Que você pode atirar no Pinou do carro e ele capó. | O Bistecuane contra um mendigo. | O que ele faz? | O mendigo é me diga, me diga. | O que é? | O que é? | O que é? | O que é? | O que é? | O que é? | O que é? | O que é? | O que é? | O que é? | O que é? | O que é?",
+          "reasons": [
+            "Explosão de áudio (2.8x acima da média)",
+            "Explosão de áudio (4.0x acima da média)",
+            "Explosão de áudio (2.4x acima da média)"
+          ],
+          "evidence_breakdown": [
+            {
+              "modality": "audio",
+              "text": "Explosão de áudio (2.8x acima da média)",
+              "score": 38.5
+            },
+            {
+              "modality": "audio",
+              "text": "Explosão de áudio (4.0x acima da média)",
+              "score": 45
+            },
+            {
+              "modality": "audio",
+              "text": "Explosão de áudio (2.4x acima da média)",
+              "score": 34.9
+            }
+          ],
+          "modalities_count": 1,
+          "preview_url": "/output/previews/highlight_2_63s_preview.mp4"
+        }
+      ],
+      "heatmap": [
+        {
+          "second": 0,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 1,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 2,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 3,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 4,
+          "audio": 0.06,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.024
+        },
+        {
+          "second": 5,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 6,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 7,
+          "audio": 0.344,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.138
+        },
+        {
+          "second": 8,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 9,
+          "audio": 0.099,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.04
+        },
+        {
+          "second": 10,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 11,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 12,
+          "audio": 0.399,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.16
+        },
+        {
+          "second": 13,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 14,
+          "audio": 0.326,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.13
+        },
+        {
+          "second": 15,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 16,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 17,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 18,
+          "audio": 0.06,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.024
+        },
+        {
+          "second": 19,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 20,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 21,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 22,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 23,
+          "audio": 0.382,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.153
+        },
+        {
+          "second": 24,
+          "audio": 0.306,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.122
+        },
+        {
+          "second": 25,
+          "audio": 0.508,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.203
+        },
+        {
+          "second": 26,
+          "audio": 0.408,
+          "chat": 0,
+          "hud": 0.45,
+          "composite": 0.276
+        },
+        {
+          "second": 27,
+          "audio": 0.341,
+          "chat": 0,
+          "hud": 0.45,
+          "composite": 0.249
+        },
+        {
+          "second": 28,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 29,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 30,
+          "audio": 0.12,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.048
+        },
+        {
+          "second": 31,
+          "audio": 0.654,
+          "chat": 0,
+          "hud": 0.35,
+          "composite": 0.349
+        },
+        {
+          "second": 32,
+          "audio": 0.45,
+          "chat": 0,
+          "hud": 0.35,
+          "composite": 0.268
+        },
+        {
+          "second": 33,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 34,
+          "audio": 0.423,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.169
+        },
+        {
+          "second": 35,
+          "audio": 0.323,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.129
+        },
+        {
+          "second": 36,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 37,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 38,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 39,
+          "audio": 0.371,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.148
+        },
+        {
+          "second": 40,
+          "audio": 0.06,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.024
+        },
+        {
+          "second": 41,
+          "audio": 0.628,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.251
+        },
+        {
+          "second": 42,
+          "audio": 0.716,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.286
+        },
+        {
+          "second": 43,
+          "audio": 0.621,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.248
+        },
+        {
+          "second": 44,
+          "audio": 0.06,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.024
+        },
+        {
+          "second": 45,
+          "audio": 0.06,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.024
+        },
+        {
+          "second": 46,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 47,
+          "audio": 0.454,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.182
+        },
+        {
+          "second": 48,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 49,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 50,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 51,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 52,
+          "audio": 0.715,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.286
+        },
+        {
+          "second": 53,
+          "audio": 0.661,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.264
+        },
+        {
+          "second": 54,
+          "audio": 0.397,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.159
+        },
+        {
+          "second": 55,
+          "audio": 0.425,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.17
+        },
+        {
+          "second": 56,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 57,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 58,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 59,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 60,
+          "audio": 0.06,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.024
+        },
+        {
+          "second": 61,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 62,
+          "audio": 0.317,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.127
+        },
+        {
+          "second": 63,
+          "audio": 0.302,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.121
+        },
+        {
+          "second": 64,
+          "audio": 0.354,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.142
+        },
+        {
+          "second": 65,
+          "audio": 0.412,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.165
+        },
+        {
+          "second": 66,
+          "audio": 0.566,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.226
+        },
+        {
+          "second": 67,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 68,
+          "audio": 0.422,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.169
+        },
+        {
+          "second": 69,
+          "audio": 0.383,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.153
+        },
+        {
+          "second": 70,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 71,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 72,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 73,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 74,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 75,
+          "audio": 0.776,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.31
+        },
+        {
+          "second": 76,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 77,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 78,
+          "audio": 0.598,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.239
+        },
+        {
+          "second": 79,
+          "audio": 0.133,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.053
+        },
+        {
+          "second": 80,
+          "audio": 0.369,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.148
+        },
+        {
+          "second": 81,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 82,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 83,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 84,
+          "audio": 0.376,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.15
+        },
+        {
+          "second": 85,
+          "audio": 0.34,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.136
+        },
+        {
+          "second": 86,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 87,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 88,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 89,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 90,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 91,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0.35,
+          "composite": 0.207
+        },
+        {
+          "second": 92,
+          "audio": 0.38,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.152
+        },
+        {
+          "second": 93,
+          "audio": 0.737,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.295
+        },
+        {
+          "second": 94,
+          "audio": 0.524,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.21
+        },
+        {
+          "second": 95,
+          "audio": 0.523,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.209
+        },
+        {
+          "second": 96,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 97,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 98,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 99,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 100,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 101,
+          "audio": 0.52,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.208
+        },
+        {
+          "second": 102,
+          "audio": 0.326,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.13
+        },
+        {
+          "second": 103,
+          "audio": 0.638,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.255
+        },
+        {
+          "second": 104,
+          "audio": 0.565,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.226
+        },
+        {
+          "second": 105,
+          "audio": 0.471,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.188
+        },
+        {
+          "second": 106,
+          "audio": 0.397,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.159
+        },
+        {
+          "second": 107,
+          "audio": 0.429,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.172
+        },
+        {
+          "second": 108,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        },
+        {
+          "second": 109,
+          "audio": 0.3,
+          "chat": 0,
+          "hud": 0,
+          "composite": 0.12
+        }
+      ],
+      "scenes_count": 26,
+      "chat_stats": {
+        "has_chat": false,
+        "total_messages": 0,
+        "spikes": 0
+      },
+      "audio_stats": {
+        "spikes": 9
+      },
+      "hud_stats": {
+        "events_detected": 5
+      }
+    },
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-24T02:51:09.926Z",
+    "external_metrics": {
+      "platform": "youtube",
+      "remote_video_id": "rRLET-lWrfU",
+      "remote_views": 1074851,
+      "remote_likes": 60124,
+      "remote_comments": 275,
+      "remote_creator": "JaoPixel",
+      "remote_title": "MOMENTOS ENGRACADO DOS STREAMERS NO GTA 6 #gta6",
+      "remote_duration_seconds": 110,
+      "attributed_to_local_source": true,
+      "attributed_to_master": true
+    },
+    "provenance_status": "VERIFIED_SOURCE",
+    "provenance": {
+      "status": "VERIFIED_SOURCE",
+      "is_verified": true,
+      "reason": "Download automatizado oficial do YouTube via yt-dlp diretamente para VIDEOS RAIZ/ correspondente ao vídeo rRLET-lWrfU."
+    },
+    "live_cuts": [
+      {
+        "corte_id": "live_youtube_rRLET-lWrfU_corte_1",
+        "highlight_id": "highlight_1_21s",
+        "rank": 1,
+        "categoria": "Police Chases",
+        "hook_title": "E ESTRIME DO AQUI O DEVER, É UMA FORA DE...",
+        "score": 77,
+        "duration_seconds": 25.87,
+        "in_point": 21.53,
+        "out_point": 47.4,
+        "climax_point": 32,
+        "contexto_anterior": "Cena inicia em t=21.5s. Contexto preparatório antes da ruptura em t=32.0s. Abertura com diálogo: \"Quando ele abriu a porta do carro, a travessou a NPC.\".",
+        "reacao_conclusao": "Resolução em t=47.4s após clímax de energia em t=32.0s. Conclusão com fala de reação: \"Vou ter que baixar o jogo.\".",
+        "transcricao_completa": "Quando ele abriu a porta do carro, a travessou a NPC. | E estrime do aqui o dever, é uma fora de uma NPC velha. | Asveia! Dá pra você passar até só vozou um bado ser. | E estrime! | Mano, eu espandei a velha. | Simplesmente um evento ali atólico. | Quanto isso, o Bistecuane esperava o GTA 6 abriu. | Só que eles esqueceu de um detalhe. | Comprar o jogo. | 3, 2, 1, 2, 1! | E no coprejo, o futeio. | Vou ter que baixar o jogo.",
+        "justificativa_editorial": "Intensidade Visual 67.0/100, Sonora 65.0/100, Surpresa 75.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 68.8/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 83,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 65,
+            "mudancas_visuais_bruscas": 67,
+            "acontecimento_inesperado": 75,
+            "clareza_contexto": 90,
+            "ritmo_sem_zonas_mortas": 100
+          }
+        },
+        "classificacao_8_criterios": {
+          "potencial_retencao": 83,
+          "forca_gancho_inicial": 72.9,
+          "intensidade_acontecimento": 66,
+          "clareza_contexto": 90,
+          "qualidade_climax": 71,
+          "forca_reacao_conclusao": 100,
+          "independencia_narrativa": 90,
+          "qualidade_audiovisual": 95
+        },
+        "provenance_status": "VERIFIED_SOURCE",
+        "procedencia": {
+          "status": "VERIFIED_SOURCE",
+          "is_verified": true,
+          "reason": "Download automatizado oficial do YouTube via yt-dlp diretamente para VIDEOS RAIZ/ correspondente ao vídeo rRLET-lWrfU."
+        },
+        "external_metrics": {
+          "platform": "youtube",
+          "remote_video_id": "rRLET-lWrfU",
+          "remote_views": 1074851,
+          "remote_likes": 60124,
+          "remote_comments": 275,
+          "remote_creator": "JaoPixel",
+          "remote_title": "MOMENTOS ENGRACADO DOS STREAMERS NO GTA 6 #gta6",
+          "remote_duration_seconds": 110,
+          "attributed_to_local_source": true,
+          "attributed_to_master": true
+        },
+        "video_mp4": "output/audiovisual_masters/live_youtube_rRLET-lWrfU_corte_1.mp4",
+        "conferir_jpg": "output/audiovisual_masters/live_youtube_rRLET-lWrfU_corte_1-conferir.jpg",
+        "qa_status": "PASS (EXCELLENT)",
+        "status_workflow": "Aguardando aprovação",
+        "aprovado_por": null,
+        "data_aprovacao_utc": null,
+        "reprovado_por": null,
+        "motivo_reprovacao": null,
+        "rendered_at": "2026-11-24T02:28:55.783Z"
+      }
+    ],
+    "live_cuts_count": 1,
+    "live_cuts_status": "COMPLETED",
+    "live_cuts_last_job": "livejob_youtube_rRLET-lWrfU_1795487273069"
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=yux8s3lwLss",
+    "source_video_id": "yux8s3lwLss",
+    "title": "GTA 6 FUNNY MOMENTS & WINS #1 (GTA 6 FAILS)",
+    "creator": "PUMBA",
+    "published_at": "2026-11-18T18:55:48Z",
+    "views": 108613,
+    "likes": 848,
+    "comments": 101,
+    "shares": null,
+    "duration_seconds": 618,
+    "thumbnail_url": "https://i.ytimg.com/vi/yux8s3lwLss/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-23T22:23:47.279Z",
+    "external_metrics": {
+      "platform": "youtube",
+      "remote_video_id": "yux8s3lwLss",
+      "remote_views": 108613,
+      "remote_likes": 848,
+      "remote_comments": 101,
+      "remote_creator": "PUMBA",
+      "remote_title": "GTA 6 FUNNY MOMENTS & WINS #1 (GTA 6 FAILS)",
+      "remote_duration_seconds": 618,
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=I2ujEtC1TkU",
+    "source_video_id": "I2ujEtC1TkU",
+    "title": "GTA 6 Is Already PURE CHAOS 💀",
+    "creator": "PeakMoments",
+    "published_at": "2026-11-19T17:02:28Z",
+    "views": 53163,
+    "likes": 2013,
+    "comments": 26,
+    "shares": null,
+    "duration_seconds": 47,
+    "thumbnail_url": "https://i.ytimg.com/vi/I2ujEtC1TkU/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-23T22:23:47.279Z",
+    "external_metrics": {
+      "platform": "youtube",
+      "remote_video_id": "I2ujEtC1TkU",
+      "remote_views": 53163,
+      "remote_likes": 2013,
+      "remote_comments": 26,
+      "remote_creator": "PeakMoments",
+      "remote_title": "GTA 6 Is Already PURE CHAOS 💀",
+      "remote_duration_seconds": 47,
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=-WG9X-oTA7M",
+    "source_video_id": "-WG9X-oTA7M",
+    "title": "Ranking GTA 6 Funny Moments #shorts #gta6",
+    "creator": "Deviluke",
+    "published_at": "2026-11-19T18:00:32Z",
+    "views": 810867,
+    "likes": 30433,
+    "comments": 229,
+    "shares": null,
+    "duration_seconds": 81,
+    "thumbnail_url": "https://i.ytimg.com/vi/-WG9X-oTA7M/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-23T22:23:47.279Z",
+    "external_metrics": {
+      "platform": "youtube",
+      "remote_video_id": "-WG9X-oTA7M",
+      "remote_views": 810867,
+      "remote_likes": 30433,
+      "remote_comments": 229,
+      "remote_creator": "Deviluke",
+      "remote_title": "Ranking GTA 6 Funny Moments #shorts #gta6",
+      "remote_duration_seconds": 81,
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=RL0u-iuDc6c",
+    "source_video_id": "RL0u-iuDc6c",
+    "title": "We’re so back.. (GTA 6 FUNNY MOMENTS)",
+    "creator": "Terroriser",
+    "published_at": "2026-11-22T21:07:09Z",
+    "views": 123740,
+    "likes": 3836,
+    "comments": 112,
+    "shares": null,
+    "duration_seconds": 1603,
+    "thumbnail_url": "https://i.ytimg.com/vi/RL0u-iuDc6c/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-23T22:23:47.279Z",
+    "updated_at": "2026-11-23T22:23:47.279Z",
+    "external_metrics": {
+      "platform": "youtube",
+      "remote_video_id": "RL0u-iuDc6c",
+      "remote_views": 123740,
+      "remote_likes": 3836,
+      "remote_comments": 112,
+      "remote_creator": "Terroriser",
+      "remote_title": "We’re so back.. (GTA 6 FUNNY MOMENTS)",
+      "remote_duration_seconds": 1603,
+      "attributed_to_local_source": false
+    },
+    "provenance_status": null,
+    "provenance": null
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=kH3UUGx6Lnk",
+    "source_video_id": "kH3UUGx6Lnk",
+    "title": "GTA 6 WTF & Funny Moments! #5",
+    "creator": "Top Gaming Plays",
+    "published_at": "2026-11-23T23:13:31Z",
+    "views": 34359,
+    "likes": 413,
+    "comments": 21,
+    "shares": null,
+    "duration_seconds": 1311,
+    "thumbnail_url": "https://i.ytimg.com/vi/kH3UUGx6Lnk/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "provenance_status": null,
+    "provenance": null,
+    "external_metrics": {
+      "remote_views": 34359,
+      "remote_likes": 413,
+      "remote_comments": 21,
+      "remote_creator": "Top Gaming Plays",
+      "remote_title": "GTA 6 WTF & Funny Moments! #5",
+      "attributed_to_local_source": false
+    },
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-24T04:23:40.230Z",
+    "updated_at": "2026-11-24T04:23:45.417Z"
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=xKx6lR17rm0",
+    "source_video_id": "xKx6lR17rm0",
+    "title": "GTA 6 WTF and Funny Moments! #9",
+    "creator": "Zynxize",
+    "published_at": "2026-11-26T17:00:00Z",
+    "views": 215491,
+    "likes": 1398,
+    "comments": 133,
+    "shares": null,
+    "duration_seconds": 1175,
+    "thumbnail_url": "https://i.ytimg.com/vi/xKx6lR17rm0/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "LOCAL_AVAILABLE",
+    "local_asset_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_xKx6lR17rm0_xKx6lR17rm0.mp4",
+    "provenance_status": null,
+    "provenance": null,
+    "external_metrics": {
+      "remote_views": 215491,
+      "remote_likes": 1398,
+      "remote_comments": 133,
+      "remote_creator": "Zynxize",
+      "remote_title": "GTA 6 WTF and Funny Moments! #9",
+      "attributed_to_local_source": false
+    },
+    "analysis_status": "COMPLETED",
+    "radar_score": 90.6,
+    "radar_result": null,
+    "created_at": "2026-11-26T21:01:41.733Z",
+    "updated_at": "2026-12-01T03:06:06.202Z",
+    "live_cuts": [
+      {
+        "corte_id": "live_youtube_xKx6lR17rm0_corte_1",
+        "highlight_id": "highlight_7_531s",
+        "rank": 1,
+        "categoria": "Police Chases",
+        "hook_title": "'WHAT THE HELL?'",
+        "score": 90.6,
+        "duration_seconds": 26.9,
+        "in_point": 531.4,
+        "out_point": 558.3,
+        "climax_point": 539,
+        "contexto_anterior": "Cena inicia em t=531.4s. Contexto preparatório antes da ruptura em t=539.0s. Abertura com diálogo: \"What the hell?\".",
+        "reacao_conclusao": "Resolução em t=558.3s após clímax de energia em t=539.0s. Conclusão com fala de reação: \"I'm not going to tell you again.\".",
+        "transcricao_completa": "What the hell? | What the hell is that? | I can't accept that. | I don't know what the hell. | I mean, look at me. | Everyone's on the same side. | Get the cops over here. | Somebody whileing out. | It's safe to save Rockstar. | There isn't even trying to hide it anymore. | I'm not going to tell you again.",
+        "legendas_sincronizadas": [
+          {
+            "start_rel": 0.4,
+            "end_rel": 1.46,
+            "text": "What the hell?"
+          },
+          {
+            "start_rel": 1.46,
+            "end_rel": 2.06,
+            "text": "What the hell is that?"
+          },
+          {
+            "start_rel": 2.06,
+            "end_rel": 3.14,
+            "text": "I can't accept that."
+          },
+          {
+            "start_rel": 4,
+            "end_rel": 5.44,
+            "text": "I don't know what the hell."
+          },
+          {
+            "start_rel": 5.58,
+            "end_rel": 6.54,
+            "text": "I mean, look at me."
+          },
+          {
+            "start_rel": 7.51,
+            "end_rel": 8.21,
+            "text": "Everyone's on the same side."
+          },
+          {
+            "start_rel": 8.85,
+            "end_rel": 9.83,
+            "text": "Get the cops over here."
+          },
+          {
+            "start_rel": 9.91,
+            "end_rel": 10.87,
+            "text": "Somebody whileing out."
+          },
+          {
+            "start_rel": 11.31,
+            "end_rel": 12.57,
+            "text": "It's safe to save Rockstar."
+          },
+          {
+            "start_rel": 12.57,
+            "end_rel": 14.57,
+            "text": "There isn't even trying to hide it anymore."
+          },
+          {
+            "start_rel": 15.23,
+            "end_rel": 26.3,
+            "text": "I'm not going to tell you again."
+          }
+        ],
+        "justificativa_editorial": "Intensidade Visual 92.0/100, Sonora 90.0/100, Surpresa 85.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 89.3/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 92,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 90,
+            "mudancas_visuais_bruscas": 92,
+            "acontecimento_inesperado": 85,
+            "clareza_contexto": 90,
+            "ritmo_sem_zonas_mortas": 100
+          }
+        },
+        "classificacao_8_criterios": {
+          "potencial_retencao": 92,
+          "forca_gancho_inicial": 92.9,
+          "intensidade_acontecimento": 91,
+          "clareza_contexto": 90,
+          "qualidade_climax": 87,
+          "forca_reacao_conclusao": 100,
+          "independencia_narrativa": 90,
+          "qualidade_audiovisual": 95
+        },
+        "provenance_status": "VERIFIED_SOURCE",
+        "procedencia": {
+          "status": "VERIFIED_SOURCE",
+          "is_verified": true,
+          "reason": "Download automatizado oficial do YouTube via yt-dlp diretamente para VIDEOS RAIZ/ correspondente ao vídeo xKx6lR17rm0."
+        },
+        "external_metrics": {
+          "remote_views": 215491,
+          "remote_likes": 1398,
+          "remote_comments": 133,
+          "remote_creator": "Zynxize",
+          "remote_title": "GTA 6 WTF and Funny Moments! #9",
+          "attributed_to_local_source": true,
+          "attributed_to_master": true
+        },
+        "video_mp4": "output/audiovisual_masters/live_youtube_xKx6lR17rm0_corte_1.mp4",
+        "conferir_jpg": "output/audiovisual_masters/live_youtube_xKx6lR17rm0_corte_1-conferir.jpg",
+        "qa_status": "PASS (EXCELLENT)",
+        "status_workflow": "Aguardando aprovação",
+        "aprovado_por": null,
+        "data_aprovacao_utc": null,
+        "reprovado_por": null,
+        "motivo_reprovacao": null,
+        "rendered_at": "2026-12-01T03:03:19.889Z"
+      },
+      {
+        "corte_id": "live_youtube_xKx6lR17rm0_corte_2",
+        "highlight_id": "highlight_2_363s",
+        "rank": 2,
+        "categoria": "Police Chases",
+        "hook_title": "'THIS WAS A DISASTER WAITING TO HAPPEN.'",
+        "score": 77.1,
+        "duration_seconds": 15.82,
+        "in_point": 363,
+        "out_point": 378.82,
+        "climax_point": 369,
+        "contexto_anterior": "Cena inicia em t=363.0s. Contexto preparatório antes da ruptura em t=369.0s. Abertura com diálogo: \"This was a disaster waiting to happen.\".",
+        "reacao_conclusao": "Resolução em t=378.8s após clímax de energia em t=369.0s.",
+        "transcricao_completa": "This was a disaster waiting to happen.",
+        "legendas_sincronizadas": [
+          {
+            "start_rel": 12.84,
+            "end_rel": 15.22,
+            "text": "This was a disaster waiting to happen."
+          }
+        ],
+        "justificativa_editorial": "Intensidade Visual 92.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 68.0/100, Entretenimento 76.4/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 77.2,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 40,
+            "mudancas_visuais_bruscas": 92,
+            "acontecimento_inesperado": 92,
+            "clareza_contexto": 90,
+            "ritmo_sem_zonas_mortas": 80
+          }
+        },
+        "classificacao_8_criterios": {
+          "potencial_retencao": 77.2,
+          "forca_gancho_inicial": 75.4,
+          "intensidade_acontecimento": 66,
+          "clareza_contexto": 90,
+          "qualidade_climax": 71.2,
+          "forca_reacao_conclusao": 68,
+          "independencia_narrativa": 90,
+          "qualidade_audiovisual": 95
+        },
+        "provenance_status": "VERIFIED_SOURCE",
+        "procedencia": {
+          "status": "VERIFIED_SOURCE",
+          "is_verified": true,
+          "reason": "Download automatizado oficial do YouTube via yt-dlp diretamente para VIDEOS RAIZ/ correspondente ao vídeo xKx6lR17rm0."
+        },
+        "external_metrics": {
+          "remote_views": 215491,
+          "remote_likes": 1398,
+          "remote_comments": 133,
+          "remote_creator": "Zynxize",
+          "remote_title": "GTA 6 WTF and Funny Moments! #9",
+          "attributed_to_local_source": true,
+          "attributed_to_master": true
+        },
+        "video_mp4": "output/audiovisual_masters/live_youtube_xKx6lR17rm0_corte_2.mp4",
+        "conferir_jpg": "output/audiovisual_masters/live_youtube_xKx6lR17rm0_corte_2-conferir.jpg",
+        "qa_status": "PASS (EXCELLENT)",
+        "status_workflow": "Aguardando aprovação",
+        "aprovado_por": null,
+        "data_aprovacao_utc": null,
+        "reprovado_por": null,
+        "motivo_reprovacao": null,
+        "rendered_at": "2026-12-01T03:03:33.514Z"
+      },
+      {
+        "corte_id": "live_youtube_xKx6lR17rm0_corte_3",
+        "highlight_id": "highlight_5_1048s",
+        "rank": 3,
+        "categoria": "Police Chases",
+        "hook_title": "MOMENTO VIRAL: REAÇÃO AO VIVO",
+        "score": 75.8,
+        "duration_seconds": 15,
+        "in_point": 1048,
+        "out_point": 1063,
+        "climax_point": 1054,
+        "contexto_anterior": "Cena inicia em t=1048.0s. Contexto preparatório antes da ruptura em t=1054.0s.",
+        "reacao_conclusao": "Resolução em t=1063.0s após clímax de energia em t=1054.0s.",
+        "transcricao_completa": "[STATUS: NÃO DISPONÍVEL] Sem falas detectadas no trecho.",
+        "legendas_sincronizadas": [],
+        "justificativa_editorial": "Intensidade Visual 67.0/100, Sonora 65.0/100, Surpresa 92.0/100, Clareza 75.0/100, Reação 80.0/100, Entretenimento 73.9/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 75.5,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 65,
+            "mudancas_visuais_bruscas": 67,
+            "acontecimento_inesperado": 92,
+            "clareza_contexto": 75,
+            "ritmo_sem_zonas_mortas": 75
+          }
+        },
+        "classificacao_8_criterios": {
+          "potencial_retencao": 75.5,
+          "forca_gancho_inicial": 57.9,
+          "intensidade_acontecimento": 66,
+          "clareza_contexto": 75,
+          "qualidade_climax": 81.2,
+          "forca_reacao_conclusao": 80,
+          "independencia_narrativa": 90,
+          "qualidade_audiovisual": 95
+        },
+        "provenance_status": "VERIFIED_SOURCE",
+        "procedencia": {
+          "status": "VERIFIED_SOURCE",
+          "is_verified": true,
+          "reason": "Download automatizado oficial do YouTube via yt-dlp diretamente para VIDEOS RAIZ/ correspondente ao vídeo xKx6lR17rm0."
+        },
+        "external_metrics": {
+          "remote_views": 215491,
+          "remote_likes": 1398,
+          "remote_comments": 133,
+          "remote_creator": "Zynxize",
+          "remote_title": "GTA 6 WTF and Funny Moments! #9",
+          "attributed_to_local_source": true,
+          "attributed_to_master": true
+        },
+        "video_mp4": "output/audiovisual_masters/live_youtube_xKx6lR17rm0_corte_3.mp4",
+        "conferir_jpg": "output/audiovisual_masters/live_youtube_xKx6lR17rm0_corte_3-conferir.jpg",
+        "qa_status": "PASS (EXCELLENT)",
+        "status_workflow": "Aguardando aprovação",
+        "aprovado_por": null,
+        "data_aprovacao_utc": null,
+        "reprovado_por": null,
+        "motivo_reprovacao": null,
+        "rendered_at": "2026-12-01T03:03:46.352Z"
+      }
+    ],
+    "live_cuts_count": 3,
+    "live_cuts_status": "COMPLETED",
+    "live_cuts_last_job": "livejob_youtube_xKx6lR17rm0_1796094109825"
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=xMBF7UdZuCw",
+    "source_video_id": "xMBF7UdZuCw",
+    "title": "Best of CaseOh GTA 6! (FUNNY MOMENTS) #8",
+    "creator": "AverageBumClips",
+    "published_at": "2026-11-26T13:00:08Z",
+    "views": 16128,
+    "likes": 270,
+    "comments": 29,
+    "shares": null,
+    "duration_seconds": 4090,
+    "thumbnail_url": "https://i.ytimg.com/vi/xMBF7UdZuCw/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "provenance_status": null,
+    "provenance": null,
+    "external_metrics": {
+      "remote_views": 16128,
+      "remote_likes": 270,
+      "remote_comments": 29,
+      "remote_creator": "AverageBumClips",
+      "remote_title": "Best of CaseOh GTA 6! (FUNNY MOMENTS) #8",
+      "attributed_to_local_source": false
+    },
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-11-26T21:01:41.733Z",
+    "updated_at": "2026-11-26T21:01:41.733Z"
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=TgFneFRnvKo",
+    "source_video_id": "TgFneFRnvKo",
+    "title": "GTA 6 WTF and Funny Moments! #13",
+    "creator": "Zynxize",
+    "published_at": "2026-11-30T17:00:12Z",
+    "views": 24223,
+    "likes": 268,
+    "comments": 32,
+    "shares": null,
+    "duration_seconds": 1209,
+    "thumbnail_url": "https://i.ytimg.com/vi/TgFneFRnvKo/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "provenance_status": null,
+    "provenance": null,
+    "external_metrics": {
+      "remote_views": 24223,
+      "remote_likes": 268,
+      "remote_comments": 32,
+      "remote_creator": "Zynxize",
+      "remote_title": "GTA 6 WTF and Funny Moments! #13",
+      "attributed_to_local_source": false
+    },
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-12-01T03:01:25.052Z",
+    "updated_at": "2026-12-01T03:06:06.202Z"
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=by4ZqU_aQo4",
+    "source_video_id": "by4ZqU_aQo4",
+    "title": "GTA 6 WTF and Funny Moments! #11",
+    "creator": "Zynxize",
+    "published_at": "2026-11-28T17:00:16Z",
+    "views": 168660,
+    "likes": 1020,
+    "comments": 82,
+    "shares": null,
+    "duration_seconds": 1246,
+    "thumbnail_url": "https://i.ytimg.com/vi/by4ZqU_aQo4/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "provenance_status": null,
+    "provenance": null,
+    "external_metrics": {
+      "remote_views": 168660,
+      "remote_likes": 1020,
+      "remote_comments": 82,
+      "remote_creator": "Zynxize",
+      "remote_title": "GTA 6 WTF and Funny Moments! #11",
+      "attributed_to_local_source": false
+    },
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-12-01T03:01:25.052Z",
+    "updated_at": "2026-12-01T03:06:06.202Z"
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=EsacOZdsuCc",
+    "source_video_id": "EsacOZdsuCc",
+    "title": "TOP 500 WTF & Funny Moments In GTA 6",
+    "creator": "TopSOT",
+    "published_at": "2026-11-28T10:00:11Z",
+    "views": 131758,
+    "likes": 610,
+    "comments": 52,
+    "shares": null,
+    "duration_seconds": 3037,
+    "thumbnail_url": "https://i.ytimg.com/vi/EsacOZdsuCc/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "provenance_status": null,
+    "provenance": null,
+    "external_metrics": {
+      "remote_views": 131758,
+      "remote_likes": 610,
+      "remote_comments": 52,
+      "remote_creator": "TopSOT",
+      "remote_title": "TOP 500 WTF & Funny Moments In GTA 6",
+      "attributed_to_local_source": false
+    },
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-12-01T03:01:25.052Z",
+    "updated_at": "2026-12-01T03:06:06.202Z"
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=fbwbmwy3Ft0",
+    "source_video_id": "fbwbmwy3Ft0",
+    "title": "GTA 6 WTF & Funny Moments! #8",
+    "creator": "Top Gaming Plays",
+    "published_at": "2026-11-29T22:24:34Z",
+    "views": 86788,
+    "likes": 557,
+    "comments": 27,
+    "shares": null,
+    "duration_seconds": 1400,
+    "thumbnail_url": "https://i.ytimg.com/vi/fbwbmwy3Ft0/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "provenance_status": null,
+    "provenance": null,
+    "external_metrics": {
+      "remote_views": 86788,
+      "remote_likes": 557,
+      "remote_comments": 27,
+      "remote_creator": "Top Gaming Plays",
+      "remote_title": "GTA 6 WTF & Funny Moments! #8",
+      "attributed_to_local_source": false
+    },
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-12-01T03:01:25.052Z",
+    "updated_at": "2026-12-01T03:06:06.202Z"
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=gqxLSQvgzPU",
+    "source_video_id": "gqxLSQvgzPU",
+    "title": "GTA 6 WTF and Funny Moments! #10",
+    "creator": "Zynxize",
+    "published_at": "2026-11-27T22:08:56Z",
+    "views": 59342,
+    "likes": 517,
+    "comments": 37,
+    "shares": null,
+    "duration_seconds": 717,
+    "thumbnail_url": "https://i.ytimg.com/vi/gqxLSQvgzPU/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "provenance_status": null,
+    "provenance": null,
+    "external_metrics": {
+      "remote_views": 59342,
+      "remote_likes": 517,
+      "remote_comments": 37,
+      "remote_creator": "Zynxize",
+      "remote_title": "GTA 6 WTF and Funny Moments! #10",
+      "attributed_to_local_source": false
+    },
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-12-01T03:01:25.052Z",
+    "updated_at": "2026-12-01T03:06:06.202Z"
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=T1T7gPmx1uA",
+    "source_video_id": "T1T7gPmx1uA",
+    "title": "THE FUNNIEST GTA 6 MOMENTS ",
+    "creator": "Clooless Reacts",
+    "published_at": "2026-11-30T22:57:11Z",
+    "views": 88045,
+    "likes": 6981,
+    "comments": 185,
+    "shares": null,
+    "duration_seconds": 2439,
+    "thumbnail_url": "https://i.ytimg.com/vi/T1T7gPmx1uA/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "provenance_status": null,
+    "provenance": null,
+    "external_metrics": {
+      "remote_views": 88045,
+      "remote_likes": 6981,
+      "remote_comments": 185,
+      "remote_creator": "Clooless Reacts",
+      "remote_title": "THE FUNNIEST GTA 6 MOMENTS ",
+      "attributed_to_local_source": false
+    },
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-12-01T03:01:25.052Z",
+    "updated_at": "2026-12-01T03:06:06.202Z"
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=hYaC7NKkLPA",
+    "source_video_id": "hYaC7NKkLPA",
+    "title": "TOP 500 WTF & Funny Moments In GTA 6",
+    "creator": "Top Gaming Plays",
+    "published_at": "2026-11-26T14:47:39Z",
+    "views": 239509,
+    "likes": 1627,
+    "comments": 67,
+    "shares": null,
+    "duration_seconds": 3653,
+    "thumbnail_url": "https://i.ytimg.com/vi/hYaC7NKkLPA/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "provenance_status": null,
+    "provenance": null,
+    "external_metrics": {
+      "remote_views": 239509,
+      "remote_likes": 1627,
+      "remote_comments": 67,
+      "remote_creator": "Top Gaming Plays",
+      "remote_title": "TOP 500 WTF & Funny Moments In GTA 6",
+      "attributed_to_local_source": false
+    },
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-12-01T03:01:25.052Z",
+    "updated_at": "2026-12-01T03:06:06.202Z"
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=RNKPUmommcM",
+    "source_video_id": "RNKPUmommcM",
+    "title": "TOP 500 FUNNY MOMENTS IN GTA 6",
+    "creator": "ZeeTaa",
+    "published_at": "2026-11-26T20:00:34Z",
+    "views": 17130,
+    "likes": 56,
+    "comments": 15,
+    "shares": null,
+    "duration_seconds": 4007,
+    "thumbnail_url": "https://i.ytimg.com/vi/RNKPUmommcM/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "provenance_status": null,
+    "provenance": null,
+    "external_metrics": {
+      "remote_views": 17130,
+      "remote_likes": 56,
+      "remote_comments": 15,
+      "remote_creator": "ZeeTaa",
+      "remote_title": "TOP 500 FUNNY MOMENTS IN GTA 6",
+      "attributed_to_local_source": false
+    },
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-12-01T03:01:25.052Z",
+    "updated_at": "2026-12-01T03:06:06.202Z"
+  },
+  {
+    "source_platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=6HgdnZj-Zjk",
+    "source_video_id": "6HgdnZj-Zjk",
+    "title": "GTA 6 FAILS - #5 (GTA 6 Funny Moments)",
+    "creator": "Jäger Himself Too",
+    "published_at": "2026-11-24T23:15:57Z",
+    "views": 23501,
+    "likes": 137,
+    "comments": 8,
+    "shares": null,
+    "duration_seconds": 786,
+    "thumbnail_url": "https://i.ytimg.com/vi/6HgdnZj-Zjk/maxresdefault.jpg",
+    "metadata_status": "OK",
+    "media_access_status": "DOWNLOADABLE",
+    "local_asset_id": null,
+    "provenance_status": null,
+    "provenance": null,
+    "external_metrics": {
+      "remote_views": 23501,
+      "remote_likes": 137,
+      "remote_comments": 8,
+      "remote_creator": "Jäger Himself Too",
+      "remote_title": "GTA 6 FAILS - #5 (GTA 6 Funny Moments)",
+      "attributed_to_local_source": false
+    },
+    "analysis_status": "IDLE",
+    "radar_score": null,
+    "radar_result": null,
+    "created_at": "2026-12-01T03:01:25.052Z",
+    "updated_at": "2026-12-01T03:06:06.202Z"
+  }
+]

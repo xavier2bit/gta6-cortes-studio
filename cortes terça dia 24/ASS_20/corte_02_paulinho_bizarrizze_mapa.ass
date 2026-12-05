@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.50,0:00:03.50,TikTokYellow,,0,0,0,,ELE TÁ AQUI NO MAPA!
+Dialogue: 0,0:00:05.20,0:00:07.80,TikTokWhite,,0,0,0,,OLHA ESSA BIZARRICE!
+Dialogue: 0,0:00:12.10,0:00:14.50,TikTokYellow,,0,0,0,,O QUE É ISSO AQUI?!
+Dialogue: 0,0:00:18.20,0:00:20.60,TikTokWhite,,0,0,0,,QUE BAGULHO É ESSE?!
+Dialogue: 0,0:00:27.00,0:00:28.50,TikTokYellow,,0,0,0,,É AGORA, VAMOS VER!
+Dialogue: 0,0:00:32.10,0:00:34.80,TikTokWhite,,0,0,0,,MEU DEUS DO CÉU!
+Dialogue: 0,0:00:37.00,0:00:39.50,TikTokYellow,,0,0,0,,ISSO NÃO É NORMAL!

@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.80,0:00:02.80,TikTokYellow,,0,0,0,,EU OLHEI A MALETA ALI...
+Dialogue: 0,0:00:02.85,0:00:04.90,TikTokWhite,,0,0,0,,ACHEI QUE ERA UMA COISA BIZARRA!
+Dialogue: 0,0:00:04.95,0:00:06.80,TikTokYellow,,0,0,0,,TEM UM RATO NA MÃO AINDA!
+Dialogue: 0,0:00:07.00,0:00:09.20,TikTokWhite,,0,0,0,,OLHA O DETALHE DO CENÁRIO!
+Dialogue: 0,0:00:09.25,0:00:11.50,TikTokYellow,,0,0,0,,A ROCKSTAR ESCONDEU ESSES ITENS
+Dialogue: 0,0:00:11.55,0:00:13.80,TikTokWhite,,0,0,0,,PELAS FLORESTAS DE LEONIDA!
+Dialogue: 0,0:00:14.00,0:00:16.20,TikTokYellow,,0,0,0,,CADA CANTO DO MAPA
+Dialogue: 0,0:00:16.25,0:00:18.50,TikTokWhite,,0,0,0,,TEM UMA HISTÓRIA MACABRA!
+Dialogue: 0,0:00:19.00,0:00:21.20,TikTokYellow,,0,0,0,,VOCÊ JÁ ENCONTROU
+Dialogue: 0,0:00:21.25,0:00:23.50,TikTokWhite,,0,0,0,,ESSA MALETA NO JOGO?
+Dialogue: 0,0:00:24.00,0:00:26.50,TikTokYellow,,0,0,0,,COMENTA SE VOCÊ SABE
+Dialogue: 0,0:00:26.55,0:00:28.50,TikTokWhite,,0,0,0,,PRA QUE ELA SERVE!

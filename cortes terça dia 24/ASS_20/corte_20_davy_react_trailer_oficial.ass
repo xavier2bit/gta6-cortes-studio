@@ -1,0 +1,21 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.54,0:00:06.50,TikTokYellow,,0,0,0,,MANDA! ESSE MAPA É GIGANTESCO!
+Dialogue: 0,0:00:07.00,0:00:09.50,TikTokWhite,,0,0,0,,É MUITO MAIOR DO QUE A GENTE PENSAVA!
+Dialogue: 0,0:00:15.71,0:00:18.50,TikTokYellow,,0,0,0,,VOCÊS VIRAM AÍ?! REDES SOCIAIS NO JOGO!
+Dialogue: 0,0:00:19.28,0:00:22.00,TikTokWhite,,0,0,0,,O JACARÉ NA LOJA DE NOVO!
+Dialogue: 0,0:00:22.50,0:00:25.50,TikTokYellow,,0,0,0,,QUE NÍVEL DE DETALHE SURREAL!
+Dialogue: 0,0:00:26.71,0:00:29.50,TikTokWhite,,0,0,0,,A MULHER DANÇANDO NO CAPÔ DO CARRO!
+Dialogue: 0,0:00:30.00,0:00:33.50,TikTokYellow,,0,0,0,,ESSE JOGO VAI PARAR O MUNDO!
+Dialogue: 0,0:00:34.00,0:00:38.00,TikTokWhite,,0,0,0,,OLHA A VIDA DESSA CIDADE DE VICE CITY!

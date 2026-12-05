@@ -1,0 +1,91 @@
+{
+  "referencia": {
+    "id": "test_ref_persist_04",
+    "url": "https://www.youtube.com/shorts/test_ref_persist_04",
+    "titulo_original": "GTA 6 POLICE CHASE TEST PERSISTENCE",
+    "canal": "TestGamer",
+    "canal_url": null,
+    "categoria_atribuida": "Police Chases",
+    "data_publicacao": "20261121",
+    "data_coleta_utc": "2026-11-24T01:05:15.031315+00:00",
+    "duracao_segundos": 25.0
+  },
+  "metricas_reais_observadas": {
+    "view_count": 120000,
+    "like_count": 9500,
+    "comment_count": 420,
+    "duration_seconds": 25.0,
+    "upload_date": "20261121",
+    "timestamp_utc": 1795200000
+  },
+  "score_potencial_relativo": {
+    "score_composto": 68.9,
+    "classificacao": "Alto desempenho observado",
+    "views_por_hora_estimada": 1530.21,
+    "taxa_engajamento_observada": 0.0827,
+    "aviso_metodologico": "Este score representa apenas o potencial relativo com base nos dados públicos coletados. Não prevê viralização garantida."
+  },
+  "analise_editorial": {
+    "nivel_profundidade_dados": "APENAS_METADADOS_TEXTUAIS_PUBLICOS",
+    "declaracao_epistemologica": "AVISO DE RIGOR METODOLÓGICO: Esta análise é estritamente preliminar baseada em metadados textuais públicos. O stream de vídeo NÃO foi baixado nem inspecionado frame a frame. O sistema NÃO assistiu ao vídeo. Nenhuma ação em frames específicos ou reação emocional pode ser declarada como fato.",
+    "tipo_de_conteudo": {
+      "tipo": "Tipo não identificado",
+      "status": "[STATUS: INFERIDO_POR_METADADOS]"
+    },
+    "resumo_acontecimento": "[STATUS: INFERIDA] Registro editorial inferido a partir do título ('GTA 6 POLICE CHASE TEST PERSISTENCE') e descrição disponível de TestGamer. O tema anunciado enquadra-se na categoria 'Police Chases'.",
+    "contexto_necessario": "[STATUS: INFERIDA] Requer familiaridade com GTA VI e o nicho de 'Police Chases'. Se for conceito de IA ou rumor, o público precisa ser informado de que não é gameplay oficial confirmado.",
+    "gancho_primeiros_segundos": "[STATUS: NÃO DISPONÍVEL] Gancho visual dos primeiros frames só pode ser verificado após inspeção dos frames reais baixados. No plano textual, a promessa do título é: 'GTA 6 POLICE CHASE TEST PERSISTENCE'.",
+    "momento_maior_impacto": "[STATUS: NÃO DISPONÍVEL] Clímax ou desfecho exato não disponível sem assistir à gravação. Duração declarada na fonte: 25s.",
+    "elementos_curiosidade": "[STATUS: INFERIDA] Elementos textuais que despertam curiosidade no título/tags: temas de Police Chases, física de jogo e curiosidade sobre GTA VI.",
+    "ritmo_narrativo": "[STATUS: INFERIDA] Formato de curta duração sugere ritmo dinâmico de Shorts/Reels, mas cadência interna real requer análise de corte.",
+    "tipo_reacao_emocional": "[STATUS: INFERIDA (NÃO É FATO)] Promessa de engajamento baseada no tema 'Police Chases'. Reações reais da audiência exigem análise de comentários e sentimento.",
+    "motivo_interesse_publico": "[STATUS: INFERIDA] Interesse pelo ecossistema de GTA VI, antecipação da comunidade e apelo do canal 'TestGamer'.",
+    "adaptacao_editorial_original": "[STATUS: INFERIDA] Proposta conceitual original para GG NO CHAT: Criar corte vertical próprio (9:16) no nicho de 'Police Chases', usando gameplay verificado ou reação de streamer autorizada, com áudio normalizado (-16 LUFS) e CTA de debate original.",
+    "nota_transparencia": "Todas as dimensões visuais e sonoras permanecem rotuladas como [NÃO DISPONÍVEL] até que os frames sejam processados."
+  },
+  "briefing_producao_original": {
+    "conceito_do_video": "Corte vertical 9:16 de alta retenção focado em 'Police Chases', mostrando a dinâmica de reação e física em Vice City.",
+    "gancho_visual_frame_zero": "Quadro 0 inicia exatamente no movimento ou fala mais forte, sem tela preta e sem animação de logotipo inicial.",
+    "estrutura_narrativa": {
+      "0.0s - 2.5s": "Gancho magnético: apresentação imediata do perigo ou absurdo + texto no topo em caixa alta.",
+      "2.5s - 12.0s": "Desenvolvimento da cena: plano principal focado no gameplay com zoom sutil para manter o protagonista na safe-zone.",
+      "12.0s - 18.0s": "Clímax e Desfecho: o impacto da cena / resolução da perseguição.",
+      "Últimos 4.5s": "CTA de debate: 'Você conseguiria escapar dessa? Comenta aí!'"
+    },
+    "sugestao_duracao": "Entre 18s e 26s (faixa ideal para 100% de retenção em Shorts e Reels).",
+    "direcao_de_edicao": {
+      "layout": "Split Screen (Câmera do Streamer em cima, Jogo embaixo) ou Full Screen 9:16 com Smart Crop caso não haja webcam.",
+      "crop": "Manter o veículo ou personagem centralizado nos eixos X: 540px, Y: 1100px.",
+      "overlays": "Header Pill limpo no topo (Y: 40px) e divisor discreto no centro. Nunca cobrir o HUD de radar ou munição."
+    },
+    "direcao_de_audio": {
+      "loudness_alvo": "-16 LUFS integrado (EBU R128)",
+      "true_peak": "-1.0 dBTP",
+      "filtro_obrigatorio": "High-pass em 80Hz para remover estrondos de vento e rumble do microfone."
+    },
+    "legendas": {
+      "fonte": "Bebas Neue ou Anton",
+      "estilo": "Karaoke dinâmico com palavra ativa em Amarelo Ouro (#FFD600) e contorno preto 7px.",
+      "safe_zone": "Centralizado a 380px do rodapé para não ser encoberto pelos botões de like/comentário das redes."
+    },
+    "copies_geradas": {
+      "youtube_shorts": {
+        "titulo": "ELE NÃO ESPERAVA QUE ISSO ACONTECESSE NO GTA 6! 😱 #Shorts",
+        "descricao": "O que rolou com TestGamer no GTA 6! GTA 6 POLICE CHASE TEST PERSISTENCE.\n\nCréditos do clipe: TestGamer | Cobertura editorial: @ggnochat\n\nQual seria a sua reação nessa hora? Deixe nos comentários!\n\n#gta6 #gtavi #vicecity #ggnochat #gta6police #fuga #perseguicao",
+        "tags_formatadas": "gta6, gtavi, vicecity, ggnochat, gta6police, fuga, perseguicao, swat, shorts, reels, tiktok"
+      },
+      "instagram_reels": {
+        "legenda": "ELE NÃO ESPERAVA QUE ISSO ACONTECESSE NO GTA 6! 😱\n\nTestGamer enfrentou uma das cenas mais bizarras de GTA 6 até agora. 🎮🔥\n\n👉 Conta pra gente: a física da Rockstar acertou ou quebrou aqui?\n\nSiga @ggnochat para os melhores momentos de GTA VI todos os dias!\n\n.\n.\n#gta6 #gtavi #vicecity #ggnochat #gta6police #fuga"
+      },
+      "tiktok": {
+        "legenda": "ELE NÃO ESPERAVA QUE ISSO ACONTECESSE NO GTA 6! 😱 💀 Não é possível o que aconteceu com TestGamer no GTA 6... #gta6 #gtavi #vicecity #ggnochat #gta6police"
+      }
+    }
+  },
+  "direitos_e_procedencia": {
+    "status_direitos": "Material de Terceiros / Referência de Estudo",
+    "uso_autorizado": "Estudo de padrões, ganchos e retenção. NÃO utilizar download direto sem autorização do streamer.",
+    "atribuicao_obrigatoria": "Créditos do conteúdo original a TestGamer em caso de comentário editorial.",
+    "procedencia_verificada": true
+  }
+}

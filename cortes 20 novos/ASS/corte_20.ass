@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.86,0:00:01.30,Default,,0,0,0,,EU VOU
+Dialogue: 0,0:00:01.30,0:00:01.68,Accent,,0,0,0,,LEVAR ESSA
+Dialogue: 0,0:00:01.68,0:00:02.08,Default,,0,0,0,,MOTO PRA
+Dialogue: 0,0:00:02.08,0:00:02.64,Accent,,0,0,0,,VENDER, MAS
+Dialogue: 0,0:00:02.64,0:00:02.90,Default,,0,0,0,,NÃO TEM
+Dialogue: 0,0:00:02.90,0:00:03.54,Accent,,0,0,0,,UM PAINLESS
+Dialogue: 0,0:00:03.54,0:00:04.22,Default,,0,0,0,,BREAK ESSA
+Dialogue: 0,0:00:04.22,0:00:04.80,Accent,,0,0,0,,ÁREA, CARA.
+Dialogue: 0,0:00:05.56,0:00:06.02,Default,,0,0,0,,O TEMPO
+Dialogue: 0,0:00:06.02,0:00:06.70,Accent,,0,0,0,,TÁ FECHANDO
+Dialogue: 0,0:00:06.70,0:00:06.94,Default,,0,0,0,,EM MANO,
+Dialogue: 0,0:00:07.08,0:00:07.44,Accent,,0,0,0,,MAS NÃO
+Dialogue: 0,0:00:07.44,0:00:07.44,Default,,0,0,0,,É QUE
+Dialogue: 0,0:00:07.44,0:00:07.66,Accent,,0,0,0,,TÁ NUM
+Dialogue: 0,0:00:07.66,0:00:10.20,Default,,0,0,0,,PRETO. TÔ
+Dialogue: 0,0:00:10.20,0:00:10.58,Accent,,0,0,0,,LOUCO PRA
+Dialogue: 0,0:00:10.58,0:00:10.86,Default,,0,0,0,,VER, A
+Dialogue: 0,0:00:10.86,0:00:11.06,Accent,,0,0,0,,GENTE HAVIA
+Dialogue: 0,0:00:11.06,0:00:11.78,Default,,0,0,0,,UMA TEMPESTADE
+Dialogue: 0,0:00:11.78,0:00:12.36,Accent,,0,0,0,,ZONA, NÉ?
+Dialogue: 0,0:00:12.50,0:00:13.00,Default,,0,0,0,,MAS EU
+Dialogue: 0,0:00:13.00,0:00:13.14,Accent,,0,0,0,,TÔ LOUCO
+Dialogue: 0,0:00:13.14,0:00:13.44,Default,,0,0,0,,PRA VER
+Dialogue: 0,0:00:13.44,0:00:14.10,Accent,,0,0,0,,UMA TEMPESTADE
+Dialogue: 0,0:00:14.10,0:00:15.32,Default,,0,0,0,,DAQUELA TIPO...
+Dialogue: 0,0:00:15.32,0:00:16.24,Accent,,0,0,0,,TIPO AQUELA
+Dialogue: 0,0:00:16.24,0:00:16.70,Default,,0,0,0,,QUE TEVE
+Dialogue: 0,0:00:16.70,0:00:17.14,Accent,,0,0,0,,NA MISSÃO
+Dialogue: 0,0:00:17.14,0:00:18.10,Default,,0,0,0,,PRIMÁRIA, QUE
+Dialogue: 0,0:00:18.10,0:00:18.26,Accent,,0,0,0,,ERA UMA
+Dialogue: 0,0:00:18.26,0:00:19.20,Default,,0,0,0,,TEMPESTADE RAIO.
+Dialogue: 0,0:00:19.34,0:00:19.70,Accent,,0,0,0,,ESSAS A
+Dialogue: 0,0:00:19.70,0:00:19.98,Default,,0,0,0,,GENTE AINDA
+Dialogue: 0,0:00:19.98,0:00:20.24,Accent,,0,0,0,,NÃO DEU
+Dialogue: 0,0:00:20.24,0:00:20.66,Default,,0,0,0,,SEM SENÃO
+Dialogue: 0,0:00:20.66,0:00:21.12,Accent,,0,0,0,,NA MISSÃO.
+Dialogue: 0,0:00:30.28,0:00:31.00,Default,,0,0,0,,TENHAM TROCADO
+Dialogue: 0,0:00:31.00,0:00:31.36,Accent,,0,0,0,,O CABELO
+Dialogue: 0,0:00:31.36,0:00:31.88,Default,,0,0,0,,DA LUCÍA
+Dialogue: 0,0:00:31.88,0:00:32.56,Accent,,0,0,0,,TAMBÉM. DEIXA
+Dialogue: 0,0:00:32.56,0:00:32.80,Default,,0,0,0,,EU TIRA
+Dialogue: 0,0:00:32.80,0:00:33.30,Accent,,0,0,0,,ESSE POLITE.

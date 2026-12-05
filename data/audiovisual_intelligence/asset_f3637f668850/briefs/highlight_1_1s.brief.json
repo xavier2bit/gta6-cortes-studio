@@ -1,0 +1,32 @@
+{
+  "brief_id": "brief_asset_f3637f668850_1",
+  "asset_id": "asset_f3637f668850",
+  "origem_autorizada": "F:\\GTA 6 CORTES\\temp\\ferrari_full_minute.mp4",
+  "duracao_total_origem_segundos": 60.0,
+  "in_point": 1.65,
+  "out_point": 13.65,
+  "duration": 12.0,
+  "duracao_corte_segundos": 12.0,
+  "climax_point": 3,
+  "category": "Fails",
+  "highlight_score": 82.9,
+  "hook_title": "'SAI FORA.'",
+  "justificativa": "Intensidade Visual 45.0/100, Sonora 100.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 75.6/100, Sem Contexto 90.0/100. Motivo: Morte do jogador ou falha catastrófica confirmada por desaturação da tela.",
+  "orientacao_edicao": {
+    "layout": "SPLIT_OR_PIP_9_16",
+    "safe_zone_bottom_px": 380,
+    "target_lufs": -16.0,
+    "unsharp_filter": "3:3:0.5"
+  },
+  "elementos_audio_preservar": [
+    "Voz do streamer limpa de ruídos",
+    "Efeito sonoro do impacto / explosão",
+    "Reação vocal espontânea"
+  ],
+  "faixas_duracao": {
+    "15_20s": "0.0s a 18.0s (18.0s) — Corte dinâmico ultrarrápido para Reels",
+    "20_30s": "0.0s a 25.0s (25.0s) — Recomendado GG NO CHAT — Retenção Ouro",
+    "30_45s": "0.0s a 38.0s (38.0s) — Narrativa estendida com contexto completo",
+    "45_60s": "0.0s a 52.0s (52.0s) — Apenas se houver diálogo crucial"
+  }
+}

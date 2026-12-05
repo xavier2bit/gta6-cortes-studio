@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #1: 'PUT HIM DOWN A MOMENT! SILICONE, MOMENT!'",
+  "2_categoria": "Police Chases",
+  "3_timestamp_inicial_final": "2855.00s até 2876.25s",
+  "4_duracao_sugerida": "21.2 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Police Chases) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] ''PUT HIM DOWN A MOMENT! SILICONE, MOMENT!'' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=2861.0s — Ruptura de energia e acontecimento principal da cena.",
+  "8_desfecho": "Resolução em t=2876.2s após clímax de energia em t=2861.0s. Conclusão com fala de reação: \"No!\".",
+  "9_falas_relevantes": "\"Put him down a moment! silicone, moment!\" (2860.55s) | \"Put him down!!!\" (2862.89s) | \"I want aicana!\" (2863.71s) | \"I want a yaacha!\" (2864.77s) | \"ALWAYS!\" (2866.03s) | \"Stop fighting and jump over the edge!\" (2868.11s) | \"No!\" (2872.01s) | \"No!\" (2872.57s)",
+  "10_eventos_sonoros": "pausa_ou_silencio (2876.25s)",
+  "11_eventos_visuais": "mudanca_de_cena (2853.25s) | mudanca_de_cena (2855.5s) | mudanca_de_cena (2858.25s) | movimentacao_intensa (2866.0s) | movimentacao_intensa (2868.0s) | movimentacao_intensa (2871.0s) | movimentacao_intensa (2876.0s) | explosao_ou_clarao (2876.0s) | tela_morte_wasted (2853.0s) | tela_morte_wasted (2853.5s) | tela_morte_wasted (2854.0s) | tela_morte_wasted (2854.5s) | estrelas_policia_ativas (2855.5s) | estrelas_policia_ativas (2858.0s) | dano_critico_vida (2858.5s) | estrelas_policia_ativas (2858.5s) | estrelas_policia_ativas (2859.0s) | dano_critico_vida (2859.5s) | estrelas_policia_ativas (2859.5s) | dano_critico_vida (2860.0s) | estrelas_policia_ativas (2860.0s) | dano_critico_vida (2860.5s) | estrelas_policia_ativas (2860.5s) | dano_critico_vida (2861.0s) | estrelas_policia_ativas (2861.0s) | dano_critico_vida (2861.5s) | estrelas_policia_ativas (2861.5s) | dano_critico_vida (2862.0s) | dano_critico_vida (2862.5s) | dano_critico_vida (2863.0s) | dano_critico_vida (2863.5s) | dano_critico_vida (2864.0s) | dano_critico_vida (2864.5s) | dano_critico_vida (2865.0s) | dano_critico_vida (2865.5s) | dano_critico_vida (2866.0s) | dano_critico_vida (2866.5s) | dano_critico_vida (2867.0s) | estrelas_policia_ativas (2867.5s) | estrelas_policia_ativas (2868.0s) | estrelas_policia_ativas (2870.5s) | dano_critico_vida (2872.0s) | estrelas_policia_ativas (2872.0s) | dano_critico_vida (2872.5s) | estrelas_policia_ativas (2876.0s)",
+  "12_highlight_score": 82.3,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 100.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 79.6/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "14_confianca_da_analise": "MODERADA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 2855.00s (alinhado a pausa). Ponto ótimo de saída: 2876.25s (após o desfecho). Não cortar antes de 2861.00s."
+}

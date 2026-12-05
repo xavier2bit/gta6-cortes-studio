@@ -1,47 +1,50 @@
 {
   "studio": "GG NO CHAT — Radar de Highlights",
-  "processed_at": "2026-11-19T03:43:33Z",
-  "video_path": "hd_clip.mp4",
+  "processed_at": "2026-11-24T17:29:48Z",
+  "video_path": "F:\\GTA 6 CORTES\\temp\\ferrari_full_minute.mp4",
   "duration_sec": 15.0,
-  "processing_time_sec": 8.72,
+  "processing_time_sec": 2.49,
   "candidates_count": 1,
   "candidates": [
     {
       "id": "highlight_1_0s",
       "rank": 1,
-      "start": 0.0,
-      "end": 12.78,
-      "duration": 12.78,
-      "peak_time": 9,
+      "start": 0.75,
+      "end": 15.0,
+      "duration": 14.25,
+      "peak_time": 3,
       "score": 45.0,
       "confidence": "MÉDIA",
-      "suggested_hook": "FUGA INSANA: A POLÍCIA NÃO DEU TRÉGUA!",
+      "suggested_hook": "O MOMENTO QUE DEU TUDO ERRADO NO GTA!",
+      "contexto_anterior": "Cena inicia em t=0.8s. Contexto preparatório antes da ruptura em t=3.0s. Abertura com diálogo: \"Sai fora.\".",
+      "reacao_conclusao": "Resolução em t=15.0s após clímax de energia em t=3.0s. Conclusão com fala de reação: \"Meu Deus.\".",
+      "transcricao_trecho": "Sai fora. | Sai fora. | Sai fora. | Meu Deus.",
       "reasons": [
-        "Dano crítico no jogador",
-        "Estrelas de Polícia ativas",
-        "Grito/Reação alta (2.2x acima da média)",
-        "Grito/Reação alta (2.4x acima da média)"
+        "Tela de Morte (WASTED)",
+        "Grito/Reação alta (2.3x acima da média)",
+        "Grito/Reação alta (2.5x acima da média)",
+        "Grito/Reação alta (2.6x acima da média)"
       ],
       "evidence_breakdown": [
         {
           "modality": "hud",
-          "text": "Dano crítico no jogador",
-          "score": 8.8
-        },
-        {
-          "modality": "hud",
-          "text": "Estrelas de Polícia ativas",
-          "score": 11.2
+          "text": "Tela de Morte (WASTED)",
+          "score": 17.5
         },
         {
           "modality": "audio",
-          "text": "Grito/Reação alta (2.2x acima da média)",
-          "score": 33.5
+          "text": "Grito/Reação alta (2.3x acima da média)",
+          "score": 34.4
         },
         {
           "modality": "audio",
-          "text": "Grito/Reação alta (2.4x acima da média)",
-          "score": 34.7
+          "text": "Grito/Reação alta (2.5x acima da média)",
+          "score": 35.9
+        },
+        {
+          "modality": "audio",
+          "text": "Grito/Reação alta (2.6x acima da média)",
+          "score": 37.0
         }
       ],
       "modalities_count": 2,
@@ -51,66 +54,66 @@
   "heatmap": [
     {
       "second": 0,
-      "audio": 0.605,
+      "audio": 0.3,
       "chat": 0.0,
-      "hud": 0.35,
-      "composite": 0.33
+      "hud": 0.7,
+      "composite": 0.295
     },
     {
       "second": 1,
-      "audio": 0.542,
+      "audio": 0.3,
       "chat": 0.0,
       "hud": 0.0,
-      "composite": 0.217
+      "composite": 0.12
     },
     {
       "second": 2,
-      "audio": 0.3,
+      "audio": 0.668,
       "chat": 0.0,
-      "hud": 0.35,
-      "composite": 0.207
+      "hud": 0.0,
+      "composite": 0.267
     },
     {
       "second": 3,
-      "audio": 0.327,
+      "audio": 0.307,
       "chat": 0.0,
       "hud": 0.0,
-      "composite": 0.131
+      "composite": 0.123
     },
     {
       "second": 4,
-      "audio": 0.3,
+      "audio": 0.797,
       "chat": 0.0,
-      "hud": 0.35,
-      "composite": 0.207
+      "hud": 0.0,
+      "composite": 0.319
     },
     {
       "second": 5,
       "audio": 0.3,
       "chat": 0.0,
-      "hud": 0.35,
-      "composite": 0.207
+      "hud": 0.0,
+      "composite": 0.12
     },
     {
       "second": 6,
       "audio": 0.3,
       "chat": 0.0,
-      "hud": 0.35,
-      "composite": 0.207
+      "hud": 0.0,
+      "composite": 0.12
     },
     {
       "second": 7,
-      "audio": 0.3,
+      "audio": 0.06,
       "chat": 0.0,
-      "hud": 0.45,
-      "composite": 0.232
+      "hud": 0.0,
+      "composite": 0.024
     },
     {
       "second": 8,
       "audio": 0.3,
       "chat": 0.0,
-      "hud": 0.35,
-      "composite": 0.207
+      "hud": 0.0,
+      "composite": 0.12
     },
     {
       "second": 9,
@@ -121,31 +124,31 @@
     },
     {
       "second": 10,
-      "audio": 0.655,
+      "audio": 0.566,
       "chat": 0.0,
       "hud": 0.0,
-      "composite": 0.262
+      "composite": 0.226
     },
     {
       "second": 11,
-      "audio": 0.772,
+      "audio": 0.332,
       "chat": 0.0,
       "hud": 0.0,
-      "composite": 0.309
+      "composite": 0.133
     },
     {
       "second": 12,
-      "audio": 0.409,
+      "audio": 0.314,
       "chat": 0.0,
       "hud": 0.0,
-      "composite": 0.164
+      "composite": 0.126
     },
     {
       "second": 13,
-      "audio": 0.06,
+      "audio": 0.432,
       "chat": 0.0,
       "hud": 0.0,
-      "composite": 0.024
+      "composite": 0.173
     },
     {
       "second": 14,
@@ -155,16 +158,16 @@
       "composite": 0.12
     }
   ],
-  "scenes_count": 0,
+  "scenes_count": 1,
   "chat_stats": {
     "has_chat": false,
     "total_messages": 0,
     "spikes": 0
   },
   "audio_stats": {
-    "spikes": 2
+    "spikes": 3
   },
   "hud_stats": {
-    "events_detected": 7
+    "events_detected": 1
   }
 }

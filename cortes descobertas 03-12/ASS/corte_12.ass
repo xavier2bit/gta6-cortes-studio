@@ -1,0 +1,60 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.10,Default,,0,0,0,,EU ACHO
+Dialogue: 0,0:00:00.12,0:00:00.64,Accent,,0,0,0,,QUE ESQUECI,
+Dialogue: 0,0:00:00.76,0:00:03.04,Default,,0,0,0,,VELHO. AI,
+Dialogue: 0,0:00:03.16,0:00:03.78,Accent,,0,0,0,,É... CALA
+Dialogue: 0,0:00:03.80,0:00:04.32,Default,,0,0,0,,AÍ! Ô!
+Dialogue: 0,0:00:04.84,0:00:05.16,Accent,,0,0,0,,DE JEITO
+Dialogue: 0,0:00:05.18,0:00:05.28,Default,,0,0,0,,QUE TÁ
+Dialogue: 0,0:00:05.30,0:00:06.00,Accent,,0,0,0,,DEVAGAR, BAGUÍ!
+Dialogue: 0,0:00:06.32,0:00:07.40,Default,,0,0,0,,0, 2,
+Dialogue: 0,0:00:08.02,0:00:12.02,Accent,,0,0,0,,2... BRILHO,
+Dialogue: 0,0:00:12.04,0:00:12.42,Default,,0,0,0,,BRILHO, BRILHO,
+Dialogue: 0,0:00:12.58,0:00:12.98,Accent,,0,0,0,,BRILHO! CARANGUEJO
+Dialogue: 0,0:00:13.00,0:00:13.24,Default,,0,0,0,,TÁ DE
+Dialogue: 0,0:00:13.26,0:00:13.48,Accent,,0,0,0,,PÉ NA
+Dialogue: 0,0:00:13.50,0:00:13.76,Default,,0,0,0,,MINHA FRENTE
+Dialogue: 0,0:00:13.78,0:00:14.08,Accent,,0,0,0,,AQUI, Ó.
+Dialogue: 0,0:00:15.68,0:00:16.28,Default,,0,0,0,,Ô, MEU
+Dialogue: 0,0:00:16.30,0:00:17.00,Accent,,0,0,0,,AMIGO, VOCÊ
+Dialogue: 0,0:00:17.02,0:00:17.36,Default,,0,0,0,,FICA DE
+Dialogue: 0,0:00:17.38,0:00:17.92,Accent,,0,0,0,,BOA AÍ,
+Dialogue: 0,0:00:18.40,0:00:19.36,Default,,0,0,0,,CARANGUEJO, VELHO.
+Dialogue: 0,0:00:19.74,0:00:19.92,Accent,,0,0,0,,AH, UM
+Dialogue: 0,0:00:19.94,0:00:20.26,Default,,0,0,0,,JET SKI.
+Dialogue: 0,0:00:21.38,0:00:21.60,Accent,,0,0,0,,UM JET
+Dialogue: 0,0:00:21.62,0:00:23.24,Default,,0,0,0,,SKI. E
+Dialogue: 0,0:00:23.26,0:00:24.22,Accent,,0,0,0,,UMA SUBMETRALHADORA!
+Dialogue: 0,0:00:24.50,0:00:25.00,Default,,0,0,0,,ATIRANDO COM
+Dialogue: 0,0:00:25.02,0:00:25.12,Accent,,0,0,0,,A MINHA
+Dialogue: 0,0:00:25.14,0:00:25.68,Default,,0,0,0,,CARA. AH,
+Dialogue: 0,0:00:25.90,0:00:26.96,Accent,,0,0,0,,Ó... Ô,
+Dialogue: 0,0:00:27.08,0:00:27.28,Default,,0,0,0,,MEU DEUS
+Dialogue: 0,0:00:27.30,0:00:27.66,Accent,,0,0,0,,DO CÉU,
+Dialogue: 0,0:00:27.78,0:00:28.24,Default,,0,0,0,,PERDI. UMA
+Dialogue: 0,0:00:28.26,0:00:28.92,Accent,,0,0,0,,SUBMETRALHADORA COM
+Dialogue: 0,0:00:28.94,0:00:29.40,Default,,0,0,0,,A LANTERNA.
+Dialogue: 0,0:00:31.06,0:00:31.82,Accent,,0,0,0,,Ó, TEM
+Dialogue: 0,0:00:31.84,0:00:32.34,Default,,0,0,0,,UMA BOLSA
+Dialogue: 0,0:00:32.36,0:00:32.72,Accent,,0,0,0,,AQUI TAMBÉM,
+Dialogue: 0,0:00:33.04,0:00:33.96,Default,,0,0,0,,HEIN? O
+Dialogue: 0,0:00:33.98,0:00:34.20,Accent,,0,0,0,,QUE TEM
+Dialogue: 0,0:00:34.22,0:00:34.86,Default,,0,0,0,,NESSA BOLSA?
+Dialogue: 0,0:00:36.78,0:00:37.48,Accent,,0,0,0,,VOCÊ TEM
+Dialogue: 0,0:00:37.50,0:00:38.04,Default,,0,0,0,,ALGUMA CÉLULA
+Dialogue: 0,0:00:38.06,0:00:38.74,Accent,,0,0,0,,DAS MARCADAS.
+Dialogue: 0,0:00:39.12,0:00:39.96,Default,,0,0,0,,MUITA MIL
+Dialogue: 0,0:00:39.98,0:00:41.06,Accent,,0,0,0,,QUATRO! PRA
+Dialogue: 0,0:00:41.08,0:00:41.82,Default,,0,0,0,,FICAR PERFEITO.

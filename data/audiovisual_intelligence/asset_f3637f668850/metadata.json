@@ -1,0 +1,21 @@
+{
+  "asset_id": "asset_f3637f668850",
+  "arquivo_origem": "F:\\GTA 6 CORTES\\temp\\ferrari_full_minute.mp4",
+  "nome_arquivo": "ferrari_full_minute.mp4",
+  "tamanho_bytes": 42912456,
+  "tamanho_mb": 40.92,
+  "duracao_segundos": 60.0,
+  "largura": 1920,
+  "altura": 1080,
+  "fps": 60.0,
+  "proporcao_aspecto": 1.778,
+  "is_vertical": false,
+  "orientacao_status": "FORMATO_HORIZONTAL_CONFIRMADO",
+  "codec_video": "h264",
+  "codec_audio": "aac",
+  "canais_audio": 2,
+  "sample_rate_audio": 48000,
+  "taxa_bits_total": 5721660,
+  "integridade_verificada": true,
+  "ingestado_em_utc": "2026-11-23T23:00:18.189563+00:00"
+}

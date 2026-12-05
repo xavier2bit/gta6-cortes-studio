@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #3: 'SO, IT'S...'",
+  "2_categoria": "Police Chases",
+  "3_timestamp_inicial_final": "998.22s até 1019.84s",
+  "4_duracao_sugerida": "21.6 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Police Chases) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] ''SO, IT'S...'' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=1004.0s — Ruptura de energia e acontecimento principal da cena.",
+  "8_desfecho": "Resolução em t=1019.8s após clímax de energia em t=1004.0s. Conclusão com fala de reação: \"Brand-new 2027 Lamborghini.\".",
+  "9_falas_relevantes": "\"So, it's...\" (998.62s) | \"It's...\" (1002.47s) | \"Shit, you fool would die.\" (1002.99s) | \"You can forget. We go and settle up now.\" (1004.75s) | \"Hey, guys.\" (1007.09s) | \"We're...\" (1008.27s) | \"This is what we do.\" (1008.79s) | \"I'm going to...\" (1009.77s) | \"Get that shit down your throat!\" (1010.35s) | \"We're right here.\" (1018.0s) | \"Brand-new 2027 Lamborghini.\" (1019.5s)",
+  "10_eventos_sonoros": "[STATUS: VERIFICADO] Trilha sonora contínua sem picos isolados.",
+  "11_eventos_visuais": "mudanca_de_cena (991.9s) | mudanca_de_cena (1018.03s) | movimentacao_intensa (1000.5s) | tela_morte_wasted (1000.5s) | tela_morte_wasted (1001.0s) | tela_morte_wasted (1001.5s) | estrelas_policia_ativas (1002.0s) | tela_morte_wasted (1002.0s) | estrelas_policia_ativas (1002.5s) | tela_morte_wasted (1002.5s) | tela_morte_wasted (1003.0s) | tela_morte_wasted (1003.5s) | tela_morte_wasted (1004.0s) | tela_morte_wasted (1004.5s) | tela_morte_wasted (1005.0s) | tela_morte_wasted (1005.5s) | tela_morte_wasted (1006.0s) | tela_morte_wasted (1008.0s) | tela_morte_wasted (1008.5s) | tela_morte_wasted (1009.0s) | estrelas_policia_ativas (1011.5s) | estrelas_policia_ativas (1012.0s) | tela_morte_wasted (1012.5s)",
+  "12_highlight_score": 74.3,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 67.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 66.4/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "14_confianca_da_analise": "MODERADA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 998.22s (alinhado a pausa). Ponto ótimo de saída: 1019.84s (após o desfecho). Não cortar antes de 1004.00s."
+}

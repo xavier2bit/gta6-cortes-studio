@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #2: 'OH NO NO NO.'",
+  "2_categoria": "Police Chases",
+  "3_timestamp_inicial_final": "832.07s até 853.74s",
+  "4_duracao_sugerida": "21.7 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Police Chases) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] ''OH NO NO NO.'' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=839.0s — Ruptura de energia e acontecimento principal da cena.",
+  "8_desfecho": "Resolução em t=853.7s após clímax de energia em t=839.0s. Conclusão com fala de reação: \"Shut up.\".",
+  "9_falas_relevantes": "\"Oh no no no.\" (832.47s) | \"Oh no no.\" (833.21s) | \"Oh no no.\" (844.61s) | \"Oh no no.\" (845.23s) | \"It's something to show.\" (845.69s) | \"I was going.\" (849.64s) | \"Nice car.\" (851.06s) | \"Shut up.\" (852.98s)",
+  "10_eventos_sonoros": "loud_burst (834.1s) | loud_burst (834.35s) | loud_burst (834.6s) | pausa_ou_silencio (845.5s)",
+  "11_eventos_visuais": "mudanca_de_cena (829.75s) | mudanca_de_cena (834.25s) | mudanca_de_cena (835.25s) | mudanca_de_cena (840.25s) | mudanca_de_cena (843.5s) | movimentacao_intensa (834.0s) | movimentacao_intensa (836.0s) | movimentacao_intensa (840.0s) | movimentacao_intensa (843.5s) | tela_morte_wasted (830.0s) | tela_morte_wasted (830.5s) | tela_morte_wasted (831.0s) | tela_morte_wasted (831.5s) | tela_morte_wasted (832.0s) | tela_morte_wasted (832.5s) | estrelas_policia_ativas (833.0s) | tela_morte_wasted (833.0s) | tela_morte_wasted (834.5s) | tela_morte_wasted (835.0s) | tela_morte_wasted (835.5s) | tela_morte_wasted (836.0s) | tela_morte_wasted (836.5s) | tela_morte_wasted (837.0s) | tela_morte_wasted (837.5s) | estrelas_policia_ativas (838.0s) | tela_morte_wasted (838.0s) | estrelas_policia_ativas (838.5s) | tela_morte_wasted (838.5s) | estrelas_policia_ativas (839.0s) | tela_morte_wasted (839.0s) | estrelas_policia_ativas (839.5s) | tela_morte_wasted (839.5s) | dano_critico_vida (840.5s) | dano_critico_vida (841.0s) | dano_critico_vida (841.5s) | dano_critico_vida (842.0s) | dano_critico_vida (842.5s) | dano_critico_vida (843.0s) | estrelas_policia_ativas (843.5s) | estrelas_policia_ativas (844.0s) | estrelas_policia_ativas (844.5s) | estrelas_policia_ativas (845.0s) | estrelas_policia_ativas (845.5s) | estrelas_policia_ativas (846.0s) | estrelas_policia_ativas (849.5s) | estrelas_policia_ativas (850.5s) | estrelas_policia_ativas (851.0s) | tela_morte_wasted (852.5s) | tela_morte_wasted (853.0s) | tela_morte_wasted (853.5s)",
+  "12_highlight_score": 82.3,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 100.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 79.6/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "14_confianca_da_analise": "MODERADA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 832.07s (alinhado a pausa). Ponto ótimo de saída: 853.74s (após o desfecho). Não cortar antes de 839.00s."
+}

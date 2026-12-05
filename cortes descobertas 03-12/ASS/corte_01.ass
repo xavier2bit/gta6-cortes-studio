@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.14,0:00:02.66,Default,,0,0,0,,NESTE NÃO
+Dialogue: 0,0:00:02.68,0:00:02.82,Accent,,0,0,0,,É O
+Dialogue: 0,0:00:02.84,0:00:03.82,Default,,0,0,0,,PARK PRESERVATION,
+Dialogue: 0,0:00:03.84,0:00:04.60,Accent,,0,0,0,,SERÁ QUE
+Dialogue: 0,0:00:04.62,0:00:04.94,Default,,0,0,0,,LONGE A
+Dialogue: 0,0:00:04.96,0:00:05.20,Accent,,0,0,0,,GENTE PEGOU
+Dialogue: 0,0:00:05.22,0:00:05.70,Default,,0,0,0,,ESSE HELICÓPTERO,
+Dialogue: 0,0:00:05.80,0:00:06.06,Accent,,0,0,0,,TINHA FALANDO
+Dialogue: 0,0:00:06.08,0:00:06.60,Default,,0,0,0,,SOBRE ISSO?
+Dialogue: 0,0:00:07.42,0:00:07.60,Accent,,0,0,0,,AH, VAI
+Dialogue: 0,0:00:07.62,0:00:08.04,Default,,0,0,0,,BATER MUITO
+Dialogue: 0,0:00:08.06,0:00:08.64,Accent,,0,0,0,,NA PAREDE.
+Dialogue: 0,0:00:13.96,0:00:15.18,Default,,0,0,0,,AH, COMO
+Dialogue: 0,0:00:15.20,0:00:15.56,Accent,,0,0,0,,É DIFÍCIL
+Dialogue: 0,0:00:15.58,0:00:16.44,Default,,0,0,0,,TER HELICÓPTERO
+Dialogue: 0,0:00:16.46,0:00:16.88,Accent,,0,0,0,,NESSE JOGO?
+Dialogue: 0,0:00:17.62,0:00:17.82,Default,,0,0,0,,OH, É
+Dialogue: 0,0:00:17.84,0:00:18.30,Accent,,0,0,0,,OCU, PERFEITO,
+Dialogue: 0,0:00:18.40,0:00:18.60,Default,,0,0,0,,TEM UMA
+Dialogue: 0,0:00:18.62,0:00:19.24,Accent,,0,0,0,,CRATERA AQUI!
+Dialogue: 0,0:00:19.64,0:00:19.92,Default,,0,0,0,,MEU DEUS,
+Dialogue: 0,0:00:20.04,0:00:20.22,Accent,,0,0,0,,A TERRA
+Dialogue: 0,0:00:20.24,0:00:24.42,Default,,0,0,0,,É OCA. MEU
+Dialogue: 0,0:00:24.44,0:00:24.68,Accent,,0,0,0,,DEUS, A
+Dialogue: 0,0:00:24.70,0:00:25.14,Default,,0,0,0,,TERRA É OCA
+Dialogue: 0,0:00:25.16,0:00:25.54,Accent,,0,0,0,,DE VERDADE.
+Dialogue: 0,0:00:30.00,0:00:34.30,Default,,0,0,0,,MANO! MANO,
+Dialogue: 0,0:00:34.36,0:00:34.54,Accent,,0,0,0,,TEM UMA
+Dialogue: 0,0:00:34.56,0:00:35.26,Default,,0,0,0,,CRATERA AQUI.
+Dialogue: 0,0:00:36.18,0:00:37.04,Accent,,0,0,0,,MEU DEUS,
+Dialogue: 0,0:00:37.14,0:00:37.54,Default,,0,0,0,,EU DESCOBRI.

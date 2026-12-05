@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.30,TikTokYellow,,0,0,0,,ESQUECE TUDO!
+Dialogue: 0,0:00:02.92,0:00:06.37,TikTokWhite,,0,0,0,,TRAILER 2 DO GTA 6! SÃO 2 MINUTOS E 46!
+Dialogue: 0,0:00:08.16,0:00:11.02,TikTokYellow,,0,0,0,,EU VOU GRAVAR ISSO PRO FLOW GAMES!
+Dialogue: 0,0:00:11.48,0:00:14.45,TikTokWhite,,0,0,0,,ANÁLISE PROFUNDA DESSE TRAILER NO FLOW!
+Dialogue: 0,0:00:15.25,0:00:18.11,TikTokYellow,,0,0,0,,VAMOS ASSISTIR JUNTOS ESSE TRAILER!
+Dialogue: 0,0:00:18.50,0:00:21.00,TikTokWhite,,0,0,0,,FINALMENTE! MAIS DE UM ANO DEPOIS!
+Dialogue: 0,0:00:21.48,0:00:24.00,TikTokYellow,,0,0,0,,E TÁ AQUI AGORA PRA GENTE VER!
+Dialogue: 0,0:00:25.60,0:00:28.00,TikTokWhite,,0,0,0,,VOU REAGIR COM VOCÊS AQUI AGORA!
+Dialogue: 0,0:00:32.00,0:00:36.00,TikTokYellow,,0,0,0,,PREPARA O CORAÇÃO, VAI COMEÇAR!

@@ -1,0 +1,68 @@
+{
+  "brief_id": "brief_asset_7bf4acedb658_1",
+  "asset_id": "asset_7bf4acedb658",
+  "origem_autorizada": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_3YETsdE8p1M_3YETsdE8p1M.mp4",
+  "duracao_total_origem_segundos": 1222.65,
+  "in_point": 129.42,
+  "out_point": 144.0,
+  "duration": 14.58,
+  "duracao_corte_segundos": 14.58,
+  "climax_point": 135,
+  "category": "Police Chases",
+  "highlight_score": 79.1,
+  "hook_title": "'I'M SORRY, I COULDN'T DO ANYTHING.'",
+  "justificativa": "Intensidade Visual 92.0/100, Sonora 40.0/100, Surpresa 85.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 74.3/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "video_original_id": "asset_7bf4acedb658",
+  "arquivo_local_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_3YETsdE8p1M_3YETsdE8p1M.mp4",
+  "titulo_highlight": "'I'M SORRY, I COULDN'T DO ANYTHING.' — Police Chases",
+  "contexto_anterior": "Cena inicia em t=129.4s. Contexto preparatório antes da ruptura em t=135.0s. Abertura com diálogo: \"I'm sorry, I couldn't do anything.\".",
+  "descricao_acontecimento": "Sequência de Police Chases em GTA VI com preparação e reação integradas.",
+  "climax": "[STATUS: VERIFICADO] Clímax em t=135.0s — Ruptura de energia e acontecimento principal da cena.",
+  "reacao_conclusao": "Resolução em t=144.0s após clímax de energia em t=135.0s. Conclusão com fala de reação: \"This player took a moment to appreciate the wildlife and hon\".",
+  "transcricao_completa": "I'm sorry, I couldn't do anything. | I think we just got up. | Watch out, Jack. | Here, see you in a bit. | This player took a moment to appreciate the wildlife and honestly, I don't blame them.",
+  "hook_sugerido": "'I'M SORRY, I COULDN'T DO ANYTHING.'",
+  "justificativa_selecao": "Intensidade Visual 92.0/100, Sonora 40.0/100, Surpresa 85.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 74.3/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "score_editorial": 79.1,
+  "retencao_audiencia": {
+    "tipo": "potencial_estimado",
+    "retencao_real_disponivel": false,
+    "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+    "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+    "score_potencial_retencao": 82.6,
+    "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+    "indicadores_estimados": {
+      "picos_audio_reacao": 40.0,
+      "mudancas_visuais_bruscas": 92.0,
+      "acontecimento_inesperado": 85.0,
+      "clareza_contexto": 90.0,
+      "ritmo_sem_zonas_mortas": 100.0
+    }
+  },
+  "classificacao_explicavel_8_criterios": {
+    "potencial_retencao": 82.6,
+    "forca_gancho_inicial": 75.4,
+    "intensidade_acontecimento": 66.0,
+    "clareza_contexto": 90.0,
+    "qualidade_climax": 67.0,
+    "forca_reacao_conclusao": 100.0,
+    "independencia_narrativa": 90.0,
+    "qualidade_audiovisual": 95.0
+  },
+  "orientacao_edicao": {
+    "layout": "SPLIT_OR_PIP_9_16",
+    "safe_zone_bottom_px": 380,
+    "target_lufs": -16.0,
+    "unsharp_filter": "3:3:0.5"
+  },
+  "elementos_audio_preservar": [
+    "Voz do streamer limpa de ruídos",
+    "Efeito sonoro do impacto / explosão",
+    "Reação vocal espontânea"
+  ],
+  "faixas_duracao": {
+    "15_20s": "126.0s a 144.0s (18.0s) — Corte dinâmico ultrarrápido para Reels",
+    "20_30s": "122.5s a 147.5s (25.0s) — Recomendado GG NO CHAT — Retenção Ouro",
+    "30_45s": "116.0s a 154.0s (38.0s) — Narrativa estendida com contexto completo",
+    "45_60s": "109.0s a 161.0s (52.0s) — Apenas se houver diálogo crucial"
+  }
+}

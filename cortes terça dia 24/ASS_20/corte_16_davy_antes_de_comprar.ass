@@ -1,0 +1,23 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.60,0:00:05.50,TikTokYellow,,0,0,0,,É UM BAGULHO POLÊMICO ISSO!
+Dialogue: 0,0:00:06.33,0:00:08.02,TikTokWhite,,0,0,0,,QUAL FOI A IDEIA DA ROCKSTAR?
+Dialogue: 0,0:00:08.18,0:00:10.75,TikTokYellow,,0,0,0,,EM RELAÇÃO AO COMBUSTÍVEL É O SEGUINTE:
+Dialogue: 0,0:00:11.21,0:00:13.52,TikTokWhite,,0,0,0,,O OBJETIVO NÃO É DEIXAR O NEGÓCIO CHATO!
+Dialogue: 0,0:00:13.63,0:00:17.19,TikTokYellow,,0,0,0,,ELES USAVAM A PALAVRA DIVERSÃO!
+Dialogue: 0,0:00:18.10,0:00:21.11,TikTokWhite,,0,0,0,,FUN! TEM QUE SER DIVERTIDO!
+Dialogue: 0,0:00:23.80,0:00:26.50,TikTokYellow,,0,0,0,,O JOGO TEM QUE SER DIVERTIDO!
+Dialogue: 0,0:00:27.39,0:00:30.60,TikTokWhite,,0,0,0,,NÃO É PRA TE ENCHER O SACO COM ISSO!
+Dialogue: 0,0:00:35.04,0:00:38.50,TikTokYellow,,0,0,0,,TANTO QUE AO LIGAR O CARRO, NEM MOSTRA
+Dialogue: 0,0:00:40.17,0:00:43.50,TikTokWhite,,0,0,0,,SÓ APARECE COMBUSTÍVEL QUANDO TÁ ACABANDO!

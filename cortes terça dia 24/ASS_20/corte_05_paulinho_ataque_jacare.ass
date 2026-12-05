@@ -1,0 +1,21 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.24,0:00:11.01,TikTokYellow,,0,0,0,,HOJE VAMOS ANDAR
+Dialogue: 0,0:00:11.40,0:00:13.50,TikTokWhite,,0,0,0,,E FAZER AS MISSÕES!
+Dialogue: 0,0:00:14.46,0:00:17.16,TikTokYellow,,0,0,0,,VAMOS FAZER TUDO CERTINHO
+Dialogue: 0,0:00:17.19,0:00:19.51,TikTokWhite,,0,0,0,,TÁ CHEIO DE GAMBÉ AQUI!
+Dialogue: 0,0:00:19.55,0:00:22.50,TikTokYellow,,0,0,0,,VAMOS GUARDAR O DINHEIRO
+Dialogue: 0,0:00:26.16,0:00:28.50,TikTokWhite,,0,0,0,,BOTA UMA PARTE ALI
+Dialogue: 0,0:00:35.82,0:00:37.46,TikTokYellow,,0,0,0,,TEM QUE FICAR NA MÃO
+Dialogue: 0,0:00:37.50,0:00:39.50,TikTokWhite,,0,0,0,,SE PRECISAR COMER UM TREM!

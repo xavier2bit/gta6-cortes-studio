@@ -1,0 +1,179 @@
+{
+  "corte_01": {
+    "file_size_mb": 35.1,
+    "duration_sec": 36.0,
+    "faces_detected_in_top_640": [
+      {
+        "x": 505,
+        "y": 185,
+        "w": 195,
+        "h": 295,
+        "score": 0.9277536869049072
+      }
+    ],
+    "face_count_top": 1,
+    "contact_sheet": "cortes quinta dia 26/CONFERIR\\corte_01-conferir.jpg"
+  },
+  "corte_02": {
+    "file_size_mb": 41.36,
+    "duration_sec": 40.0,
+    "faces_detected_in_top_640": [
+      {
+        "x": 505,
+        "y": 167,
+        "w": 197,
+        "h": 285,
+        "score": 0.9282717108726501
+      },
+      {
+        "x": 181,
+        "y": 192,
+        "w": 332,
+        "h": 428,
+        "score": 0.6199851632118225
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes quinta dia 26/CONFERIR\\corte_02-conferir.jpg"
+  },
+  "corte_03": {
+    "file_size_mb": 8.76,
+    "duration_sec": 38.0,
+    "faces_detected_in_top_640": [
+      {
+        "x": 538,
+        "y": 181,
+        "w": 186,
+        "h": 295,
+        "score": 0.9160065054893494
+      }
+    ],
+    "face_count_top": 1,
+    "contact_sheet": "cortes quinta dia 26/CONFERIR\\corte_03-conferir.jpg"
+  },
+  "corte_04": {
+    "file_size_mb": 33.03,
+    "duration_sec": 42.0,
+    "faces_detected_in_top_640": [
+      {
+        "x": 436,
+        "y": 148,
+        "w": 202,
+        "h": 309,
+        "score": 0.9245587587356567
+      },
+      {
+        "x": 183,
+        "y": 232,
+        "w": 273,
+        "h": 363,
+        "score": 0.6272470355033875
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes quinta dia 26/CONFERIR\\corte_04-conferir.jpg"
+  },
+  "corte_05": {
+    "file_size_mb": 17.43,
+    "duration_sec": 40.0,
+    "faces_detected_in_top_640": [
+      {
+        "x": 455,
+        "y": 168,
+        "w": 195,
+        "h": 314,
+        "score": 0.9262368679046631
+      }
+    ],
+    "face_count_top": 1,
+    "contact_sheet": "cortes quinta dia 26/CONFERIR\\corte_05-conferir.jpg"
+  },
+  "corte_06": {
+    "file_size_mb": 22.93,
+    "duration_sec": 40.0,
+    "faces_detected_in_top_640": [
+      {
+        "x": 482,
+        "y": 164,
+        "w": 198,
+        "h": 313,
+        "score": 0.922231137752533
+      }
+    ],
+    "face_count_top": 1,
+    "contact_sheet": "cortes quinta dia 26/CONFERIR\\corte_06-conferir.jpg"
+  },
+  "corte_07": {
+    "file_size_mb": 51.54,
+    "duration_sec": 42.0,
+    "faces_detected_in_top_640": [
+      {
+        "x": 222,
+        "y": 190,
+        "w": 149,
+        "h": 189,
+        "score": 0.943345844745636
+      },
+      {
+        "x": 804,
+        "y": 176,
+        "w": 155,
+        "h": 181,
+        "score": 0.916374146938324
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes quinta dia 26/CONFERIR\\corte_07-conferir.jpg"
+  },
+  "corte_08": {
+    "file_size_mb": 51.79,
+    "duration_sec": 42.0,
+    "faces_detected_in_top_640": [
+      {
+        "x": 259,
+        "y": 183,
+        "w": 147,
+        "h": 192,
+        "score": 0.9379755854606628
+      },
+      {
+        "x": 786,
+        "y": 167,
+        "w": 129,
+        "h": 173,
+        "score": 0.8951283693313599
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes quinta dia 26/CONFERIR\\corte_08-conferir.jpg"
+  },
+  "corte_09": {
+    "file_size_mb": 26.02,
+    "duration_sec": 42.0,
+    "faces_detected_in_top_640": [],
+    "face_count_top": 0,
+    "contact_sheet": "cortes quinta dia 26/CONFERIR\\corte_09-conferir.jpg"
+  },
+  "corte_10": {
+    "file_size_mb": 13.95,
+    "duration_sec": 38.0,
+    "faces_detected_in_top_640": [
+      {
+        "x": 113,
+        "y": 27,
+        "w": 307,
+        "h": 453,
+        "score": 0.9229893088340759
+      },
+      {
+        "x": 41,
+        "y": 68,
+        "w": 29,
+        "h": 32,
+        "score": 0.7391071319580078
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes quinta dia 26/CONFERIR\\corte_10-conferir.jpg"
+  }
+}

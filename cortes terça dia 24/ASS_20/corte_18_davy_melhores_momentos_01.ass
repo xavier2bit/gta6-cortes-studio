@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.85,0:00:01.73,TikTokYellow,,0,0,0,,E ESSA CENA
+Dialogue: 0,0:00:01.77,0:00:02.10,TikTokWhite,,0,0,0,,AÍ QUE A
+Dialogue: 0,0:00:02.14,0:00:02.64,TikTokYellow,,0,0,0,,GENTE VIU
+Dialogue: 0,0:00:09.33,0:00:10.20,TikTokWhite,,0,0,0,,JÁ
+Dialogue: 0,0:00:16.76,0:00:17.65,TikTokYellow,,0,0,0,,ESTOU
+Dialogue: 0,0:00:20.96,0:00:21.79,TikTokWhite,,0,0,0,,JOGANDO!
+Dialogue: 0,0:00:25.00,0:00:26.08,TikTokYellow,,0,0,0,,ESSA FOI A
+Dialogue: 0,0:00:26.12,0:00:27.32,TikTokWhite,,0,0,0,,MELHOR TRANSIÇÃO DE
+Dialogue: 0,0:00:27.35,0:00:28.17,TikTokYellow,,0,0,0,,CAXINICA E JÁ
+Dialogue: 0,0:00:28.21,0:00:28.66,TikTokWhite,,0,0,0,,VIRA A MINHA
+Dialogue: 0,0:00:28.69,0:00:29.28,TikTokYellow,,0,0,0,,VIDA!
+Dialogue: 0,0:00:30.03,0:00:31.29,TikTokWhite,,0,0,0,,QUE ISSO?

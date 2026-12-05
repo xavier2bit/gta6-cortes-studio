@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.34,Default,,0,0,0,,E AGORA
+Dialogue: 0,0:00:00.34,0:00:00.76,Accent,,0,0,0,,VELHO, É
+Dialogue: 0,0:00:00.76,0:00:00.96,Default,,0,0,0,,SÓ METER
+Dialogue: 0,0:00:00.96,0:00:01.26,Accent,,0,0,0,,O PÉ?
+Dialogue: 0,0:00:02.62,0:00:02.86,Default,,0,0,0,,TEM UM
+Dialogue: 0,0:00:02.86,0:00:03.74,Accent,,0,0,0,,BRAVADO BUFOLOLA
+Dialogue: 0,0:00:03.74,0:00:04.72,Default,,0,0,0,,FORA, LIMPO
+Dialogue: 0,0:00:04.72,0:00:04.88,Accent,,0,0,0,,E SEM
+Dialogue: 0,0:00:04.88,0:00:07.66,Default,,0,0,0,,REGISTRO. MANO,
+Dialogue: 0,0:00:07.84,0:00:08.40,Accent,,0,0,0,,SIMPLES ASSIM
+Dialogue: 0,0:00:08.40,0:00:08.70,Default,,0,0,0,,NO CARRO
+Dialogue: 0,0:00:08.70,0:00:09.04,Accent,,0,0,0,,DO FRANK
+Dialogue: 0,0:00:09.04,0:00:10.10,Default,,0,0,0,,LIMANO. CARACA,
+Dialogue: 0,0:00:10.34,0:00:11.96,Accent,,0,0,0,,LUCIA. VÁ
+Dialogue: 0,0:00:11.96,0:00:12.12,Default,,0,0,0,,ATÉ O
+Dialogue: 0,0:00:12.12,0:00:12.80,Accent,,0,0,0,,BANCO FLECA.
+Dialogue: 0,0:00:16.68,0:00:17.14,Default,,0,0,0,,MANO, EU
+Dialogue: 0,0:00:17.14,0:00:17.62,Accent,,0,0,0,,VOU SALTAR
+Dialogue: 0,0:00:17.62,0:00:18.04,Default,,0,0,0,,O BANCO,
+Dialogue: 0,0:00:18.08,0:00:18.58,Accent,,0,0,0,,GALERA. DE
+Dialogue: 0,0:00:18.58,0:00:19.06,Default,,0,0,0,,CHINHAVA DE
+Dialogue: 0,0:00:19.06,0:00:19.56,Accent,,0,0,0,,DEDO, MANO.
+Dialogue: 0,0:00:19.76,0:00:20.46,Default,,0,0,0,,TÁ, ANTES.
+Dialogue: 0,0:00:20.78,0:00:20.98,Accent,,0,0,0,,EU VOU
+Dialogue: 0,0:00:20.98,0:00:21.28,Default,,0,0,0,,TER QUE
+Dialogue: 0,0:00:21.28,0:00:22.26,Accent,,0,0,0,,PEGAR A
+Dialogue: 0,0:00:22.26,0:00:22.74,Default,,0,0,0,,ARMA, GALERA.
+Dialogue: 0,0:00:23.62,0:00:24.20,Accent,,0,0,0,,E TAMBÉM
+Dialogue: 0,0:00:24.20,0:00:24.62,Default,,0,0,0,,MELHORAR A
+Dialogue: 0,0:00:24.62,0:00:24.98,Accent,,0,0,0,,MINHA VIDA.
+Dialogue: 0,0:00:25.34,0:00:25.52,Default,,0,0,0,,SE NÃO
+Dialogue: 0,0:00:25.52,0:00:25.72,Accent,,0,0,0,,VAI DAR
+Dialogue: 0,0:00:25.72,0:00:26.20,Default,,0,0,0,,MUITO RUIM,
+Dialogue: 0,0:00:26.32,0:00:26.86,Accent,,0,0,0,,MANO. MUITO
+Dialogue: 0,0:00:26.86,0:00:27.36,Default,,0,0,0,,RUIM MESMO.
+Dialogue: 0,0:00:27.58,0:00:27.92,Accent,,0,0,0,,OLHA, EU
+Dialogue: 0,0:00:27.92,0:00:28.16,Default,,0,0,0,,NÃO VOU
+Dialogue: 0,0:00:28.16,0:00:28.64,Accent,,0,0,0,,DIRETO NO
+Dialogue: 0,0:00:28.64,0:00:29.12,Default,,0,0,0,,BANCO, TÁ,
+Dialogue: 0,0:00:29.20,0:00:31.54,Accent,,0,0,0,,GALERA? VAMOS
+Dialogue: 0,0:00:31.54,0:00:32.62,Default,,0,0,0,,TENTAR PEGAR
+Dialogue: 0,0:00:32.62,0:00:33.08,Accent,,0,0,0,,A ARMA?

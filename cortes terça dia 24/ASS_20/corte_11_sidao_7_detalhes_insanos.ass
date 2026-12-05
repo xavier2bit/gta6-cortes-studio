@@ -1,0 +1,67 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.46,TikTokYellow,,0,0,0,,GAME PLAY,
+Dialogue: 0,0:00:00.68,0:00:01.46,TikTokWhite,,0,0,0,,SEJA NO REALISMO
+Dialogue: 0,0:00:01.50,0:00:02.43,TikTokYellow,,0,0,0,,ALI GRÁFICO DA
+Dialogue: 0,0:00:02.48,0:00:03.06,TikTokWhite,,0,0,0,,COISA, OU DE
+Dialogue: 0,0:00:03.10,0:00:04.13,TikTokYellow,,0,0,0,,FÍSICA E TAL,
+Dialogue: 0,0:00:04.17,0:00:04.54,TikTokWhite,,0,0,0,,OU ATÉ NO
+Dialogue: 0,0:00:04.58,0:00:05.20,TikTokYellow,,0,0,0,,REALISMO EM RELAÇÃO
+Dialogue: 0,0:00:05.24,0:00:06.09,TikTokWhite,,0,0,0,,A MECÂNICA DE
+Dialogue: 0,0:00:06.13,0:00:07.24,TikTokYellow,,0,0,0,,GAMEPLAY MESMO. E
+Dialogue: 0,0:00:07.28,0:00:07.62,TikTokWhite,,0,0,0,,NÃO TEM COMO
+Dialogue: 0,0:00:07.66,0:00:08.92,TikTokYellow,,0,0,0,,A ROCKSTAR EXAGERA
+Dialogue: 0,0:00:08.96,0:00:09.52,TikTokWhite,,0,0,0,,NO NÍVEL DE
+Dialogue: 0,0:00:09.56,0:00:10.18,TikTokYellow,,0,0,0,,REALISMO DOS SEUS
+Dialogue: 0,0:00:10.22,0:00:10.59,TikTokWhite,,0,0,0,,JOGOS,
+Dialogue: 0,0:00:10.80,0:00:11.34,TikTokYellow,,0,0,0,,AS COISAS QUE
+Dialogue: 0,0:00:11.38,0:00:11.84,TikTokWhite,,0,0,0,,VAMOS VER AQUI
+Dialogue: 0,0:00:11.88,0:00:12.78,TikTokYellow,,0,0,0,,JUNTOS HOJE, A
+Dialogue: 0,0:00:12.82,0:00:13.18,TikTokWhite,,0,0,0,,GENTE NUNCA VIU
+Dialogue: 0,0:00:13.22,0:00:14.16,TikTokYellow,,0,0,0,,NENHUM OUTRO JOGO
+Dialogue: 0,0:00:14.19,0:00:15.45,TikTokWhite,,0,0,0,,NESSE MESMO PATAMAR.
+Dialogue: 0,0:00:15.80,0:00:16.60,TikTokYellow,,0,0,0,,JÁ SE INSCREVE
+Dialogue: 0,0:00:16.64,0:00:17.08,TikTokWhite,,0,0,0,,NO CANAL QUE
+Dialogue: 0,0:00:17.12,0:00:17.32,TikTokYellow,,0,0,0,,A GENTE VAI
+Dialogue: 0,0:00:17.23,0:00:17.90,TikTokWhite,,0,0,0,,FAZER UMA COBERTURA
+Dialogue: 0,0:00:17.94,0:00:18.60,TikTokYellow,,0,0,0,,BEM LEGAL DO
+Dialogue: 0,0:00:18.64,0:00:19.40,TikTokWhite,,0,0,0,,GTA VI, JÁ
+Dialogue: 0,0:00:19.44,0:00:20.32,TikTokYellow,,0,0,0,,ESTAMOS FAZENDO, NÉ?
+Dialogue: 0,0:00:20.35,0:00:20.66,TikTokWhite,,0,0,0,,JÁ FIZ MEU
+Dialogue: 0,0:00:20.69,0:00:21.62,TikTokYellow,,0,0,0,,REACT AÍ, DO
+Dialogue: 0,0:00:21.66,0:00:22.42,TikTokWhite,,0,0,0,,LL ESTENDIDO, VAI
+Dialogue: 0,0:00:22.46,0:00:22.94,TikTokYellow,,0,0,0,,LÁ ASSISTIR,
+Dialogue: 0,0:00:23.17,0:00:23.85,TikTokWhite,,0,0,0,,ENTÃO SE INSCREVE,
+Dialogue: 0,0:00:23.89,0:00:24.48,TikTokYellow,,0,0,0,,ATIVE O SININHO,
+Dialogue: 0,0:00:24.78,0:00:25.28,TikTokWhite,,0,0,0,,DEIXA O LIKE
+Dialogue: 0,0:00:25.32,0:00:26.24,TikTokYellow,,0,0,0,,E VAMOS LÁ,
+Dialogue: 0,0:00:26.57,0:00:27.08,TikTokWhite,,0,0,0,,COMEÇANDO COM O
+Dialogue: 0,0:00:27.12,0:00:28.17,TikTokYellow,,0,0,0,,PRIMEIRO DETALHE QUE
+Dialogue: 0,0:00:28.21,0:00:28.82,TikTokWhite,,0,0,0,,FAZ NA VERDADE
+Dialogue: 0,0:00:28.85,0:00:30.00,TikTokYellow,,0,0,0,,RESSALTAR TODOS OS
+Dialogue: 0,0:00:30.03,0:00:30.76,TikTokWhite,,0,0,0,,OUTROS AQUI DA
+Dialogue: 0,0:00:30.80,0:00:31.26,TikTokYellow,,0,0,0,,LISTA,
+Dialogue: 0,0:00:31.46,0:00:31.98,TikTokWhite,,0,0,0,,QUE É A
+Dialogue: 0,0:00:32.02,0:00:33.34,TikTokYellow,,0,0,0,,ILUMINAÇÃO DE GTA
+Dialogue: 0,0:00:33.38,0:00:34.32,TikTokWhite,,0,0,0,,VI, UMA DAS
+Dialogue: 0,0:00:34.35,0:00:35.25,TikTokYellow,,0,0,0,,MAIS E ALISTAS
+Dialogue: 0,0:00:35.29,0:00:35.70,TikTokWhite,,0,0,0,,QUE EU JÁ
+Dialogue: 0,0:00:35.74,0:00:37.02,TikTokYellow,,0,0,0,,VI EM VIDEOGAME,
+Dialogue: 0,0:00:37.11,0:00:37.64,TikTokWhite,,0,0,0,,COMO A LUZ
+Dialogue: 0,0:00:37.67,0:00:38.32,TikTokYellow,,0,0,0,,E A SOMBRA
+Dialogue: 0,0:00:38.35,0:00:39.25,TikTokWhite,,0,0,0,,SE COMPORTAM NESSE
+Dialogue: 0,0:00:39.29,0:00:39.88,TikTokYellow,,0,0,0,,JOGO É COISA
+Dialogue: 0,0:00:39.92,0:00:40.71,TikTokWhite,,0,0,0,,DE OUTRO MUNDO,
+Dialogue: 0,0:00:40.75,0:00:41.32,TikTokYellow,,0,0,0,,JÁ VEI ISSO
+Dialogue: 0,0:00:41.35,0:00:41.84,TikTokWhite,,0,0,0,,QUANDO A GAMEPLAY,

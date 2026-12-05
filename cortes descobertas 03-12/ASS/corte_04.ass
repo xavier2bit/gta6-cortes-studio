@@ -1,0 +1,78 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.92,Default,,0,0,0,,CALMA, ACABA
+Dialogue: 0,0:00:00.94,0:00:01.16,Accent,,0,0,0,,NO CORRE
+Dialogue: 0,0:00:01.18,0:00:01.62,Default,,0,0,0,,MUITO NÃO,
+Dialogue: 0,0:00:01.72,0:00:02.02,Accent,,0,0,0,,CORRE MUITO
+Dialogue: 0,0:00:02.04,0:00:02.74,Default,,0,0,0,,NÃO. CARA,
+Dialogue: 0,0:00:02.82,0:00:02.96,Accent,,0,0,0,,ATÉ EU
+Dialogue: 0,0:00:02.98,0:00:03.26,Default,,0,0,0,,VER ELE
+Dialogue: 0,0:00:03.28,0:00:03.90,Accent,,0,0,0,,CORRER RÁPIDO
+Dialogue: 0,0:00:03.92,0:00:04.56,Default,,0,0,0,,E IR
+Dialogue: 0,0:00:04.58,0:00:05.04,Accent,,0,0,0,,DE ARRASTA,
+Dialogue: 0,0:00:05.10,0:00:05.34,Default,,0,0,0,,TÁ LIGADO?
+Dialogue: 0,0:00:05.52,0:00:05.82,Accent,,0,0,0,,DÁ PRA
+Dialogue: 0,0:00:05.84,0:00:06.40,Default,,0,0,0,,DESCER AQUI,
+Dialogue: 0,0:00:06.44,0:00:07.34,Accent,,0,0,0,,OLHA COMO
+Dialogue: 0,0:00:07.36,0:00:07.74,Default,,0,0,0,,É, MANO.
+Dialogue: 0,0:00:07.98,0:00:08.28,Accent,,0,0,0,,OLHA QUE
+Dialogue: 0,0:00:08.30,0:00:08.68,Default,,0,0,0,,LOUCO, NÉ,
+Dialogue: 0,0:00:08.76,0:00:09.00,Accent,,0,0,0,,COMO É,
+Dialogue: 0,0:00:09.08,0:00:09.40,Default,,0,0,0,,COMO É
+Dialogue: 0,0:00:09.42,0:00:09.64,Accent,,0,0,0,,EM CIMA.
+Dialogue: 0,0:00:10.10,0:00:11.18,Default,,0,0,0,,TRILHOS GIGANTES,
+Dialogue: 0,0:00:11.38,0:00:11.66,Accent,,0,0,0,,CARA, OLHA
+Dialogue: 0,0:00:11.68,0:00:12.60,Default,,0,0,0,,AÍ. DÁ
+Dialogue: 0,0:00:12.62,0:00:13.18,Accent,,0,0,0,,PRA ENTRAR
+Dialogue: 0,0:00:13.20,0:00:13.66,Default,,0,0,0,,DENTRO DO
+Dialogue: 0,0:00:13.68,0:00:14.56,Accent,,0,0,0,,TETO RETRÁTIO,
+Dialogue: 0,0:00:14.64,0:00:15.08,Default,,0,0,0,,MEU DEUS.
+Dialogue: 0,0:00:15.50,0:00:16.26,Accent,,0,0,0,,AGORA EU
+Dialogue: 0,0:00:16.28,0:00:17.16,Default,,0,0,0,,GOSTEI. OLHA
+Dialogue: 0,0:00:17.18,0:00:18.32,Accent,,0,0,0,,ISSO, QUE
+Dialogue: 0,0:00:18.34,0:00:19.36,Default,,0,0,0,,LEGAL, CARA.
+Dialogue: 0,0:00:20.44,0:00:21.32,Accent,,0,0,0,,OLHA MASSA,
+Dialogue: 0,0:00:21.34,0:00:22.96,Default,,0,0,0,,MASSA. A
+Dialogue: 0,0:00:22.98,0:00:23.60,Accent,,0,0,0,,MAQUINONA,
+Dialogue: 0,0:00:23.70,0:00:25.18,Default,,0,0,0,,CARA, VELHO.
+Dialogue: 0,0:00:25.58,0:00:25.86,Accent,,0,0,0,,NOSSA, EU
+Dialogue: 0,0:00:25.88,0:00:26.24,Default,,0,0,0,,NÃO FAZIA
+Dialogue: 0,0:00:26.26,0:00:26.38,Accent,,0,0,0,,A MENOR
+Dialogue: 0,0:00:26.40,0:00:26.88,Default,,0,0,0,,IDEIA DE
+Dialogue: 0,0:00:26.90,0:00:27.44,Accent,,0,0,0,,COMO ERA
+Dialogue: 0,0:00:27.46,0:00:27.88,Default,,0,0,0,,ISSO, MANO.
+Dialogue: 0,0:00:27.90,0:00:28.20,Accent,,0,0,0,,DE COMO
+Dialogue: 0,0:00:28.22,0:00:28.96,Default,,0,0,0,,FUNCIONAVA ESSE
+Dialogue: 0,0:00:28.98,0:00:29.44,Accent,,0,0,0,,TIPO DE
+Dialogue: 0,0:00:29.46,0:00:30.18,Default,,0,0,0,,TECNOLOGIA DE
+Dialogue: 0,0:00:30.20,0:00:30.70,Accent,,0,0,0,,TETO AQUI,
+Dialogue: 0,0:00:30.78,0:00:30.94,Default,,0,0,0,,É UM
+Dialogue: 0,0:00:30.96,0:00:31.44,Accent,,0,0,0,,MOTOR MESMO
+Dialogue: 0,0:00:31.46,0:00:32.66,Default,,0,0,0,,QUE PASSA
+Dialogue: 0,0:00:32.68,0:00:32.94,Accent,,0,0,0,,AO BICHO
+Dialogue: 0,0:00:32.96,0:00:33.14,Default,,0,0,0,,DE CIMA
+Dialogue: 0,0:00:33.16,0:00:33.36,Accent,,0,0,0,,DE UM
+Dialogue: 0,0:00:33.38,0:00:33.86,Default,,0,0,0,,TRILHO, NÉ.
+Dialogue: 0,0:00:34.80,0:00:35.12,Accent,,0,0,0,,SÓ QUE
+Dialogue: 0,0:00:35.14,0:00:35.72,Default,,0,0,0,,SÃO VÁRIOS
+Dialogue: 0,0:00:35.74,0:00:37.12,Accent,,0,0,0,,PONTOS, Ó,
+Dialogue: 0,0:00:37.22,0:00:37.36,Default,,0,0,0,,QUE ELE
+Dialogue: 0,0:00:37.38,0:00:37.90,Accent,,0,0,0,,PUXA, Ó.
+Dialogue: 0,0:00:38.18,0:00:38.58,Default,,0,0,0,,EU ACHO
+Dialogue: 0,0:00:38.60,0:00:38.82,Accent,,0,0,0,,QUE TODA
+Dialogue: 0,0:00:38.84,0:00:39.72,Default,,0,0,0,,AQUELA BRECHA,
+Dialogue: 0,0:00:39.80,0:00:40.64,Accent,,0,0,0,,TALVEZ A
+Dialogue: 0,0:00:40.66,0:00:41.10,Default,,0,0,0,,GENTE CONSIGA
+Dialogue: 0,0:00:41.12,0:00:41.44,Accent,,0,0,0,,OLHAR O
+Dialogue: 0,0:00:41.46,0:00:41.86,Default,,0,0,0,,ESTÁDIO.

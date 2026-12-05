@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.80,0:00:02.80,TikTokYellow,,0,0,0,,A CECÍLIA, LÍDER DA CELLERICA,
+Dialogue: 0,0:00:02.85,0:00:04.90,TikTokWhite,,0,0,0,,PRECISA DE AJUDA COM UM PROBLEMA!
+Dialogue: 0,0:00:04.95,0:00:06.80,TikTokYellow,,0,0,0,,ACHAMOS O DEPÓSITO SECRETO!
+Dialogue: 0,0:00:07.00,0:00:09.20,TikTokWhite,,0,0,0,,ESSA FACÇÃO CONTROLA TUDO
+Dialogue: 0,0:00:09.25,0:00:11.50,TikTokYellow,,0,0,0,,NOS BASTIDORES DE LEONIDA!
+Dialogue: 0,0:00:11.55,0:00:13.80,TikTokWhite,,0,0,0,,OLHA A ESTRUTURA DO GALPÃO!
+Dialogue: 0,0:00:14.00,0:00:16.20,TikTokYellow,,0,0,0,,O NÍVEL DE DETALHE DA MISSÃO
+Dialogue: 0,0:00:16.25,0:00:18.50,TikTokWhite,,0,0,0,,É COISA DE CINEMA!
+Dialogue: 0,0:00:19.00,0:00:21.20,TikTokYellow,,0,0,0,,A CELLERICA VAI SER ALIADA
+Dialogue: 0,0:00:21.25,0:00:23.50,TikTokWhite,,0,0,0,,OU INIMIGA DO JASON?
+Dialogue: 0,0:00:24.00,0:00:26.50,TikTokYellow,,0,0,0,,DEIXA SUA OPINIÃO
+Dialogue: 0,0:00:26.55,0:00:28.50,TikTokWhite,,0,0,0,,AQUI NOS COMENTÁRIOS!

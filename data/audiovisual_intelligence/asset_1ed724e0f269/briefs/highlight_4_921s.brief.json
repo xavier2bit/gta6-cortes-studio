@@ -1,0 +1,68 @@
+{
+  "brief_id": "brief_asset_1ed724e0f269_4",
+  "asset_id": "asset_1ed724e0f269",
+  "origem_autorizada": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_xKx6lR17rm0_xKx6lR17rm0.mp4",
+  "duracao_total_origem_segundos": 1174.26,
+  "in_point": 921.61,
+  "out_point": 942.62,
+  "duration": 21.01,
+  "duracao_corte_segundos": 21.01,
+  "climax_point": 928,
+  "category": "Fails",
+  "highlight_score": 69.1,
+  "hook_title": "MOMENTO VIRAL: REAÇÃO AO VIVO",
+  "justificativa": "Intensidade Visual 45.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 57.6/100, Sem Contexto 90.0/100. Motivo: Morte do jogador ou falha catastrófica confirmada por desaturação da tela.",
+  "video_original_id": "asset_1ed724e0f269",
+  "arquivo_local_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_xKx6lR17rm0_xKx6lR17rm0.mp4",
+  "titulo_highlight": "MOMENTO VIRAL: REAÇÃO AO VIVO — Fails",
+  "contexto_anterior": "Cena inicia em t=921.6s. Contexto preparatório antes da ruptura em t=928.0s. Abertura com diálogo: \"Jack.\".",
+  "descricao_acontecimento": "Sequência de Fails em GTA VI com preparação e reação integradas.",
+  "climax": "[STATUS: VERIFICADO] Clímax em t=928.0s — Ruptura de energia e acontecimento principal da cena.",
+  "reacao_conclusao": "Resolução em t=942.6s após clímax de energia em t=928.0s. Conclusão com fala de reação: \"He's still pretty young.\".",
+  "transcricao_completa": "Jack. | Jack? | Dude, fuck. | Uh-huh. | And one call from Jack, he's all. | He was everyone. | My mom. | And this will prove they ran away from him. | And he only met him when he was in prison. | Of course, the correctional. | He's the good scene when family days sometimes. | I'm going to get out. | Yeah. | He's still pretty young.",
+  "hook_sugerido": "MOMENTO VIRAL: REAÇÃO AO VIVO",
+  "justificativa_selecao": "Intensidade Visual 45.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 57.6/100, Sem Contexto 90.0/100. Motivo: Morte do jogador ou falha catastrófica confirmada por desaturação da tela.",
+  "score_editorial": 69.1,
+  "retencao_audiencia": {
+    "tipo": "potencial_estimado",
+    "retencao_real_disponivel": false,
+    "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+    "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+    "score_potencial_retencao": 78.3,
+    "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+    "indicadores_estimados": {
+      "picos_audio_reacao": 40.0,
+      "mudancas_visuais_bruscas": 45.0,
+      "acontecimento_inesperado": 92.0,
+      "clareza_contexto": 90.0,
+      "ritmo_sem_zonas_mortas": 100.0
+    }
+  },
+  "classificacao_explicavel_8_criterios": {
+    "potencial_retencao": 78.3,
+    "forca_gancho_inicial": 54.2,
+    "intensidade_acontecimento": 42.5,
+    "clareza_contexto": 90.0,
+    "qualidade_climax": 71.2,
+    "forca_reacao_conclusao": 100.0,
+    "independencia_narrativa": 90.0,
+    "qualidade_audiovisual": 95.0
+  },
+  "orientacao_edicao": {
+    "layout": "SPLIT_OR_PIP_9_16",
+    "safe_zone_bottom_px": 380,
+    "target_lufs": -16.0,
+    "unsharp_filter": "3:3:0.5"
+  },
+  "elementos_audio_preservar": [
+    "Voz do streamer limpa de ruídos",
+    "Efeito sonoro do impacto / explosão",
+    "Reação vocal espontânea"
+  ],
+  "faixas_duracao": {
+    "15_20s": "919.0s a 937.0s (18.0s) — Corte dinâmico ultrarrápido para Reels",
+    "20_30s": "915.5s a 940.5s (25.0s) — Recomendado GG NO CHAT — Retenção Ouro",
+    "30_45s": "909.0s a 947.0s (38.0s) — Narrativa estendida com contexto completo",
+    "45_60s": "902.0s a 954.0s (52.0s) — Apenas se houver diálogo crucial"
+  }
+}

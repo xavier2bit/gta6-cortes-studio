@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #8: 'OKAY, WE'RE ON THE RUNWAY.'",
+  "2_categoria": "GTA VI Chaos",
+  "3_timestamp_inicial_final": "754.50s até 772.00s",
+  "4_duracao_sugerida": "17.5 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (GTA VI Chaos) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] ''OKAY, WE'RE ON THE RUNWAY.'' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=758.0s — Ruptura de energia e acontecimento principal da cena.",
+  "8_desfecho": "Resolução em t=772.0s após clímax de energia em t=758.0s. Conclusão com fala de reação: \"We lost our landing gear.\".",
+  "9_falas_relevantes": "\"Okay, we're on the runway.\" (754.9s) | \"Go!\" (757.77s) | \"Pull up!\" (758.21s) | \"Okay, we're off the ground.\" (764.48s) | \"We have no wheels on our plane, by the way.\" (766.5s) | \"We lost our landing gear.\" (768.46s)",
+  "10_eventos_sonoros": "loud_burst (757.35s) | loud_burst (757.6s) | scream_or_shout (757.85s) | scream_or_shout (758.1s) | loud_burst (766.35s) | pausa_ou_silencio (772.0s)",
+  "11_eventos_visuais": "mudanca_de_cena (722.17s) | mudanca_de_cena (769.77s) | movimentacao_intensa (771.0s) | explosao_ou_clarao (771.0s) | dano_critico_vida (754.0s) | dano_critico_vida (755.5s) | dano_critico_vida (756.0s) | dano_critico_vida (757.5s) | dano_critico_vida (758.0s) | dano_critico_vida (759.5s) | dano_critico_vida (760.0s) | dano_critico_vida (761.5s) | dano_critico_vida (762.0s) | dano_critico_vida (763.5s) | dano_critico_vida (764.0s) | dano_critico_vida (765.5s) | dano_critico_vida (766.0s) | dano_critico_vida (767.5s) | dano_critico_vida (768.0s) | dano_critico_vida (769.5s)",
+  "12_highlight_score": 90.6,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 92.0/100, Sonora 90.0/100, Surpresa 85.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 89.3/100, Sem Contexto 90.0/100. Motivo: Combinação de explosões visuais com movimentação caótica em alta velocidade.",
+  "14_confianca_da_analise": "MÉDIA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 754.50s (alinhado a pausa). Ponto ótimo de saída: 772.00s (após o desfecho). Não cortar antes de 758.00s."
+}

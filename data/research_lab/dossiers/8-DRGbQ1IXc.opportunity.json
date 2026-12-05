@@ -1,0 +1,86 @@
+{
+  "id": "8-DRGbQ1IXc",
+  "url": "https://www.youtube.com/watch?v=8-DRGbQ1IXc",
+  "titulo_original": "GTA 6 – CRAZY 5-Star Police Chase & Rampage at Vice Ocean Beach!",
+  "canal": "Champs Network",
+  "nivel_profundidade_dados": "APENAS TÍTULO E DESCRIÇÃO (METADADOS PÚBLICOS)",
+  "declaracao_epistemologica": "Esta ficha é estritamente preliminar baseada em metadados públicos da API. O modelo NÃO assistiu ao vídeo. Fatos visuais e sonoros exigem decodificação de frames.",
+  "ponto_1_o_que_acontece": "[STATUS: INFERIDA] Registro baseado estritamente no texto do título ('GTA 6 – CRAZY 5-Star Police Chase & Rampage at Vice Ocean Beach!') e descrição pública. AVISO: O stream de vídeo NÃO foi baixado nem assistido frame a frame. Nenhuma ação de tela ou reação foi observada diretamente.",
+  "ponto_2_categoria": {
+    "categoria_atribuida": "Epic Moments",
+    "confianca": 0.95,
+    "tipo_de_conteudo": "Tipo não identificado",
+    "confianca_tipo": 0.7,
+    "motivo_tipo": "Tipificação baseada em regras léxicas.",
+    "alerta_editorial": null,
+    "palavras_chave_detectadas": [
+      "epic",
+      "cinematic",
+      "Lucia",
+      "Jason",
+      "CINEMATIC"
+    ]
+  },
+  "ponto_3_metricas_disponiveis": {
+    "reais_confirmadas": {
+      "visualizacoes": 6280205,
+      "curtidas": 20955,
+      "comentarios": 2500,
+      "duracao_segundos": 523.0,
+      "inscritos_canal": 733000,
+      "data_publicacao": "20261118",
+      "timestamp_utc": 1795022262,
+      "idade_dias": 4.2,
+      "dentro_periodo_30d": true,
+      "orientacao_status": "FORMATO_DESCONHECIDO",
+      "largura_pixel": null,
+      "altura_pixel": null,
+      "aspect_ratio": null
+    },
+    "estimadas_calculadas": {
+      "score_oportunidade": 91.2,
+      "score_popularidade": 77.3,
+      "score_desempenho_relativo": 91.2,
+      "classificacao_desempenho": "Destaque de crescimento",
+      "pesos_oportunidade": "25% Recência + 25% Superação Canal + 20% Velocidade + 15% Relevância + 15% Qualidade",
+      "pesos_popularidade": "70% Volume Views + 30% Taxa Engajamento",
+      "taxa_engajamento_observavel": 0.0037,
+      "razao_views_por_inscrito": 8.568,
+      "media_historica_views_hora": 61601.75,
+      "velocidade_crescimento_real_vph": "NÃO DISPONÍVEL (requer 2+ snapshots)",
+      "qualidade_dados_pct": 100.0
+    },
+    "dados_ausentes_na_fonte": [
+      "dimensoes_pixel"
+    ]
+  },
+  "ponto_4_desempenho_relativo": "[STATUS: INFERIDA] Superou o canal (8.57x inscritos). Indicador favorável de recomendação algorítmica.",
+  "ponto_5_elementos_curiosidade": [
+    "[STATUS: INFERIDA] Gatilhos léxicos identificados no título: epic, cinematic, Lucia, Jason, CINEMATIC",
+    "[STATUS: INFERIDA] Promessa textual de clímax ou novidade no nicho de gameplay",
+    "[STATUS: VERIFICADA] Duração longa de 523s (8.7 min). Requer decupagem/seleção de trecho de 20-60s para formato vertical."
+  ],
+  "ponto_6_potencial_corte_vertical": {
+    "classificacao_desempenho": "Destaque de crescimento",
+    "score_oportunidade": 91.2,
+    "score_popularidade": 77.3,
+    "orientacao_status": "FORMATO_DESCONHECIDO",
+    "dimensoes_pixel": "NÃO DISPONÍVEL (extração flat)",
+    "layout_sugerido": {
+      "tipo_layout": "SPLIT_WEBCAM_GAMEPLAY",
+      "proporcao": "9:16 (1080x1920)",
+      "estrutura": "Webcam no terço superior (30%), Gameplay dominante nos dois terços inferiores (70%) com crop dinâmico.",
+      "justificativa": "A presença da reação do streamer (Champs Network) agrega valor de entretenimento ao clipe."
+    },
+    "gancho_visual_frame_zero": "[STATUS: NÃO DISPONÍVEL] Gancho visual no frame zero requer download e decodificação dos frames reais.",
+    "desfecho_climax": "[STATUS: NÃO DISPONÍVEL] Desfecho exato e clímax da cena não verificáveis sem inspeção direta do vídeo."
+  },
+  "ponto_7_informacoes_a_verificar": [
+    "Download do stream e inspeção visual do frame zero para determinar gancho real",
+    "Checagem visual para confirmar ausência de marcas d'água de terceiros invasivas",
+    "Verificação de procedência e licença: assegurar que o conteúdo pode ser adaptado editorialmente",
+    "Avaliação da trilha de áudio (substituição obrigatória de músicas com copyright por SFX procedural)",
+    "Confirmação de que o clímax anunciado no título ocorre de fato no vídeo"
+  ],
+  "gerado_em_utc": "2026-11-22T23:14:36.562525+00:00"
+}

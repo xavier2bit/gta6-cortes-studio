@@ -1,0 +1,421 @@
+{
+  "corte_01": {
+    "file_size_mb": 28.99,
+    "duration_sec": 36.0,
+    "faces_detected_top": [
+      {
+        "x": 459,
+        "y": 149,
+        "w": 192,
+        "h": 248,
+        "score": 0.9448509216308594
+      },
+      {
+        "x": 227,
+        "y": 166,
+        "w": 21,
+        "h": 29,
+        "score": 0.5850503444671631
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_01-conferir.jpg"
+  },
+  "corte_02": {
+    "file_size_mb": 33.16,
+    "duration_sec": 38.0,
+    "faces_detected_top": [
+      {
+        "x": 469,
+        "y": 151,
+        "w": 194,
+        "h": 251,
+        "score": 0.9549238085746765
+      },
+      {
+        "x": 228,
+        "y": 166,
+        "w": 22,
+        "h": 30,
+        "score": 0.6073682308197021
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_02-conferir.jpg"
+  },
+  "corte_03": {
+    "file_size_mb": 33.83,
+    "duration_sec": 40.0,
+    "faces_detected_top": [
+      {
+        "x": 473,
+        "y": 179,
+        "w": 191,
+        "h": 245,
+        "score": 0.9493036866188049
+      },
+      {
+        "x": 228,
+        "y": 166,
+        "w": 22,
+        "h": 30,
+        "score": 0.6231001615524292
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_03-conferir.jpg"
+  },
+  "corte_04": {
+    "file_size_mb": 32.08,
+    "duration_sec": 38.0,
+    "faces_detected_top": [
+      {
+        "x": 493,
+        "y": 163,
+        "w": 197,
+        "h": 250,
+        "score": 0.9517938494682312
+      },
+      {
+        "x": 227,
+        "y": 166,
+        "w": 22,
+        "h": 30,
+        "score": 0.5647864937782288
+      },
+      {
+        "x": 341,
+        "y": 169,
+        "w": 20,
+        "h": 27,
+        "score": 0.5612080097198486
+      }
+    ],
+    "face_count_top": 3,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_04-conferir.jpg"
+  },
+  "corte_05": {
+    "file_size_mb": 36.33,
+    "duration_sec": 35.0,
+    "faces_detected_top": [
+      {
+        "x": 476,
+        "y": 161,
+        "w": 191,
+        "h": 259,
+        "score": 0.9450438022613525
+      },
+      {
+        "x": 228,
+        "y": 168,
+        "w": 21,
+        "h": 28,
+        "score": 0.5859192609786987
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_05-conferir.jpg"
+  },
+  "corte_06": {
+    "file_size_mb": 11.13,
+    "duration_sec": 42.0,
+    "faces_detected_top": [
+      {
+        "x": 444,
+        "y": 171,
+        "w": 193,
+        "h": 256,
+        "score": 0.916065514087677
+      }
+    ],
+    "face_count_top": 1,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_06-conferir.jpg"
+  },
+  "corte_07": {
+    "file_size_mb": 28.52,
+    "duration_sec": 40.0,
+    "faces_detected_top": [
+      {
+        "x": 472,
+        "y": 171,
+        "w": 194,
+        "h": 264,
+        "score": 0.9432752728462219
+      }
+    ],
+    "face_count_top": 1,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_07-conferir.jpg"
+  },
+  "corte_08": {
+    "file_size_mb": 24.76,
+    "duration_sec": 38.0,
+    "faces_detected_top": [
+      {
+        "x": 472,
+        "y": 183,
+        "w": 194,
+        "h": 266,
+        "score": 0.9357882142066956
+      }
+    ],
+    "face_count_top": 1,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_08-conferir.jpg"
+  },
+  "corte_09": {
+    "file_size_mb": 7.16,
+    "duration_sec": 42.0,
+    "faces_detected_top": [
+      {
+        "x": 511,
+        "y": 184,
+        "w": 185,
+        "h": 250,
+        "score": 0.9300743341445923
+      }
+    ],
+    "face_count_top": 1,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_09-conferir.jpg"
+  },
+  "corte_10": {
+    "file_size_mb": 4.9,
+    "duration_sec": 40.0,
+    "faces_detected_top": [
+      {
+        "x": 490,
+        "y": 168,
+        "w": 182,
+        "h": 260,
+        "score": 0.9423252940177917
+      }
+    ],
+    "face_count_top": 1,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_10-conferir.jpg"
+  },
+  "corte_11": {
+    "file_size_mb": 37.68,
+    "duration_sec": 38.0,
+    "faces_detected_top": [
+      {
+        "x": 518,
+        "y": 254,
+        "w": 252,
+        "h": 348,
+        "score": 0.9429265856742859
+      },
+      {
+        "x": 783,
+        "y": 287,
+        "w": 57,
+        "h": 90,
+        "score": 0.6493209004402161
+      },
+      {
+        "x": 21,
+        "y": 111,
+        "w": 15,
+        "h": 18,
+        "score": 0.605164647102356
+      }
+    ],
+    "face_count_top": 3,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_11-conferir.jpg"
+  },
+  "corte_12": {
+    "file_size_mb": 50.03,
+    "duration_sec": 42.0,
+    "faces_detected_top": [
+      {
+        "x": 474,
+        "y": 294,
+        "w": 254,
+        "h": 317,
+        "score": 0.9434557557106018
+      },
+      {
+        "x": 786,
+        "y": 290,
+        "w": 58,
+        "h": 80,
+        "score": 0.8977169394493103
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_12-conferir.jpg"
+  },
+  "corte_13": {
+    "file_size_mb": 37.39,
+    "duration_sec": 40.0,
+    "faces_detected_top": [
+      {
+        "x": 456,
+        "y": 266,
+        "w": 251,
+        "h": 339,
+        "score": 0.9410611391067505
+      },
+      {
+        "x": 786,
+        "y": 293,
+        "w": 53,
+        "h": 73,
+        "score": 0.8986452221870422
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_13-conferir.jpg"
+  },
+  "corte_14": {
+    "file_size_mb": 47.23,
+    "duration_sec": 36.0,
+    "faces_detected_top": [
+      {
+        "x": 508,
+        "y": 289,
+        "w": 256,
+        "h": 326,
+        "score": 0.9385509490966797
+      },
+      {
+        "x": 782,
+        "y": 277,
+        "w": 61,
+        "h": 101,
+        "score": 0.7739148736000061
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_14-conferir.jpg"
+  },
+  "corte_15": {
+    "file_size_mb": 40.62,
+    "duration_sec": 38.0,
+    "faces_detected_top": [
+      {
+        "x": 457,
+        "y": 277,
+        "w": 261,
+        "h": 360,
+        "score": 0.933955729007721
+      },
+      {
+        "x": 786,
+        "y": 290,
+        "w": 56,
+        "h": 76,
+        "score": 0.8977479934692383
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_15-conferir.jpg"
+  },
+  "corte_16": {
+    "file_size_mb": 7.82,
+    "duration_sec": 42.0,
+    "faces_detected_top": [
+      {
+        "x": 157,
+        "y": 144,
+        "w": 149,
+        "h": 206,
+        "score": 0.943048357963562
+      },
+      {
+        "x": 728,
+        "y": 104,
+        "w": 150,
+        "h": 178,
+        "score": 0.9160152077674866
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_16-conferir.jpg"
+  },
+  "corte_17": {
+    "file_size_mb": 24.24,
+    "duration_sec": 44.0,
+    "faces_detected_top": [
+      {
+        "x": 216,
+        "y": 190,
+        "w": 152,
+        "h": 195,
+        "score": 0.9360347390174866
+      },
+      {
+        "x": 709,
+        "y": 172,
+        "w": 142,
+        "h": 168,
+        "score": 0.7623007297515869
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_17-conferir.jpg"
+  },
+  "corte_18": {
+    "file_size_mb": 19.22,
+    "duration_sec": 40.0,
+    "faces_detected_top": [
+      {
+        "x": 242,
+        "y": 155,
+        "w": 150,
+        "h": 201,
+        "score": 0.943729043006897
+      },
+      {
+        "x": 745,
+        "y": 179,
+        "w": 119,
+        "h": 151,
+        "score": 0.8764070868492126
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_18-conferir.jpg"
+  },
+  "corte_19": {
+    "file_size_mb": 25.3,
+    "duration_sec": 40.0,
+    "faces_detected_top": [
+      {
+        "x": 497,
+        "y": 181,
+        "w": 195,
+        "h": 302,
+        "score": 0.9354885816574097
+      },
+      {
+        "x": 176,
+        "y": 190,
+        "w": 339,
+        "h": 430,
+        "score": 0.5847875475883484
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_19-conferir.jpg"
+  },
+  "corte_20": {
+    "file_size_mb": 32.81,
+    "duration_sec": 38.0,
+    "faces_detected_top": [
+      {
+        "x": 520,
+        "y": 174,
+        "w": 197,
+        "h": 283,
+        "score": 0.9228749871253967
+      },
+      {
+        "x": 176,
+        "y": 228,
+        "w": 327,
+        "h": 384,
+        "score": 0.6447255611419678
+      }
+    ],
+    "face_count_top": 2,
+    "contact_sheet": "cortes 20 novos/CONFERIR\\corte_20-conferir.jpg"
+  }
+}

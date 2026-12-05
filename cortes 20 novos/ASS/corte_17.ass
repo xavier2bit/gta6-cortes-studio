@@ -1,0 +1,74 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.86,0:00:02.94,Default,,0,0,0,,UM GÊNIO
+Dialogue: 0,0:00:02.94,0:00:04.08,Accent,,0,0,0,,DA MATEMÁTICA,
+Dialogue: 0,0:00:04.46,0:00:05.16,Default,,0,0,0,,DESCOBRIU QUE,
+Dialogue: 0,0:00:05.42,0:00:06.12,Accent,,0,0,0,,SE VOCÊ
+Dialogue: 0,0:00:06.12,0:00:06.68,Default,,0,0,0,,FOR NUMA
+Dialogue: 0,0:00:06.68,0:00:07.96,Accent,,0,0,0,,AMUNEIXA E
+Dialogue: 0,0:00:07.96,0:00:08.32,Default,,0,0,0,,COMPRAR UM
+Dialogue: 0,0:00:08.32,0:00:09.10,Accent,,0,0,0,,COLETE PESADO,
+Dialogue: 0,0:00:09.96,0:00:10.72,Default,,0,0,0,,TEORICAMENTE VOCÊ
+Dialogue: 0,0:00:10.72,0:00:11.06,Accent,,0,0,0,,FICA COM
+Dialogue: 0,0:00:11.06,0:00:11.38,Default,,0,0,0,,UM COLETE
+Dialogue: 0,0:00:11.38,0:00:11.96,Accent,,0,0,0,,AMOSTRO, SE
+Dialogue: 0,0:00:11.96,0:00:12.28,Default,,0,0,0,,VOCÊ FOR
+Dialogue: 0,0:00:12.28,0:00:13.04,Accent,,0,0,0,,AQUI, NESSA
+Dialogue: 0,0:00:13.04,0:00:13.52,Default,,0,0,0,,PARTE AÍ
+Dialogue: 0,0:00:13.52,0:00:13.80,Accent,,0,0,0,,VOCÊ COLOCA
+Dialogue: 0,0:00:13.80,0:00:14.10,Default,,0,0,0,,AQUI QUE
+Dialogue: 0,0:00:14.10,0:00:14.82,Accent,,0,0,0,,ELE FICA
+Dialogue: 0,0:00:14.82,0:00:15.94,Default,,0,0,0,,SOB A
+Dialogue: 0,0:00:15.94,0:00:16.88,Accent,,0,0,0,,ROUPA E
+Dialogue: 0,0:00:16.88,0:00:16.98,Default,,0,0,0,,É QUE
+Dialogue: 0,0:00:16.98,0:00:17.28,Accent,,0,0,0,,A PESSOA
+Dialogue: 0,0:00:17.28,0:00:17.86,Default,,0,0,0,,DESCOBRIU QUE
+Dialogue: 0,0:00:17.86,0:00:18.26,Accent,,0,0,0,,UMA DAS
+Dialogue: 0,0:00:18.26,0:00:19.12,Default,,0,0,0,,JAQUETAS QUE
+Dialogue: 0,0:00:19.12,0:00:20.64,Accent,,0,0,0,,TEM DA
+Dialogue: 0,0:00:20.64,0:00:21.78,Default,,0,0,0,,LUCÍA ELA
+Dialogue: 0,0:00:21.78,0:00:22.06,Accent,,0,0,0,,TEM UM
+Dialogue: 0,0:00:22.06,0:00:22.68,Default,,0,0,0,,MODELO ABERTO
+Dialogue: 0,0:00:22.68,0:00:22.82,Accent,,0,0,0,,E A
+Dialogue: 0,0:00:22.82,0:00:23.52,Default,,0,0,0,,MESMA JAQUETA
+Dialogue: 0,0:00:23.52,0:00:24.36,Accent,,0,0,0,,FECHA, PODE
+Dialogue: 0,0:00:24.36,0:00:24.76,Default,,0,0,0,,COMPARAR A
+Dialogue: 0,0:00:24.76,0:00:25.34,Accent,,0,0,0,,JAQUETA FECHADA
+Dialogue: 0,0:00:25.34,0:00:26.22,Default,,0,0,0,,AQUI, O
+Dialogue: 0,0:00:26.22,0:00:27.14,Accent,,0,0,0,,JOGO TIRA
+Dialogue: 0,0:00:27.14,0:00:27.56,Default,,0,0,0,,A PARTE
+Dialogue: 0,0:00:27.56,0:00:28.08,Accent,,0,0,0,,DE BAIXO
+Dialogue: 0,0:00:28.08,0:00:28.96,Default,,0,0,0,,DA ROUPA
+Dialogue: 0,0:00:28.96,0:00:29.30,Accent,,0,0,0,,DA LUCÍA,
+Dialogue: 0,0:00:29.44,0:00:29.54,Default,,0,0,0,,ENTÃO A
+Dialogue: 0,0:00:29.54,0:00:29.84,Accent,,0,0,0,,LUCÍA FICA
+Dialogue: 0,0:00:29.84,0:00:30.10,Default,,0,0,0,,SÓ COM
+Dialogue: 0,0:00:30.10,0:00:30.32,Accent,,0,0,0,,A PARTE
+Dialogue: 0,0:00:30.32,0:00:30.68,Default,,0,0,0,,DE CIMA
+Dialogue: 0,0:00:30.68,0:00:31.26,Accent,,0,0,0,,DA JAQUETA,
+Dialogue: 0,0:00:31.56,0:00:32.32,Default,,0,0,0,,O PESSOAL
+Dialogue: 0,0:00:32.32,0:00:33.14,Accent,,0,0,0,,COMPRA A
+Dialogue: 0,0:00:33.14,0:00:35.02,Default,,0,0,0,,JAQUETA, COMPRA
+Dialogue: 0,0:00:35.02,0:00:35.42,Accent,,0,0,0,,O COLETE,
+Dialogue: 0,0:00:35.64,0:00:36.12,Default,,0,0,0,,EQUIPA OS
+Dialogue: 0,0:00:36.12,0:00:37.08,Accent,,0,0,0,,DOIS E
+Dialogue: 0,0:00:37.08,0:00:37.18,Default,,0,0,0,,É O
+Dialogue: 0,0:00:37.18,0:00:37.38,Accent,,0,0,0,,QUE ELES
+Dialogue: 0,0:00:37.38,0:00:38.66,Default,,0,0,0,,FAZEM, ELES
+Dialogue: 0,0:00:38.66,0:00:40.10,Accent,,0,0,0,,DESEQUIPAM A
+Dialogue: 0,0:00:40.10,0:00:41.06,Default,,0,0,0,,JAQUETA, NO
+Dialogue: 0,0:00:41.06,0:00:41.44,Accent,,0,0,0,,MOMENTO QUE
+Dialogue: 0,0:00:41.44,0:00:42.20,Default,,0,0,0,,ACONTECE ISSO,
+Dialogue: 0,0:00:42.28,0:00:42.62,Accent,,0,0,0,,O JOGO
+Dialogue: 0,0:00:42.62,0:00:43.86,Default,,0,0,0,,ENTENDE QUE...

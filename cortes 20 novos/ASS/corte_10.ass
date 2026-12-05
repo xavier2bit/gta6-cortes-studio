@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.30,Default,,0,0,0,,COISA, MAS
+Dialogue: 0,0:00:00.30,0:00:00.42,Accent,,0,0,0,,É UM
+Dialogue: 0,0:00:00.42,0:00:01.10,Default,,0,0,0,,CHAPÉU AÍ.
+Dialogue: 0,0:00:07.04,0:00:07.48,Accent,,0,0,0,,FORÇA DE
+Dialogue: 0,0:00:07.48,0:00:08.48,Default,,0,0,0,,ATAQUE. BALA
+Dialogue: 0,0:00:08.48,0:00:09.32,Accent,,0,0,0,,JÁ É...
+Dialogue: 0,0:00:09.32,0:00:09.58,Default,,0,0,0,,AÍ, ISSO
+Dialogue: 0,0:00:09.58,0:00:09.76,Accent,,0,0,0,,AQUI JÁ
+Dialogue: 0,0:00:09.76,0:00:10.28,Default,,0,0,0,,ESTÁ LIBERADO,
+Dialogue: 0,0:00:10.42,0:00:10.62,Accent,,0,0,0,,NÉ? EU
+Dialogue: 0,0:00:10.62,0:00:11.20,Default,,0,0,0,,LIBEREI ISSO
+Dialogue: 0,0:00:11.20,0:00:11.44,Accent,,0,0,0,,AÍ, QUE
+Dialogue: 0,0:00:11.44,0:00:12.08,Default,,0,0,0,,TAL. BOLAS
+Dialogue: 0,0:00:12.08,0:00:13.26,Accent,,0,0,0,,EXPLOSIVAS. BOLAS
+Dialogue: 0,0:00:13.26,0:00:14.20,Default,,0,0,0,,ESPORTIVAS EXPLODEM
+Dialogue: 0,0:00:14.20,0:00:15.08,Accent,,0,0,0,,COM IMPACTO,
+Dialogue: 0,0:00:15.56,0:00:16.28,Default,,0,0,0,,BELEZA? E
+Dialogue: 0,0:00:16.28,0:00:16.66,Accent,,0,0,0,,FORÇAS DE
+Dialogue: 0,0:00:16.66,0:00:17.12,Default,,0,0,0,,VEÍCULOS, CORES
+Dialogue: 0,0:00:17.12,0:00:17.62,Accent,,0,0,0,,SÃO COVEÍCULOS,
+Dialogue: 0,0:00:17.80,0:00:18.18,Default,,0,0,0,,LANÇAM OS
+Dialogue: 0,0:00:18.18,0:00:18.44,Accent,,0,0,0,,AULAS. PARA
+Dialogue: 0,0:00:18.44,0:00:18.60,Default,,0,0,0,,O QUE
+Dialogue: 0,0:00:18.60,0:00:18.80,Accent,,0,0,0,,É A
+Dialogue: 0,0:00:18.80,0:00:19.40,Default,,0,0,0,,ELIMINA 25
+Dialogue: 0,0:00:19.40,0:00:20.28,Accent,,0,0,0,,INIMIGOS COM
+Dialogue: 0,0:00:20.28,0:00:21.42,Default,,0,0,0,,VEÍCULOS. AÍ,
+Dialogue: 0,0:00:21.54,0:00:21.60,Accent,,0,0,0,,ISSO É
+Dialogue: 0,0:00:21.60,0:00:22.48,Default,,0,0,0,,MAIS TRANQUILO,
+Dialogue: 0,0:00:22.62,0:00:23.22,Accent,,0,0,0,,PORQUE... NÃO
+Dialogue: 0,0:00:23.22,0:00:23.36,Default,,0,0,0,,É, A
+Dialogue: 0,0:00:23.36,0:00:23.68,Accent,,0,0,0,,GENTE ATROPELA
+Dialogue: 0,0:00:23.68,0:00:24.26,Default,,0,0,0,,BASTANTE GENTE.
+Dialogue: 0,0:00:24.72,0:00:25.08,Accent,,0,0,0,,MAS, POR
+Dialogue: 0,0:00:25.08,0:00:25.64,Default,,0,0,0,,EXEMPLO, DURANTE
+Dialogue: 0,0:00:25.64,0:00:25.82,Accent,,0,0,0,,O JOGO
+Dialogue: 0,0:00:25.82,0:00:26.24,Default,,0,0,0,,INTEIRO, EU
+Dialogue: 0,0:00:26.24,0:00:27.04,Accent,,0,0,0,,NÃO ATROPELEI
+Dialogue: 0,0:00:27.04,0:00:27.64,Default,,0,0,0,,25 PESSOAS.
+Dialogue: 0,0:00:32.76,0:00:33.22,Accent,,0,0,0,,BOM, E
+Dialogue: 0,0:00:33.22,0:00:33.42,Default,,0,0,0,,AÍ, TEM
+Dialogue: 0,0:00:33.42,0:00:33.88,Accent,,0,0,0,,OS VEÍCULOS,
+Dialogue: 0,0:00:33.98,0:00:34.36,Default,,0,0,0,,GALERA, Ó,
+Dialogue: 0,0:00:34.48,0:00:35.16,Accent,,0,0,0,,ESSA AMBULÂNCIA,
+Dialogue: 0,0:00:36.66,0:00:37.38,Default,,0,0,0,,PROCURIA ELA,
+Dialogue: 0,0:00:37.86,0:00:38.26,Accent,,0,0,0,,CONCLUA CINCO
+Dialogue: 0,0:00:38.26,0:00:39.16,Default,,0,0,0,,DESAFIOS SOBREVIVÊNCIA,
+Dialogue: 0,0:00:39.30,0:00:39.98,Accent,,0,0,0,,O AEROBARCO.

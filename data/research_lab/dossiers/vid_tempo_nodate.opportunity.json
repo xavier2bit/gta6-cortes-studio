@@ -1,0 +1,145 @@
+{
+  "id": "vid_tempo_nodate",
+  "url": "https://www.youtube.com/shorts/vid_tempo_nodate",
+  "titulo_original": "GTA 6 TESTE SEM DATA",
+  "canal": "Tester",
+  "nivel_profundidade_dados": "APENAS TÍTULO E DESCRIÇÃO (METADADOS PÚBLICOS)",
+  "declaracao_epistemologica": "Esta ficha é estritamente preliminar baseada em metadados públicos da API. O modelo NÃO assistiu ao vídeo. Fatos visuais e sonoros exigem decodificação de frames.",
+  "ponto_1_o_que_acontece": "[STATUS: INFERIDA] Registro baseado estritamente no texto do título ('GTA 6 TESTE SEM DATA') e descrição pública. AVISO: O stream de vídeo NÃO foi baixado nem assistido frame a frame. Nenhuma ação de tela ou reação foi observada diretamente.",
+  "ponto_2_categoria": {
+    "categoria_atribuida": "Fails",
+    "confianca": 0.5,
+    "tipo_de_conteudo": "Tipo não identificado",
+    "confianca_tipo": 0.7,
+    "motivo_tipo": "Tipificação baseada em regras léxicas.",
+    "alerta_editorial": null,
+    "palavras_chave_detectadas": []
+  },
+  "ponto_3_metricas_disponiveis": {
+    "reais_confirmadas": {
+      "visualizacoes": 8000,
+      "curtidas": null,
+      "comentarios": null,
+      "duracao_segundos": 15.0,
+      "inscritos_canal": null,
+      "data_publicacao": null,
+      "timestamp_utc": null,
+      "idade_dias": null,
+      "dentro_periodo_30d": "DATA_NÃO_DISPONÍVEL",
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "largura_pixel": null,
+      "altura_pixel": null,
+      "aspect_ratio": null
+    },
+    "estimadas_calculadas": {
+      "score_oportunidade": 49.6,
+      "score_popularidade": 56.8,
+      "score_desempenho_relativo": 49.6,
+      "classificacao_desempenho": "Desempenho intermediário",
+      "regra_determinante_classificacao": "Score de oportunidade 49.6 (>= 45.0) e volume de 8,000 views (>= 1.000).",
+      "score_components_breakdown": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 50.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 12.5,
+          "informacao_ausente": true,
+          "motivo": "Data de upload não disponível na fonte (atribuída pontuação neutra de fallback de 50.0 pts)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 40.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 10.0,
+          "informacao_ausente": true,
+          "motivo": "Inscritos do canal não disponíveis publicamente (atribuída pontuação neutra de 40.0 pts)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 45.3,
+          "peso": 0.2,
+          "contribuicao_ponderada": 9.06,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (333.3 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 20.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 3.0,
+          "informacao_ausente": true,
+          "motivo": "1/5 campos essenciais confirmados (20% preenchimento)."
+        }
+      },
+      "pesos_oportunidade": "25% Recência + 25% Superação Canal + 20% Velocidade + 15% Relevância + 15% Qualidade",
+      "pesos_popularidade": "70% Volume Views + 30% Taxa Engajamento",
+      "taxa_engajamento_observavel": null,
+      "razao_views_por_inscrito": null,
+      "media_historica_views_hora": 333.33,
+      "velocidade_crescimento_real_vph": "NÃO DISPONÍVEL (requer 2+ snapshots)",
+      "qualidade_dados_pct": 20.0
+    },
+    "dados_ausentes_na_fonte": [
+      "curtidas",
+      "comentarios",
+      "inscritos",
+      "data_exata",
+      "dimensoes_pixel"
+    ]
+  },
+  "ponto_4_desempenho_relativo": {
+    "diagnostico_canal": "[STATUS: INFERIDO] Volume observado de 8,000 views. Sem amostragem de inscritos para razão relativa.",
+    "regra_determinante": "[STATUS: VERIFICADO] Score de oportunidade 49.6 (>= 45.0) e volume de 8,000 views (>= 1.000).",
+    "opportunity_score_audit": [
+      "[STATUS: NÃO DISPONÍVEL] Recência Temporal: Base 50.0/100 x Peso 0.25 = +12.5 pts (Data de upload não disponível na fonte (atribuída pontuação neutra de fallback de 50.0 pts).)",
+      "[STATUS: NÃO DISPONÍVEL] Superação da Base de Inscritos: Base 40.0/100 x Peso 0.25 = +10.0 pts (Inscritos do canal não disponíveis publicamente (atribuída pontuação neutra de 40.0 pts).)",
+      "[STATUS: NÃO DISPONÍVEL] Velocidade de Crescimento Observada: Base 45.3/100 x Peso 0.2 = +9.06 pts (Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (333.3 v/h) com teto conservador de 55.0 pts.)",
+      "[STATUS: VERIFICADO] Relevância Semântica GTA VI: Base 100.0/100 x Peso 0.15 = +15.0 pts (Relevância temática para GTA VI confirmada (100 pts).)",
+      "[STATUS: NÃO DISPONÍVEL] Qualidade e Confiabilidade dos Dados: Base 20.0/100 x Peso 0.15 = +3.0 pts (1/5 campos essenciais confirmados (20% preenchimento).)"
+    ]
+  },
+  "ponto_5_elementos_curiosidade": [
+    "[STATUS: INFERIDA] Curiosidade focada na marca GTA VI",
+    "[STATUS: INFERIDA] Promessa textual de clímax ou novidade no nicho de gameplay",
+    "[STATUS: VERIFICADA] Duração de 15s compatível com formato curto (Shorts/Reels/TikTok)"
+  ],
+  "ponto_6_potencial_corte_vertical": {
+    "classificacao_desempenho": "Desempenho intermediário",
+    "regra_determinante": "Score de oportunidade 49.6 (>= 45.0) e volume de 8,000 views (>= 1.000).",
+    "score_oportunidade": 49.6,
+    "score_popularidade": 56.8,
+    "orientation_status": "desconhecido",
+    "is_vertical": null,
+    "youtube_short_signal": false,
+    "youtube_short_status": "desconhecido",
+    "duration_seconds": 15.0,
+    "dimensoes_pixel": "NÃO DISPONÍVEL (extração flat)",
+    "layout_sugerido": {
+      "tipo_layout": "GAMEPLAY_DOMINANTE_9_16",
+      "proporcao": "9:16 (1080x1920)",
+      "estrutura": "Gameplay 100% vertical com blur estético nas barras laterais ou crop centralizado no ponto focal da ação.",
+      "justificativa": "Sem webcam identificada: foco total no visual e no impacto do gameplay de GTA VI sem obstrução."
+    },
+    "gancho_visual_frame_zero": "[STATUS: NÃO DISPONÍVEL] Gancho visual no frame zero requer download e decodificação dos frames reais.",
+    "desfecho_climax": "[STATUS: NÃO DISPONÍVEL] Desfecho exato e clímax da cena não verificáveis sem inspeção direta do vídeo."
+  },
+  "ponto_7_informacoes_a_verificar": [
+    "Download do stream e inspeção visual do frame zero para determinar gancho real",
+    "Checagem visual para confirmar ausência de marcas d'água de terceiros invasivas",
+    "Verificação de procedência e licença: assegurar que o conteúdo pode ser adaptado editorialmente",
+    "Avaliação da trilha de áudio (substituição obrigatória de músicas com copyright por SFX procedural)",
+    "Confirmação de que o clímax anunciado no título ocorre de fato no vídeo"
+  ],
+  "gerado_em_utc": "2026-11-24T01:05:13.224060+00:00"
+}

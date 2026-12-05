@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #1: 'I'M SORRY, I COULDN'T DO ANYTHING.'",
+  "2_categoria": "Police Chases",
+  "3_timestamp_inicial_final": "129.42s até 144.00s",
+  "4_duracao_sugerida": "14.6 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Police Chases) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] ''I'M SORRY, I COULDN'T DO ANYTHING.'' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=135.0s — Ruptura de energia e acontecimento principal da cena.",
+  "8_desfecho": "Resolução em t=144.0s após clímax de energia em t=135.0s. Conclusão com fala de reação: \"This player took a moment to appreciate the wildlife and hon\".",
+  "9_falas_relevantes": "\"I'm sorry, I couldn't do anything.\" (129.82s) | \"I think we just got up.\" (131.84s) | \"Watch out, Jack.\" (133.41s) | \"Here, see you in a bit.\" (134.61s) | \"This player took a moment to appreciate the wildlife and honestly, I don't blame them.\" (137.7s)",
+  "10_eventos_sonoros": "[STATUS: VERIFICADO] Trilha sonora contínua sem picos isolados.",
+  "11_eventos_visuais": "mudanca_de_cena (109.2s) | mudanca_de_cena (131.6s) | mudanca_de_cena (137.67s) | movimentacao_intensa (137.5s) | explosao_ou_clarao (137.0s) | estrelas_policia_ativas (128.0s) | estrelas_policia_ativas (128.5s) | estrelas_policia_ativas (129.0s) | estrelas_policia_ativas (129.5s) | estrelas_policia_ativas (130.0s) | estrelas_policia_ativas (130.5s) | estrelas_policia_ativas (131.5s) | estrelas_policia_ativas (132.0s) | estrelas_policia_ativas (132.5s) | dano_critico_vida (133.0s) | estrelas_policia_ativas (133.0s) | dano_critico_vida (133.5s) | estrelas_policia_ativas (133.5s) | estrelas_policia_ativas (134.0s) | estrelas_policia_ativas (134.5s) | dano_critico_vida (135.0s) | estrelas_policia_ativas (135.0s) | dano_critico_vida (135.5s) | estrelas_policia_ativas (135.5s) | estrelas_policia_ativas (136.0s) | estrelas_policia_ativas (136.5s) | dano_critico_vida (137.0s)",
+  "12_highlight_score": 79.1,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 92.0/100, Sonora 40.0/100, Surpresa 85.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 74.3/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "14_confianca_da_analise": "MODERADA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 129.42s (alinhado a pausa). Ponto ótimo de saída: 144.00s (após o desfecho). Não cortar antes de 135.00s."
+}

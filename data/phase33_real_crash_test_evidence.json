@@ -1,0 +1,55 @@
+{
+  "test_name": "Crash durante renderização real com FFmpeg ativo",
+  "timestamp_inicio_utc": "2026-11-23T05:52:12.198Z",
+  "porta": 3338,
+  "servidor_pid_instancia_1": 15452,
+  "ffmpeg_pid_detectado": 12992,
+  "job_id": "job_asset_f3637f668850_brief_asset_f3637f668850_2_1795413132487",
+  "corte_id": "crash_test_victim_real_corte",
+  "solicitacao_render_http": {
+    "status": 200,
+    "data": {
+      "success": true,
+      "job_id": "job_asset_f3637f668850_brief_asset_f3637f668850_2_1795413132487",
+      "status": "Em renderização",
+      "message": "Renderização iniciada. Acompanhe o progresso em /api/audiovisual/render-status/job_asset_f3637f668850_brief_asset_f3637f668850_2_1795413132487"
+    }
+  },
+  "progresso_antes_do_crash": 26,
+  "etapa_antes_do_crash": "Renderizando FFmpeg 1080x1920 (11%)",
+  "timestamp_crash_utc": "2026-11-23T05:52:15.576Z",
+  "servidor_pid_instancia_2_reboot": 11256,
+  "consulta_job_pos_reboot_http": {
+    "status": 200,
+    "data": {
+      "success": true,
+      "job": {
+        "job_id": "job_asset_f3637f668850_brief_asset_f3637f668850_2_1795413132487",
+        "corte_id": "crash_test_victim_real_corte",
+        "status": "Interrompido",
+        "percentual_progresso": 0,
+        "progress_percent": 0,
+        "tempo_decorrido": 3.6,
+        "elapsed_seconds": 3.6,
+        "etapa_atual": "Processo interrompido por reinicialização do sistema",
+        "stage": "Processo interrompido por reinicialização do sistema",
+        "caminho_arquivo_final": null,
+        "arquivo_final": null,
+        "erro": "Processo interrompido por reinicialização do servidor antes da conclusão.",
+        "erros": [
+          "Processo interrompido por reinicialização do servidor antes da conclusão."
+        ]
+      }
+    }
+  },
+  "verificacao_catalogo_pos_reboot": {
+    "total_masters": 2,
+    "ferrari_status": "Aguardando aprovação",
+    "ferrari_aprovado": false,
+    "coringa_status": "Aguardando aprovação",
+    "coringa_aprovado": false,
+    "master_incompleto_no_catalogo": false
+  },
+  "conclusao_teste": "SUCESSO_HOMOLOGADO",
+  "timestamp_fim_utc": "2026-11-23T05:52:16.204Z"
+}

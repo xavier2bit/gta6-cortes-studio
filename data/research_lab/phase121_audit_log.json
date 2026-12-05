@@ -1,0 +1,1978 @@
+{
+  "timestamp_audit_utc": "2026-11-22T21:20:00Z",
+  "total_referencias": 26,
+  "distribuicao_visualizacoes": {
+    "total_geral": 26,
+    "total_referencias_analisadas": 26,
+    "acima_1m": 8,
+    "de_100k_a_1m": 11,
+    "de_10k_a_menos_100k": 6,
+    "abaixo_10k": 1,
+    "soma_faixas": 26,
+    "soma_das_faixas": 26,
+    "reconciliacao_valida": true,
+    "faixas_formatadas": {
+      "Acima de 1 milhão": 8,
+      "100 mil até 1 milhão": 11,
+      "10 mil até menos de 100 mil": 6,
+      "Abaixo de 10 mil": 1
+    }
+  },
+  "auditoria_5_alvos": [
+    {
+      "video_id": "dUYIMa2ifWM",
+      "titulo": "GTA 6 WTF and Funny Moments! #2",
+      "canal": "Zynxize",
+      "inscritos": 411000,
+      "views": 4237922,
+      "likes": 27995,
+      "duracao_segundos": 1098.0,
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 10.311,
+      "total_snapshots": 3,
+      "delta_vph": 0.0,
+      "classificacao_anterior": "Destaque de crescimento",
+      "classificacao_recalculada": "Destaque de crescimento",
+      "regra_determinante": "Superação de canal de 10.31x (>= 3.0x) com 4,237,922 views (>= 10.000).",
+      "popularity_score": 78.5,
+      "opportunity_score": 87.2,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 3.3 dias (79h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 10.31x (4,237,922 views / 411,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (53428.8 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "GMZzFJsf844",
+      "titulo": "GTA 6 WTF and Funny Moments! #3",
+      "canal": "Zynxize",
+      "inscritos": 411000,
+      "views": 3497946,
+      "likes": 18526,
+      "duracao_segundos": 1171.0,
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 8.511,
+      "total_snapshots": 3,
+      "delta_vph": 0.0,
+      "classificacao_anterior": "Destaque de crescimento",
+      "classificacao_recalculada": "Destaque de crescimento",
+      "regra_determinante": "Superação de canal de 8.51x (>= 3.0x) com 3,497,946 views (>= 10.000).",
+      "popularity_score": 78.0,
+      "opportunity_score": 87.2,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 2.3 dias (55h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 8.51x (3,497,946 views / 411,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (63224.6 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "pEXMP0apxDc",
+      "titulo": "GTA 6 - 6-Star Airport Cop Shootout",
+      "canal": "Mike The Goon",
+      "inscritos": 235000,
+      "views": 935931,
+      "likes": 6434,
+      "duracao_segundos": 830.0,
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 3.983,
+      "total_snapshots": 3,
+      "delta_vph": 0.0,
+      "classificacao_anterior": "Destaque de crescimento",
+      "classificacao_recalculada": "Destaque de crescimento",
+      "regra_determinante": "Superação de canal de 3.98x (>= 3.0x) com 935,931 views (>= 10.000).",
+      "popularity_score": 75.0,
+      "opportunity_score": 87.2,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 3.3 dias (78h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 3.98x (935,931 views / 235,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (11873.6 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "BgO-5PVOj5c",
+      "titulo": "GTA 6 - Jason’s Subway Shootout",
+      "canal": "Mike The Goon",
+      "inscritos": 235000,
+      "views": 495514,
+      "likes": 3615,
+      "duracao_segundos": 324.0,
+      "orientation_status": "horizontal",
+      "is_vertical": false,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 2.106,
+      "total_snapshots": 2,
+      "delta_vph": null,
+      "classificacao_anterior": "Destaque de crescimento",
+      "classificacao_recalculada": "Alto desempenho observado",
+      "regra_determinante": "Score de oportunidade >= 68 e views >= 15.000. Rejeição de destaque por ratio (2.11x < 3.0x) e ausência de velocidade comprovada estável entre coletas.",
+      "popularity_score": 72.1,
+      "opportunity_score": 87.2,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 4.0 dias (94h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 2.11x (494,827 views / 235,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (5211.0 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "2lWZvbJq7iw",
+      "titulo": "GTA 6 - Jason’s Free Roam Shootout",
+      "canal": "Mike The Goon",
+      "inscritos": 235000,
+      "views": 237658,
+      "likes": 1995,
+      "duracao_segundos": 592.0,
+      "orientation_status": "horizontal",
+      "is_vertical": false,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 1.011,
+      "total_snapshots": 2,
+      "delta_vph": 407.71,
+      "classificacao_anterior": "Alto desempenho observado",
+      "classificacao_recalculada": "Alto desempenho observado",
+      "regra_determinante": "Score de oportunidade 79.3 (>= 68.0) e volume de 237,517 views (>= 15.000).",
+      "popularity_score": 69.1,
+      "opportunity_score": 79.3,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 3.9 dias (93h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 50.5,
+          "peso": 0.25,
+          "contribuicao_ponderada": 12.64,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 1.01x (237,517 views / 235,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 77.2,
+          "peso": 0.2,
+          "contribuicao_ponderada": 15.45,
+          "informacao_ausente": false,
+          "motivo": "Velocidade real comprovada de 407.7 views/h medida em 0.35h entre coletas."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    }
+  ],
+  "todas_referencias": [
+    {
+      "video_id": "8L0CzL2V72c",
+      "titulo": "Grand Theft Auto VI - Features Trailer | PS5 Games",
+      "canal": "PlayStation",
+      "inscritos": 17300000,
+      "views": 7769153,
+      "likes": 147925,
+      "duracao_segundos": 49.0,
+      "orientation_status": "horizontal",
+      "is_vertical": false,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 0.449,
+      "total_snapshots": 1,
+      "delta_vph": null,
+      "classificacao_anterior": "Desempenho intermediário",
+      "classificacao_recalculada": "Desempenho intermediário",
+      "regra_determinante": "Score de oportunidade 64.1 (>= 45.0) e volume de 7,769,153 views (>= 1.000).",
+      "popularity_score": 83.2,
+      "opportunity_score": 64.1,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 70.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 17.5,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 12.4 dias (296h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 22.4,
+          "peso": 0.25,
+          "contribuicao_ponderada": 5.61,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 0.45x (7,769,153 views / 17,300,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (26189.3 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "8-DRGbQ1IXc",
+      "titulo": "GTA 6 – CRAZY 5-Star Police Chase & Rampage at Vice Ocean Beach!",
+      "canal": "Champs Network",
+      "inscritos": 733000,
+      "views": 6280205,
+      "likes": 20955,
+      "duracao_segundos": 523.0,
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 8.568,
+      "total_snapshots": 2,
+      "delta_vph": 0.0,
+      "classificacao_anterior": "Destaque de crescimento",
+      "classificacao_recalculada": "Destaque de crescimento",
+      "regra_determinante": "Superação de canal de 8.57x (>= 3.0x) com 6,280,205 views (>= 10.000).",
+      "popularity_score": 77.3,
+      "opportunity_score": 87.2,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 4.3 dias (103h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 8.57x (6,280,205 views / 733,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (60954.0 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "dUYIMa2ifWM",
+      "titulo": "GTA 6 WTF and Funny Moments! #2",
+      "canal": "Zynxize",
+      "inscritos": 411000,
+      "views": 4237922,
+      "likes": 27995,
+      "duracao_segundos": 1098.0,
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 10.311,
+      "total_snapshots": 3,
+      "delta_vph": 0.0,
+      "classificacao_anterior": "Destaque de crescimento",
+      "classificacao_recalculada": "Destaque de crescimento",
+      "regra_determinante": "Superação de canal de 10.31x (>= 3.0x) com 4,237,922 views (>= 10.000).",
+      "popularity_score": 78.5,
+      "opportunity_score": 87.2,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 3.3 dias (79h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 10.31x (4,237,922 views / 411,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (53428.8 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "JEaW9KnTijQ",
+      "titulo": "iShowSpeed Finds A HULK-LIKE MONSTER In GTA 6 😱",
+      "canal": "Speedy Boykins",
+      "inscritos": 2810000,
+      "views": 3803499,
+      "likes": 23927,
+      "duracao_segundos": 128.0,
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 1.354,
+      "total_snapshots": 3,
+      "delta_vph": 0.0,
+      "classificacao_anterior": "Alto desempenho observado",
+      "classificacao_recalculada": "Alto desempenho observado",
+      "regra_determinante": "Score de oportunidade 79.2 (>= 68.0) e volume de 3,803,499 views (>= 15.000).",
+      "popularity_score": 78.4,
+      "opportunity_score": 79.2,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 3.5 dias (85h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 67.7,
+          "peso": 0.25,
+          "contribuicao_ponderada": 16.93,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 1.35x (3,803,499 views / 2,810,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (44731.3 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "GMZzFJsf844",
+      "titulo": "GTA 6 WTF and Funny Moments! #3",
+      "canal": "Zynxize",
+      "inscritos": 411000,
+      "views": 3497946,
+      "likes": 18526,
+      "duracao_segundos": 1171.0,
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 8.511,
+      "total_snapshots": 3,
+      "delta_vph": 0.0,
+      "classificacao_anterior": "Destaque de crescimento",
+      "classificacao_recalculada": "Destaque de crescimento",
+      "regra_determinante": "Superação de canal de 8.51x (>= 3.0x) com 3,497,946 views (>= 10.000).",
+      "popularity_score": 78.0,
+      "opportunity_score": 87.2,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 2.3 dias (55h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 8.51x (3,497,946 views / 411,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (63224.6 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "dMfN68hBoc8",
+      "titulo": "TOP 250 WTF & Funny Moments In GTA 6",
+      "canal": "Red Arcade",
+      "inscritos": 5030000,
+      "views": 1774500,
+      "likes": 14654,
+      "duracao_segundos": 3014.0,
+      "orientation_status": "horizontal",
+      "is_vertical": false,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 0.353,
+      "total_snapshots": 1,
+      "delta_vph": null,
+      "classificacao_anterior": "Alto desempenho observado",
+      "classificacao_recalculada": "Alto desempenho observado",
+      "regra_determinante": "Score de oportunidade 71.0 (>= 68.0) e volume de 1,774,500 views (>= 15.000).",
+      "popularity_score": 78.4,
+      "opportunity_score": 71.0,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 1.4 dias (32h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 20.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 5.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 0.35x (1,774,500 views / 5,030,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (54150.3 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "9TLwyuGDSmI",
+      "titulo": "GTA 6 Open World Police Chase Gameplay – Chaos in the Leonida Keys! | INSANE Police Chase on PS5 Pro",
+      "canal": "GameV",
+      "inscritos": 328000,
+      "views": 1260043,
+      "likes": 6406,
+      "duracao_segundos": 572.0,
+      "orientation_status": "horizontal",
+      "is_vertical": false,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 3.842,
+      "total_snapshots": 1,
+      "delta_vph": null,
+      "classificacao_anterior": "Destaque de crescimento",
+      "classificacao_recalculada": "Destaque de crescimento",
+      "regra_determinante": "Superação de canal de 3.84x (>= 3.0x) com 1,260,043 views (>= 10.000).",
+      "popularity_score": 75.7,
+      "opportunity_score": 87.2,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 4.5 dias (107h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 3.84x (1,260,043 views / 328,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (11678.0 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "IO9NlaC1yGw",
+      "titulo": "GTA 6 WTF and Funny Moments! #1",
+      "canal": "Zynxize",
+      "inscritos": 411000,
+      "views": 1149907,
+      "likes": 12316,
+      "duracao_segundos": 686.0,
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 2.798,
+      "total_snapshots": 3,
+      "delta_vph": 0.0,
+      "classificacao_anterior": "Alto desempenho observado",
+      "classificacao_recalculada": "Alto desempenho observado",
+      "regra_determinante": "Score de oportunidade 87.2 (>= 68.0) e volume de 1,149,907 views (>= 15.000).",
+      "popularity_score": 77.3,
+      "opportunity_score": 87.2,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 4.2 dias (101h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 2.80x (1,149,907 views / 411,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (11294.9 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "pEXMP0apxDc",
+      "titulo": "GTA 6 - 6-Star Airport Cop Shootout",
+      "canal": "Mike The Goon",
+      "inscritos": 235000,
+      "views": 935931,
+      "likes": 6434,
+      "duracao_segundos": 830.0,
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 3.983,
+      "total_snapshots": 3,
+      "delta_vph": 0.0,
+      "classificacao_anterior": "Destaque de crescimento",
+      "classificacao_recalculada": "Destaque de crescimento",
+      "regra_determinante": "Superação de canal de 3.98x (>= 3.0x) com 935,931 views (>= 10.000).",
+      "popularity_score": 75.0,
+      "opportunity_score": 87.2,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 3.3 dias (78h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 3.98x (935,931 views / 235,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (11873.6 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "9gAhxSCAbOE",
+      "titulo": "I Stole a HYDRA in GTA 6… Then the ENTIRE ARMY Came After Me! | GTA 6 PS5 Pro Gameplay",
+      "canal": "GameV",
+      "inscritos": 328000,
+      "views": 934998,
+      "likes": 3813,
+      "duracao_segundos": 511.0,
+      "orientation_status": "horizontal",
+      "is_vertical": false,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 2.85,
+      "total_snapshots": 2,
+      "delta_vph": 976.81,
+      "classificacao_anterior": "Alto desempenho observado",
+      "classificacao_recalculada": "Alto desempenho observado",
+      "regra_determinante": "Score de oportunidade 93.2 (>= 68.0) e volume de 934,661 views (>= 15.000).",
+      "popularity_score": 73.8,
+      "opportunity_score": 93.2,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 4.2 dias (99h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 2.85x (934,661 views / 328,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 84.8,
+          "peso": 0.2,
+          "contribuicao_ponderada": 16.96,
+          "informacao_ausente": false,
+          "motivo": "Velocidade real comprovada de 976.8 views/h medida em 0.34h entre coletas."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "BgO-5PVOj5c",
+      "titulo": "GTA 6 - Jason’s Subway Shootout",
+      "canal": "Mike The Goon",
+      "inscritos": 235000,
+      "views": 495514,
+      "likes": 3615,
+      "duracao_segundos": 324.0,
+      "orientation_status": "horizontal",
+      "is_vertical": false,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 2.106,
+      "total_snapshots": 2,
+      "delta_vph": null,
+      "classificacao_anterior": "Destaque de crescimento",
+      "classificacao_recalculada": "Alto desempenho observado",
+      "regra_determinante": "Score de oportunidade >= 68 e views >= 15.000. Rejeição de destaque por ratio (2.11x < 3.0x) e ausência de velocidade comprovada estável entre coletas.",
+      "popularity_score": 72.1,
+      "opportunity_score": 87.2,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 4.0 dias (94h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 2.11x (494,827 views / 235,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (5211.0 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "9UIQS0Cimdg",
+      "titulo": "The New 6-Star Police in GTA 6 Are Actually Terrifying..",
+      "canal": "Phunix",
+      "inscritos": 288000,
+      "views": 382305,
+      "likes": 3350,
+      "duracao_segundos": 1741.0,
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 1.327,
+      "total_snapshots": 3,
+      "delta_vph": 0.0,
+      "classificacao_anterior": "Alto desempenho observado",
+      "classificacao_recalculada": "Alto desempenho observado",
+      "regra_determinante": "Score de oportunidade 78.8 (>= 68.0) e volume de 382,305 views (>= 15.000).",
+      "popularity_score": 71.3,
+      "opportunity_score": 78.8,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 4.4 dias (104h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 66.3,
+          "peso": 0.25,
+          "contribuicao_ponderada": 16.59,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 1.33x (382,305 views / 288,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (3661.7 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "2lWZvbJq7iw",
+      "titulo": "GTA 6 - Jason’s Free Roam Shootout",
+      "canal": "Mike The Goon",
+      "inscritos": 235000,
+      "views": 237658,
+      "likes": 1995,
+      "duracao_segundos": 592.0,
+      "orientation_status": "horizontal",
+      "is_vertical": false,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 1.011,
+      "total_snapshots": 2,
+      "delta_vph": 407.71,
+      "classificacao_anterior": "Alto desempenho observado",
+      "classificacao_recalculada": "Alto desempenho observado",
+      "regra_determinante": "Score de oportunidade 79.3 (>= 68.0) e volume de 237,517 views (>= 15.000).",
+      "popularity_score": 69.1,
+      "opportunity_score": 79.3,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 3.9 dias (93h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 50.5,
+          "peso": 0.25,
+          "contribuicao_ponderada": 12.64,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 1.01x (237,517 views / 235,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 77.2,
+          "peso": 0.2,
+          "contribuicao_ponderada": 15.45,
+          "informacao_ausente": false,
+          "motivo": "Velocidade real comprovada de 407.7 views/h medida em 0.35h entre coletas."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "M1Oohk0T9P4",
+      "titulo": "INVADI um CRUZEIRO no GTA 6!",
+      "canal": "Cortes do Davy Jones [OFICIAL]",
+      "inscritos": 646000,
+      "views": 210381,
+      "likes": 2372,
+      "duracao_segundos": 423.0,
+      "orientation_status": "horizontal",
+      "is_vertical": false,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 0.326,
+      "total_snapshots": 1,
+      "delta_vph": null,
+      "classificacao_anterior": "Alto desempenho observado",
+      "classificacao_recalculada": "Alto desempenho observado",
+      "regra_determinante": "Score de oportunidade 71.0 (>= 68.0) e volume de 210,381 views (>= 15.000).",
+      "popularity_score": 69.2,
+      "opportunity_score": 71.0,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 1.4 dias (33h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 20.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 5.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 0.33x (210,381 views / 646,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (6323.9 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "Ek1xjfuS-U8",
+      "titulo": "1 minute compilation of BUGS found in GTA 6 just 3 hours after release😬",
+      "canal": "MajesticDrama",
+      "inscritos": 45600,
+      "views": 166193,
+      "likes": 1742,
+      "duracao_segundos": 83.0,
+      "orientation_status": "horizontal",
+      "is_vertical": false,
+      "youtube_short_signal": true,
+      "youtube_short_status": "sinalizado",
+      "ratio_views_subs": 3.645,
+      "total_snapshots": 1,
+      "delta_vph": null,
+      "classificacao_anterior": "Destaque de crescimento",
+      "classificacao_recalculada": "Destaque de crescimento",
+      "regra_determinante": "Superação de canal de 3.65x (>= 3.0x) com 166,193 views (>= 10.000).",
+      "popularity_score": 69.6,
+      "opportunity_score": 86.9,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 4.3 dias (103h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 3.65x (166,193 views / 45,600 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 53.5,
+          "peso": 0.2,
+          "contribuicao_ponderada": 10.69,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (1600.5 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "IRRkHoSqtr4",
+      "titulo": "GTA 6 – CRAZY 6-Star Police Chase & Rampage at Vice Ocean Beach & Military Base!",
+      "canal": "GameV",
+      "inscritos": 328000,
+      "views": 166067,
+      "likes": 819,
+      "duracao_segundos": 490.0,
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 0.506,
+      "total_snapshots": 3,
+      "delta_vph": 0.0,
+      "classificacao_anterior": "Alto desempenho observado",
+      "classificacao_recalculada": "Alto desempenho observado",
+      "regra_determinante": "Score de oportunidade 68.6 (>= 68.0) e volume de 166,067 views (>= 15.000).",
+      "popularity_score": 65.9,
+      "opportunity_score": 68.6,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 2.4 dias (57h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 25.3,
+          "peso": 0.25,
+          "contribuicao_ponderada": 6.32,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 0.51x (166,067 views / 328,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (2872.4 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "iWrYrsVXTS0",
+      "titulo": "A Normal GTA 6 Police Chase Turned Into 6-Star Chaos",
+      "canal": "Phunix",
+      "inscritos": 288000,
+      "views": 117728,
+      "likes": 1039,
+      "duracao_segundos": 1531.0,
+      "orientation_status": "horizontal",
+      "is_vertical": false,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 0.408,
+      "total_snapshots": 2,
+      "delta_vph": 422.67,
+      "classificacao_anterior": "Alto desempenho observado",
+      "classificacao_recalculada": "Alto desempenho observado",
+      "regra_determinante": "Score de oportunidade 71.9 (>= 68.0) e volume de 117,583 views (>= 15.000).",
+      "popularity_score": 65.7,
+      "opportunity_score": 71.9,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 3.1 dias (75h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 20.4,
+          "peso": 0.25,
+          "contribuicao_ponderada": 5.1,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 0.41x (117,583 views / 288,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 77.5,
+          "peso": 0.2,
+          "contribuicao_ponderada": 15.51,
+          "informacao_ausente": false,
+          "motivo": "Velocidade real comprovada de 422.7 views/h medida em 0.34h entre coletas."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "Q8og76dpb4s",
+      "titulo": "Best GTA 6 Fails, Glitches & Random Moments #1 😂 (GTA VI Funny Compilation)",
+      "canal": "YEAHMAP - GTA 6",
+      "inscritos": 6,
+      "views": 109204,
+      "likes": 991,
+      "duracao_segundos": 491.0,
+      "orientation_status": "horizontal",
+      "is_vertical": false,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 18200.667,
+      "total_snapshots": 1,
+      "delta_vph": null,
+      "classificacao_anterior": "Destaque de crescimento",
+      "classificacao_recalculada": "Destaque de crescimento",
+      "regra_determinante": "Superação de canal de 18200.67x (>= 3.0x) com 109,204 views (>= 10.000).",
+      "popularity_score": 65.7,
+      "opportunity_score": 86.5,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 4.2 dias (99h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 18200.67x (109,204 views / 6 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 51.5,
+          "peso": 0.2,
+          "contribuicao_ponderada": 10.3,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (1096.3 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "yux8s3lwLss",
+      "titulo": "GTA 6 FUNNY MOMENTS & WINS #1 (GTA 6 FAILS)",
+      "canal": "PUMBA",
+      "inscritos": 5150000,
+      "views": 105917,
+      "likes": 841,
+      "duracao_segundos": 618.0,
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 0.021,
+      "total_snapshots": 3,
+      "delta_vph": 0.0,
+      "classificacao_anterior": "Desempenho intermediário",
+      "classificacao_recalculada": "Desempenho intermediário",
+      "regra_determinante": "Score de oportunidade 66.5 (>= 45.0) e volume de 105,917 views (>= 1.000).",
+      "popularity_score": 64.9,
+      "opportunity_score": 66.5,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 4.2 dias (101h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 20.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 5.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 0.02x (105,917 views / 5,150,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 51.2,
+          "peso": 0.2,
+          "contribuicao_ponderada": 10.25,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (1044.6 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "qbbE1h_wcb0",
+      "titulo": "The 6 BEST GTA 6 Niches for YouTube Shorts",
+      "canal": "Alex Christian",
+      "inscritos": 40000,
+      "views": 80985,
+      "likes": 914,
+      "duracao_segundos": 481.0,
+      "orientation_status": "horizontal",
+      "is_vertical": false,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 2.025,
+      "total_snapshots": 1,
+      "delta_vph": null,
+      "classificacao_anterior": "Alto desempenho observado",
+      "classificacao_recalculada": "Alto desempenho observado",
+      "regra_determinante": "Score de oportunidade 86.1 (>= 68.0) e volume de 80,985 views (>= 15.000).",
+      "popularity_score": 64.6,
+      "opportunity_score": 86.1,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 4.7 dias (113h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 2.02x (80,985 views / 40,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 49.3,
+          "peso": 0.2,
+          "contribuicao_ponderada": 9.85,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (716.1 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "CkOEHYjv6XU",
+      "titulo": "How To Start a GTA 6 YouTube Channel (Just Copy Me)",
+      "canal": "Romayroh",
+      "inscritos": 189000,
+      "views": 78099,
+      "likes": 2397,
+      "duracao_segundos": 920.0,
+      "orientation_status": "horizontal",
+      "is_vertical": false,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 0.413,
+      "total_snapshots": 1,
+      "delta_vph": null,
+      "classificacao_anterior": "Desempenho intermediário",
+      "classificacao_recalculada": "Desempenho intermediário",
+      "regra_determinante": "Score de oportunidade 66.6 (>= 45.0) e volume de 78,099 views (>= 1.000).",
+      "popularity_score": 72.0,
+      "opportunity_score": 66.6,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 3.2 dias (77h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 20.6,
+          "peso": 0.25,
+          "contribuicao_ponderada": 5.16,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 0.41x (78,099 views / 189,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 51.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 10.21,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (1003.8 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "vlq7aUr4Zf0",
+      "titulo": "GTA 6 FAILS - #6 (GTA 6 Funny Moments)",
+      "canal": "Red Arcade",
+      "inscritos": 5030000,
+      "views": 64123,
+      "likes": 1471,
+      "duracao_segundos": 1506.0,
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 0.003,
+      "total_snapshots": 3,
+      "delta_vph": 76091.33,
+      "classificacao_anterior": "Destaque de crescimento",
+      "classificacao_recalculada": "Destaque de crescimento",
+      "regra_determinante": "Velocidade comprovada de 76091.3 views/h (>= 1.000 v/h) com 3 snapshots.",
+      "popularity_score": 76.4,
+      "opportunity_score": 80.0,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 0.2 dias (4h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 20.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 5.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 0.00x (15,340 views / 5,030,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 100.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 20.0,
+          "informacao_ausente": false,
+          "motivo": "Velocidade real comprovada de 76091.3 views/h medida em 0.64h entre coletas."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "7AuuyNkhVSo",
+      "titulo": "(GTA 6) 6 Star Wanted Level! INSANE Police Chase & CHAOS in Vice City [PS5 PRO] 4K 60FPS",
+      "canal": "NextGenPlayz",
+      "inscritos": 88500,
+      "views": 22772,
+      "likes": null,
+      "duracao_segundos": 688.0,
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 0.257,
+      "total_snapshots": 2,
+      "delta_vph": 0.0,
+      "classificacao_anterior": "Desempenho intermediário",
+      "classificacao_recalculada": "Desempenho intermediário",
+      "regra_determinante": "Score de oportunidade 66.8 (>= 45.0) e volume de 22,772 views (>= 1.000).",
+      "popularity_score": 61.8,
+      "opportunity_score": 66.8,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 1.4 dias (32h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 20.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 5.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 0.26x (22,772 views / 88,500 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 49.2,
+          "peso": 0.2,
+          "contribuicao_ponderada": 9.83,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (700.7 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 80.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 12.0,
+          "informacao_ausente": true,
+          "motivo": "4/5 campos essenciais confirmados (80% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "Vs6zTtPZZ2Y",
+      "titulo": "GTA 6 WTF & FUNNY MOMENTS #2",
+      "canal": "ReplayNext Games",
+      "inscritos": 5600,
+      "views": 15610,
+      "likes": 114,
+      "duracao_segundos": 608.0,
+      "orientation_status": "horizontal",
+      "is_vertical": false,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 2.783,
+      "total_snapshots": 2,
+      "delta_vph": 78.32,
+      "classificacao_anterior": "Alto desempenho observado",
+      "classificacao_recalculada": "Alto desempenho observado",
+      "regra_determinante": "Score de oportunidade 88.8 (>= 68.0) e volume de 15,583 views (>= 15.000).",
+      "popularity_score": 55.1,
+      "opportunity_score": 88.8,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 2.3 dias (55h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 2.78x (15,583 views / 5,600 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 63.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 12.6,
+          "informacao_ausente": false,
+          "motivo": "Velocidade real comprovada de 78.3 views/h medida em 0.34h entre coletas."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "fo-gNxmAetE",
+      "titulo": "GTA 6 FUNNY MOMENTS & EPIC FAILS #3",
+      "canal": "ReplayNext Games",
+      "inscritos": 5600,
+      "views": 14096,
+      "likes": 91,
+      "duracao_segundos": 652.0,
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 2.474,
+      "total_snapshots": 2,
+      "delta_vph": 374.74,
+      "classificacao_anterior": "Desempenho intermediário",
+      "classificacao_recalculada": "Desempenho intermediário",
+      "regra_determinante": "Score de oportunidade 95.3 (>= 45.0) e volume de 13,857 views (>= 1.000).",
+      "popularity_score": 54.5,
+      "opportunity_score": 95.3,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 1.1 dias (27h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 2.47x (13,857 views / 5,600 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 76.5,
+          "peso": 0.2,
+          "contribuicao_ponderada": 15.3,
+          "informacao_ausente": false,
+          "motivo": "Velocidade real comprovada de 374.7 views/h medida em 0.64h entre coletas."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    },
+    {
+      "video_id": "eQoa40pGURE",
+      "titulo": "Funny NPC Interactions In GTA 6",
+      "canal": "Dafty",
+      "inscritos": 11100,
+      "views": 6939,
+      "likes": 88,
+      "duracao_segundos": 137.0,
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "ratio_views_subs": 0.625,
+      "total_snapshots": 1,
+      "delta_vph": null,
+      "classificacao_anterior": "Desempenho intermediário",
+      "classificacao_recalculada": "Desempenho intermediário",
+      "regra_determinante": "Score de oportunidade 66.6 (>= 45.0) e volume de 6,939 views (>= 1.000).",
+      "popularity_score": 53.4,
+      "opportunity_score": 66.6,
+      "opportunity_score_components": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 3.9 dias (92h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 31.2,
+          "peso": 0.25,
+          "contribuicao_ponderada": 7.81,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 0.62x (6,939 views / 11,100 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 37.6,
+          "peso": 0.2,
+          "contribuicao_ponderada": 7.51,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (74.8 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      }
+    }
+  ]
+}

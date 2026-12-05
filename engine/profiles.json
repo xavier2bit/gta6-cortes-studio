@@ -1,0 +1,50 @@
+{
+  "6IxKrzGPKek": {
+    "streamer": "LOUD Coringa",
+    "resolution": "1280x720",
+    "webcam": { "x": 1015, "y": 42, "w": 265, "h": 272 },
+    "gameplay_crop": "crop=405:720:350:0",
+    "pip_overlay": "50:110",
+    "pip_size": { "w": 320, "h": 328 }
+  },
+  "OIeLbmyraRQ": {
+    "streamer": "IShowSpeed",
+    "resolution": "1280x720",
+    "webcam": { "x": 0, "y": 420, "w": 260, "h": 235 },
+    "gameplay_crop": "crop=405:720:437:0",
+    "pip_overlay": "720:110",
+    "pip_size": { "w": 320, "h": 290 }
+  },
+  "X2rtbJJEvVE": {
+    "streamer": "Paulinho o LOKO #2",
+    "resolution": "1280x720",
+    "webcam": { "x": 0, "y": 5, "w": 338, "h": 268 },
+    "gameplay_crop": "crop=405:720:400:0",
+    "pip_overlay": "720:110",
+    "pip_size": { "w": 340, "h": 270 }
+  },
+  "cxuF5siTUQw": {
+    "streamer": "Paulinho o LOKO #1",
+    "resolution": "1280x720",
+    "webcam": { "x": 10, "y": 10, "w": 235, "h": 320 },
+    "gameplay_crop": "crop=405:720:437:0",
+    "pip_overlay": "720:110",
+    "pip_size": { "w": 320, "h": 420 }
+  },
+  "kVy8zSfuRc0": {
+    "streamer": "alanzoka",
+    "resolution": "1280x720",
+    "webcam": { "x": 1008, "y": 425, "w": 260, "h": 255 },
+    "gameplay_crop": "crop=405:720:300:0",
+    "pip_overlay": "50:110",
+    "pip_size": { "w": 320, "h": 314 }
+  },
+  "lfqmnrTEu_4": {
+    "streamer": "LipaoGamer",
+    "resolution": "1280x720",
+    "webcam": { "x": 12, "y": 20, "w": 285, "h": 248 },
+    "gameplay_crop": "crop=405:720:437:0",
+    "pip_overlay": "720:110",
+    "pip_size": { "w": 330, "h": 287 }
+  }
+}

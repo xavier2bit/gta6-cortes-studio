@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.10,Default,,0,0,0,,EU ACHO
+Dialogue: 0,0:00:00.10,0:00:00.26,Accent,,0,0,0,,QUE O
+Dialogue: 0,0:00:00.26,0:00:00.50,Default,,0,0,0,,DIA ME
+Dialogue: 0,0:00:00.50,0:00:02.50,Accent,,0,0,0,,MATAVA, SÓ
+Dialogue: 0,0:00:02.50,0:00:02.66,Default,,0,0,0,,QUE EU
+Dialogue: 0,0:00:02.66,0:00:02.90,Accent,,0,0,0,,TÔ BEM
+Dialogue: 0,0:00:02.90,0:00:03.34,Default,,0,0,0,,LONGE DA
+Dialogue: 0,0:00:03.34,0:00:31.00,Accent,,0,0,0,,ILHA. EU
+Dialogue: 0,0:00:31.00,0:00:31.38,Default,,0,0,0,,ACHO QUE
+Dialogue: 0,0:00:31.38,0:00:34.16,Accent,,0,0,0,,EU TÔ
+Dialogue: 0,0:00:34.16,0:00:36.20,Default,,0,0,0,,BEM LONGE
+Dialogue: 0,0:00:36.20,0:00:39.90,Accent,,0,0,0,,DA ILHA.

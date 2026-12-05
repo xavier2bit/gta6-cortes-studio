@@ -69,10 +69,55 @@ def run_highlight_pipeline(video_path: str,
     print("=" * 65)
     print("🛰️  GG NO CHAT — RADAR DE HIGHLIGHTS & DETECÇÃO MULTIMODAL")
     print("=" * 65)
-    print(f"Arquivo de Entrada: {video_path}")
+    
+    # Resolução e validação robusta do caminho do vídeo (independente de CWD)
+    original_input = video_path
+    root_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    checked_paths = []
 
-    if not os.path.exists(video_path):
-        raise FileNotFoundError(f"Video file not found: {video_path}")
+    if not video_path or not str(video_path).strip():
+        raise ValueError("Parâmetro de caminho de vídeo é obrigatório e não pode ser vazio.")
+
+    video_path = str(video_path).strip()
+
+    # Validação de formato/extensão suportada
+    valid_exts = {'.mp4', '.mov', '.mkv', '.webm', '.avi'}
+    ext = os.path.splitext(video_path)[1].lower()
+    if ext not in valid_exts:
+        raise ValueError(f"Formato de vídeo não suportado: '{ext}' para o arquivo '{original_input}'. Formatos suportados: {', '.join(sorted(valid_exts))}")
+
+    resolved_path = None
+
+    if os.path.isabs(video_path):
+        checked_paths.append(video_path)
+        if os.path.exists(video_path):
+            resolved_path = os.path.normpath(video_path)
+    else:
+        # 1. Tenta relativo ao ROOT_DIR
+        candidate_root = os.path.normpath(os.path.join(root_dir, video_path))
+        checked_paths.append(candidate_root)
+        if os.path.exists(candidate_root):
+            resolved_path = candidate_root
+        elif "/" not in video_path and "\\" not in video_path:
+            # 2. Se for nome simples, busca nos diretórios registrados do workspace
+            for subdir in [os.path.join(root_dir, "50_CORTES_AMANHA", "RAW"),
+                           os.path.join(root_dir, "temp"),
+                           os.path.join(root_dir, "input")]:
+                candidate_sub = os.path.normpath(os.path.join(subdir, video_path))
+                checked_paths.append(candidate_sub)
+                if os.path.exists(candidate_sub):
+                    resolved_path = candidate_sub
+                    break
+
+    if not resolved_path or not os.path.exists(resolved_path):
+        paths_str = "; ".join(checked_paths)
+        raise FileNotFoundError(f"Video file not found: '{original_input}'. Caminhos verificados: {paths_str}")
+
+    if not os.path.isfile(resolved_path):
+        raise ValueError(f"O caminho indicado não é um arquivo regular: '{resolved_path}'")
+
+    video_path = resolved_path
+    print(f"Arquivo de Entrada: {video_path}")
 
     total_duration = get_video_duration(video_path, ffprobe_bin)
     if max_duration and max_duration > 0:

@@ -1,0 +1,64 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.68,TikTokYellow,,0,0,0,,AS CARAS PAGARAM
+Dialogue: 0,0:00:00.72,0:00:01.19,TikTokWhite,,0,0,0,,PRA FALAR BEM
+Dialogue: 0,0:00:01.24,0:00:01.76,TikTokYellow,,0,0,0,,DO JOGO,
+Dialogue: 0,0:00:02.08,0:00:02.79,TikTokWhite,,0,0,0,,NADA DIREÇÃO OS
+Dialogue: 0,0:00:02.83,0:00:04.39,TikTokYellow,,0,0,0,,NÚMEROS, NUMBERS, NUMBERS,
+Dialogue: 0,0:00:04.63,0:00:05.13,TikTokWhite,,0,0,0,,DE ATÉ A
+Dialogue: 0,0:00:05.17,0:00:05.83,TikTokYellow,,0,0,0,,16 NEM LANÇOU
+Dialogue: 0,0:00:05.87,0:00:06.51,TikTokWhite,,0,0,0,,AINDA, JÁ TÁ
+Dialogue: 0,0:00:06.55,0:00:07.81,TikTokYellow,,0,0,0,,CHOTANDO A CONCORRÊNCIA,
+Dialogue: 0,0:00:07.87,0:00:08.34,TikTokWhite,,0,0,0,,JÁ TÁ QUEBRANDO
+Dialogue: 0,0:00:08.38,0:00:09.26,TikTokYellow,,0,0,0,,O RÉCO, JÁ
+Dialogue: 0,0:00:09.30,0:00:09.94,TikTokWhite,,0,0,0,,TÁ ATÉ PREOCUPANDO
+Dialogue: 0,0:00:09.98,0:00:10.74,TikTokYellow,,0,0,0,,OS LOGISTAS,
+Dialogue: 0,0:00:11.01,0:00:12.04,TikTokWhite,,0,0,0,,É ABSURDO! MAS
+Dialogue: 0,0:00:12.08,0:00:12.38,TikTokYellow,,0,0,0,,VOCÊ VAI TER
+Dialogue: 0,0:00:12.41,0:00:12.84,TikTokWhite,,0,0,0,,DE TUDO ISSO
+Dialogue: 0,0:00:12.88,0:00:13.50,TikTokYellow,,0,0,0,,AGORA!
+Dialogue: 0,0:00:14.71,0:00:15.15,TikTokWhite,,0,0,0,,E AÍ, NÉ?
+Dialogue: 0,0:00:15.18,0:00:16.05,TikTokYellow,,0,0,0,,TRÂNSITO! É, TERÁ
+Dialogue: 0,0:00:16.08,0:00:16.37,TikTokWhite,,0,0,0,,AQUI!
+Dialogue: 0,0:00:16.58,0:00:16.81,TikTokYellow,,0,0,0,,QUAL É O
+Dialogue: 0,0:00:16.85,0:00:17.44,TikTokWhite,,0,0,0,,JOGO MAIS VENDIDO
+Dialogue: 0,0:00:17.48,0:00:17.87,TikTokYellow,,0,0,0,,EM TODOS OS
+Dialogue: 0,0:00:17.91,0:00:18.49,TikTokWhite,,0,0,0,,TEMPOS, VOCÊ SABE?
+Dialogue: 0,0:00:19.26,0:00:19.85,TikTokYellow,,0,0,0,,DEPENDENDO DA SUA
+Dialogue: 0,0:00:19.89,0:00:20.73,TikTokWhite,,0,0,0,,FONTE, PODE SER
+Dialogue: 0,0:00:20.76,0:00:21.73,TikTokYellow,,0,0,0,,TETRIS OU MINECRAFT,
+Dialogue: 0,0:00:21.96,0:00:22.17,TikTokWhite,,0,0,0,,NÉ?
+Dialogue: 0,0:00:22.37,0:00:22.97,TikTokYellow,,0,0,0,,UM DOS DOIS,
+Dialogue: 0,0:00:23.10,0:00:23.39,TikTokWhite,,0,0,0,,QUE É SEGUNDO
+Dialogue: 0,0:00:23.42,0:00:23.92,TikTokYellow,,0,0,0,,O EQUIPE DE
+Dialogue: 0,0:00:23.96,0:00:25.03,TikTokWhite,,0,0,0,,TETRIS, VENDERAM 520
+Dialogue: 0,0:00:25.07,0:00:25.81,TikTokYellow,,0,0,0,,MILHÕES DE UNIDADES
+Dialogue: 0,0:00:25.85,0:00:26.42,TikTokWhite,,0,0,0,,NO MUNDO TODO,
+Dialogue: 0,0:00:26.46,0:00:27.13,TikTokYellow,,0,0,0,,EU JÁ JOGUEI
+Dialogue: 0,0:00:27.17,0:00:28.23,TikTokWhite,,0,0,0,,MUITO TETRIS, TENTAVA
+Dialogue: 0,0:00:28.26,0:00:29.33,TikTokYellow,,0,0,0,,ENCAIXAR, NÃO É
+Dialogue: 0,0:00:29.37,0:00:29.97,TikTokWhite,,0,0,0,,UM ESPALZINHO LÁ
+Dialogue: 0,0:00:30.01,0:00:30.78,TikTokYellow,,0,0,0,,LÁ, É, MAS
+Dialogue: 0,0:00:30.82,0:00:31.21,TikTokWhite,,0,0,0,,VAI LEMBRAR QUE
+Dialogue: 0,0:00:31.25,0:00:31.58,TikTokYellow,,0,0,0,,OS CARAS ESTÃO
+Dialogue: 0,0:00:31.62,0:00:32.71,TikTokWhite,,0,0,0,,CONTANDO QUALQUER VIAÇÃO
+Dialogue: 0,0:00:32.75,0:00:33.57,TikTokYellow,,0,0,0,,DE TETRIS, OK?
+Dialogue: 0,0:00:33.81,0:00:34.21,TikTokWhite,,0,0,0,,OS ÍVERSOS QUE
+Dialogue: 0,0:00:34.25,0:00:35.27,TikTokYellow,,0,0,0,,NÃO FORAM INSENCIADOS,
+Dialogue: 0,0:00:35.31,0:00:35.91,TikTokWhite,,0,0,0,,CONTANDO TAMBÉM,
+Dialogue: 0,0:00:36.21,0:00:36.82,TikTokYellow,,0,0,0,,QUE TETRIS FOI
+Dialogue: 0,0:00:36.86,0:00:37.49,TikTokWhite,,0,0,0,,LANÇADO EM TODAS
+Dialogue: 0,0:00:37.53,0:00:38.78,TikTokYellow,,0,0,0,,AS PLATAFORMAS POSSÍVEIS,
+Dialogue: 0,0:00:39.07,0:00:39.71,TikTokWhite,,0,0,0,,SÓ POR OUTRO
+Dialogue: 0,0:00:39.75,0:00:40.09,TikTokYellow,,0,0,0,,LADO...

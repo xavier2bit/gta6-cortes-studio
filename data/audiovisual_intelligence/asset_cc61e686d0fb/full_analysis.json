@@ -1,0 +1,808 @@
+{
+  "asset_id": "asset_cc61e686d0fb",
+  "tempo_processamento_segundos": 80.69,
+  "metadados_tecnicos": {
+    "asset_id": "asset_cc61e686d0fb",
+    "arquivo_origem": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_vlq7aUr4Zf0_ferrari_full_minute.mp4",
+    "nome_arquivo": "youtube_vlq7aUr4Zf0_ferrari_full_minute.mp4",
+    "tamanho_bytes": 42912456,
+    "tamanho_mb": 40.92,
+    "duracao_segundos": 60.0,
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 60.0,
+    "proporcao_aspecto": 1.778,
+    "is_vertical": false,
+    "orientacao_status": "FORMATO_HORIZONTAL_CONFIRMADO",
+    "codec_video": "h264",
+    "codec_audio": "aac",
+    "canais_audio": 2,
+    "sample_rate_audio": 48000,
+    "taxa_bits_total": 5721660,
+    "integridade_verificada": true,
+    "ingestado_em_utc": "2026-11-24T00:21:36.103217+00:00"
+  },
+  "resumo_eventos": {
+    "total_eventos_visuais": 17,
+    "total_cortes_plano": 10,
+    "total_eventos_sonoros": 12,
+    "total_falas_transcritas": 10,
+    "total_highlights_selecionados": 2
+  },
+  "highlights": [
+    {
+      "id": "highlight_1_0s",
+      "rank": 1,
+      "categoria": "Fails",
+      "start": 0.25,
+      "end": 20.38,
+      "duration": 20.13,
+      "climax_time": 3,
+      "highlight_score": 82.9,
+      "sub_scores": {
+        "intensidade_visual": 45.0,
+        "intensidade_sonora": 100.0,
+        "surpresa": 92.0,
+        "clareza_narrativa": 90.0,
+        "potencial_reacao": 100.0,
+        "potencial_entretenimento": 75.6,
+        "facilidade_compreensao_sem_contexto": 90.0
+      },
+      "classificacao_explicavel": {
+        "potencial_retencao": 89.6,
+        "forca_gancho_inicial": 75.2,
+        "intensidade_acontecimento": 72.5,
+        "clareza_contexto": 90.0,
+        "qualidade_climax": 95.2,
+        "forca_reacao_conclusao": 100.0,
+        "independencia_narrativa": 90.0,
+        "qualidade_audiovisual": 95.0
+      },
+      "retencao_audiencia": {
+        "tipo": "potencial_estimado",
+        "retencao_real_disponivel": false,
+        "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+        "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+        "score_potencial_retencao": 89.6,
+        "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+        "indicadores_estimados": {
+          "picos_audio_reacao": 100.0,
+          "mudancas_visuais_bruscas": 45.0,
+          "acontecimento_inesperado": 92.0,
+          "clareza_contexto": 90.0,
+          "ritmo_sem_zonas_mortas": 95.0
+        }
+      },
+      "confianca": "ALTA",
+      "hook_title": "REAÇÃO ÉPICA: 'CARACA, O QUE É ISSO?!'",
+      "dossie_editorial": {
+        "1_nome_do_momento": "Highlight #1: REAÇÃO ÉPICA: 'CARACA, O QUE É ISSO?!'",
+        "2_categoria": "Fails",
+        "3_timestamp_inicial_final": "0.25s até 20.38s",
+        "4_duracao_sugerida": "20.1 segundos",
+        "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Fails) com transição clara entre preparação, choque e consequência.",
+        "6_gancho_recomendado": "[STATUS: INFERIDO] 'REAÇÃO ÉPICA: 'CARACA, O QUE É ISSO?!'' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+        "7_climax": "[STATUS: VERIFICADO] Clímax em t=3.0s — Ruptura de energia e acontecimento principal da cena.",
+        "8_desfecho": "Resolução em t=20.4s após clímax de energia em t=3.0s. Conclusão com fala de reação: \"Meu Deus.\".",
+        "9_falas_relevantes": "\"Sai fora.\" (1.65s) | \"Sai fora.\" (4.31s) | \"Sai fora.\" (8.6s) | \"Meu Deus.\" (11.32s)",
+        "10_eventos_sonoros": "scream_or_shout (1.85s) | scream_or_shout (4.1s) | scream_or_shout (4.35s) | pausa_ou_silencio (0.25s) | pausa_ou_silencio (5.5s)",
+        "11_eventos_visuais": "tela_morte_wasted (0.0s) | dano_critico_vida (17.5s) | dano_critico_vida (18.0s)",
+        "12_highlight_score": 82.9,
+        "13_justificativa_da_pontuacao": "Intensidade Visual 45.0/100, Sonora 100.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 75.6/100, Sem Contexto 90.0/100. Motivo: Morte do jogador ou falha catastrófica confirmada por desaturação da tela.",
+        "14_confianca_da_analise": "ALTA",
+        "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+        "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+        "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+        "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 0.25s (alinhado a pausa). Ponto ótimo de saída: 20.38s (após o desfecho). Não cortar antes de 3.00s."
+      },
+      "production_brief": {
+        "brief_id": "brief_asset_cc61e686d0fb_1",
+        "asset_id": "asset_cc61e686d0fb",
+        "origem_autorizada": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_vlq7aUr4Zf0_ferrari_full_minute.mp4",
+        "duracao_total_origem_segundos": 60.0,
+        "in_point": 0.25,
+        "out_point": 20.38,
+        "duration": 20.13,
+        "duracao_corte_segundos": 20.13,
+        "climax_point": 3,
+        "category": "Fails",
+        "highlight_score": 82.9,
+        "hook_title": "REAÇÃO ÉPICA: 'CARACA, O QUE É ISSO?!'",
+        "justificativa": "Intensidade Visual 45.0/100, Sonora 100.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 75.6/100, Sem Contexto 90.0/100. Motivo: Morte do jogador ou falha catastrófica confirmada por desaturação da tela.",
+        "video_original_id": "asset_cc61e686d0fb",
+        "arquivo_local_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_vlq7aUr4Zf0_ferrari_full_minute.mp4",
+        "titulo_highlight": "REAÇÃO ÉPICA: 'CARACA, O QUE É ISSO?!' — Fails",
+        "contexto_anterior": "Cena inicia em t=0.2s. Contexto preparatório antes da ruptura em t=3.0s. Abertura com diálogo: \"Sai fora.\".",
+        "descricao_acontecimento": "Sequência de Fails em GTA VI com preparação e reação integradas.",
+        "climax": "[STATUS: VERIFICADO] Clímax em t=3.0s — Ruptura de energia e acontecimento principal da cena.",
+        "reacao_conclusao": "Resolução em t=20.4s após clímax de energia em t=3.0s. Conclusão com fala de reação: \"Meu Deus.\".",
+        "transcricao_completa": "Sai fora. | Sai fora. | Sai fora. | Meu Deus.",
+        "hook_sugerido": "REAÇÃO ÉPICA: 'CARACA, O QUE É ISSO?!'",
+        "justificativa_selecao": "Intensidade Visual 45.0/100, Sonora 100.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 75.6/100, Sem Contexto 90.0/100. Motivo: Morte do jogador ou falha catastrófica confirmada por desaturação da tela.",
+        "score_editorial": 82.9,
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 89.6,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 100.0,
+            "mudancas_visuais_bruscas": 45.0,
+            "acontecimento_inesperado": 92.0,
+            "clareza_contexto": 90.0,
+            "ritmo_sem_zonas_mortas": 95.0
+          }
+        },
+        "classificacao_explicavel_8_criterios": {
+          "potencial_retencao": 89.6,
+          "forca_gancho_inicial": 75.2,
+          "intensidade_acontecimento": 72.5,
+          "clareza_contexto": 90.0,
+          "qualidade_climax": 95.2,
+          "forca_reacao_conclusao": 100.0,
+          "independencia_narrativa": 90.0,
+          "qualidade_audiovisual": 95.0
+        },
+        "orientacao_edicao": {
+          "layout": "SPLIT_OR_PIP_9_16",
+          "safe_zone_bottom_px": 380,
+          "target_lufs": -16.0,
+          "unsharp_filter": "3:3:0.5"
+        },
+        "elementos_audio_preservar": [
+          "Voz do streamer limpa de ruídos",
+          "Efeito sonoro do impacto / explosão",
+          "Reação vocal espontânea"
+        ],
+        "faixas_duracao": {
+          "15_20s": "0.0s a 18.0s (18.0s) — Corte dinâmico ultrarrápido para Reels",
+          "20_30s": "0.0s a 25.0s (25.0s) — Recomendado GG NO CHAT — Retenção Ouro",
+          "30_45s": "0.0s a 38.0s (38.0s) — Narrativa estendida com contexto completo",
+          "45_60s": "0.0s a 52.0s (52.0s) — Apenas se houver diálogo crucial"
+        }
+      }
+    },
+    {
+      "id": "highlight_2_35s",
+      "rank": 2,
+      "categoria": "Funny Moments",
+      "start": 35.23,
+      "end": 57.63,
+      "duration": 22.4,
+      "climax_time": 44,
+      "highlight_score": 92.0,
+      "sub_scores": {
+        "intensidade_visual": 100.0,
+        "intensidade_sonora": 100.0,
+        "surpresa": 75.0,
+        "clareza_narrativa": 90.0,
+        "potencial_reacao": 100.0,
+        "potencial_entretenimento": 92.5,
+        "facilidade_compreensao_sem_contexto": 80.0
+      },
+      "classificacao_explicavel": {
+        "potencial_retencao": 91.8,
+        "forca_gancho_inicial": 100.0,
+        "intensidade_acontecimento": 100.0,
+        "clareza_contexto": 90.0,
+        "qualidade_climax": 85.0,
+        "forca_reacao_conclusao": 100.0,
+        "independencia_narrativa": 80.0,
+        "qualidade_audiovisual": 95.0
+      },
+      "retencao_audiencia": {
+        "tipo": "potencial_estimado",
+        "retencao_real_disponivel": false,
+        "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+        "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+        "score_potencial_retencao": 91.8,
+        "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+        "indicadores_estimados": {
+          "picos_audio_reacao": 100.0,
+          "mudancas_visuais_bruscas": 100.0,
+          "acontecimento_inesperado": 75.0,
+          "clareza_contexto": 90.0,
+          "ritmo_sem_zonas_mortas": 95.0
+        }
+      },
+      "confianca": "MÉDIA",
+      "hook_title": "'NOSSA, TÁ MUITO CARO.'",
+      "dossie_editorial": {
+        "1_nome_do_momento": "Highlight #2: 'NOSSA, TÁ MUITO CARO.'",
+        "2_categoria": "Funny Moments",
+        "3_timestamp_inicial_final": "35.23s até 57.63s",
+        "4_duracao_sugerida": "22.4 segundos",
+        "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Funny Moments) com transição clara entre preparação, choque e consequência.",
+        "6_gancho_recomendado": "[STATUS: INFERIDO] ''NOSSA, TÁ MUITO CARO.'' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+        "7_climax": "[STATUS: VERIFICADO] Clímax em t=44.0s — Ruptura de energia e acontecimento principal da cena.",
+        "8_desfecho": "Resolução em t=57.6s após clímax de energia em t=44.0s. Conclusão com fala de reação: \"Isso, gente.\".",
+        "9_falas_relevantes": "\"Nossa, tá muito caro.\" (35.63s) | \"Vê, vê.\" (37.47s) | \"Nossa, bate a Ferrari.\" (45.31s) | \"Isso, gente.\" (56.41s)",
+        "10_eventos_sonoros": "scream_or_shout (43.6s) | scream_or_shout (44.85s) | scream_or_shout (45.35s) | scream_or_shout (54.35s) | scream_or_shout (54.6s) | scream_or_shout (54.85s)",
+        "11_eventos_visuais": "mudanca_de_cena (35.0s) | mudanca_de_cena (36.25s) | mudanca_de_cena (38.5s) | mudanca_de_cena (40.25s) | mudanca_de_cena (43.0s) | mudanca_de_cena (50.25s) | mudanca_de_cena (52.5s) | mudanca_de_cena (54.75s) | movimentacao_intensa (34.5s) | movimentacao_intensa (36.0s) | movimentacao_intensa (38.0s) | movimentacao_intensa (39.5s)",
+        "12_highlight_score": 92.0,
+        "13_justificativa_da_pontuacao": "Intensidade Visual 100.0/100, Sonora 100.0/100, Surpresa 75.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 92.5/100, Sem Contexto 80.0/100. Motivo: Reação vocal expressiva / risada marcante detectada no áudio.",
+        "14_confianca_da_analise": "MÉDIA",
+        "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+        "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+        "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+        "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 35.23s (alinhado a pausa). Ponto ótimo de saída: 57.63s (após o desfecho). Não cortar antes de 44.00s."
+      },
+      "production_brief": {
+        "brief_id": "brief_asset_cc61e686d0fb_2",
+        "asset_id": "asset_cc61e686d0fb",
+        "origem_autorizada": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_vlq7aUr4Zf0_ferrari_full_minute.mp4",
+        "duracao_total_origem_segundos": 60.0,
+        "in_point": 35.23,
+        "out_point": 57.63,
+        "duration": 22.4,
+        "duracao_corte_segundos": 22.4,
+        "climax_point": 44,
+        "category": "Funny Moments",
+        "highlight_score": 92.0,
+        "hook_title": "'NOSSA, TÁ MUITO CARO.'",
+        "justificativa": "Intensidade Visual 100.0/100, Sonora 100.0/100, Surpresa 75.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 92.5/100, Sem Contexto 80.0/100. Motivo: Reação vocal expressiva / risada marcante detectada no áudio.",
+        "video_original_id": "asset_cc61e686d0fb",
+        "arquivo_local_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_vlq7aUr4Zf0_ferrari_full_minute.mp4",
+        "titulo_highlight": "'NOSSA, TÁ MUITO CARO.' — Funny Moments",
+        "contexto_anterior": "Cena inicia em t=35.2s. Contexto preparatório antes da ruptura em t=44.0s. Abertura com diálogo: \"Nossa, tá muito caro.\".",
+        "descricao_acontecimento": "Sequência de Funny Moments em GTA VI com preparação e reação integradas.",
+        "climax": "[STATUS: VERIFICADO] Clímax em t=44.0s — Ruptura de energia e acontecimento principal da cena.",
+        "reacao_conclusao": "Resolução em t=57.6s após clímax de energia em t=44.0s. Conclusão com fala de reação: \"Isso, gente.\".",
+        "transcricao_completa": "Nossa, tá muito caro. | Vê, vê. | Nossa, bate a Ferrari. | Isso, gente.",
+        "hook_sugerido": "'NOSSA, TÁ MUITO CARO.'",
+        "justificativa_selecao": "Intensidade Visual 100.0/100, Sonora 100.0/100, Surpresa 75.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 92.5/100, Sem Contexto 80.0/100. Motivo: Reação vocal expressiva / risada marcante detectada no áudio.",
+        "score_editorial": 92.0,
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 91.8,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 100.0,
+            "mudancas_visuais_bruscas": 100.0,
+            "acontecimento_inesperado": 75.0,
+            "clareza_contexto": 90.0,
+            "ritmo_sem_zonas_mortas": 95.0
+          }
+        },
+        "classificacao_explicavel_8_criterios": {
+          "potencial_retencao": 91.8,
+          "forca_gancho_inicial": 100.0,
+          "intensidade_acontecimento": 100.0,
+          "clareza_contexto": 90.0,
+          "qualidade_climax": 85.0,
+          "forca_reacao_conclusao": 100.0,
+          "independencia_narrativa": 80.0,
+          "qualidade_audiovisual": 95.0
+        },
+        "orientacao_edicao": {
+          "layout": "SPLIT_OR_PIP_9_16",
+          "safe_zone_bottom_px": 380,
+          "target_lufs": -16.0,
+          "unsharp_filter": "3:3:0.5"
+        },
+        "elementos_audio_preservar": [
+          "Voz do streamer limpa de ruídos",
+          "Efeito sonoro do impacto / explosão",
+          "Reação vocal espontânea"
+        ],
+        "faixas_duracao": {
+          "15_20s": "35.0s a 53.0s (18.0s) — Corte dinâmico ultrarrápido para Reels",
+          "20_30s": "31.5s a 56.5s (25.0s) — Recomendado GG NO CHAT — Retenção Ouro",
+          "30_45s": "22.0s a 60.0s (38.0s) — Narrativa estendida com contexto completo",
+          "45_60s": "8.0s a 60.0s (52.0s) — Apenas se houver diálogo crucial"
+        }
+      }
+    }
+  ],
+  "eventos_visuais": [
+    {
+      "timestamp_inicio": 0.0,
+      "timestamp_fim": 33.75,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 33.75s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 0.0s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 33.75,
+      "timestamp_fim": 35.0,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 1.25s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 33.75s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 35.0,
+      "timestamp_fim": 36.25,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 1.25s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 35.0s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 36.25,
+      "timestamp_fim": 38.5,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 2.25s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 36.25s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 38.5,
+      "timestamp_fim": 40.25,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 1.75s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 38.5s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 40.25,
+      "timestamp_fim": 43.0,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 2.75s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 40.25s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 43.0,
+      "timestamp_fim": 50.25,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 7.25s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 43.0s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 50.25,
+      "timestamp_fim": 52.5,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 2.25s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 50.25s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 52.5,
+      "timestamp_fim": 54.75,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 2.25s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 52.5s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 54.75,
+      "timestamp_fim": 59.98,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 5.23s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 54.75s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 34.5,
+      "timestamp_fim": 35.5,
+      "tipo_evento": "movimentacao_intensa",
+      "descricao": "Movimentação visual de alta velocidade na cena (perseguição, manobra ou ação rápida)",
+      "evidencia_observada": "Fluxo óptico/diferença de frames atingiu pico de 49.5 (média da cena: 26.1).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 36.0,
+      "timestamp_fim": 37.5,
+      "tipo_evento": "movimentacao_intensa",
+      "descricao": "Movimentação visual de alta velocidade na cena (perseguição, manobra ou ação rápida)",
+      "evidencia_observada": "Fluxo óptico/diferença de frames atingiu pico de 47.6 (média da cena: 26.1).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 38.0,
+      "timestamp_fim": 39.0,
+      "tipo_evento": "movimentacao_intensa",
+      "descricao": "Movimentação visual de alta velocidade na cena (perseguição, manobra ou ação rápida)",
+      "evidencia_observada": "Fluxo óptico/diferença de frames atingiu pico de 50.8 (média da cena: 26.1).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 39.5,
+      "timestamp_fim": 40.5,
+      "tipo_evento": "movimentacao_intensa",
+      "descricao": "Movimentação visual de alta velocidade na cena (perseguição, manobra ou ação rápida)",
+      "evidencia_observada": "Fluxo óptico/diferença de frames atingiu pico de 51.0 (média da cena: 26.1).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 0.0,
+      "timestamp_fim": 2.0,
+      "tipo_evento": "tela_morte_wasted",
+      "descricao": "Tela de Morte do Jogador ('WASTED' / Desaturação Total)",
+      "evidencia_observada": "Queda drástica de saturação cromática da cena com banner contrastante central.",
+      "confianca": 0.94
+    },
+    {
+      "timestamp_inicio": 17.5,
+      "timestamp_fim": 18.3,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    },
+    {
+      "timestamp_inicio": 18.0,
+      "timestamp_fim": 18.8,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    }
+  ],
+  "eventos_sonoros": [
+    {
+      "timestamp_inicio": 1.85,
+      "timestamp_fim": 3.05,
+      "tipo_evento": "scream_or_shout",
+      "descricao": "Grito, risada alta ou reação vocal expressiva do streamer",
+      "evidencia_observada": "Elevação de 2.3x acima da média e centroide espectral vocal agudo (1971 Hz).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 4.1,
+      "timestamp_fim": 5.3,
+      "tipo_evento": "scream_or_shout",
+      "descricao": "Grito, risada alta ou reação vocal expressiva do streamer",
+      "evidencia_observada": "Elevação de 2.5x acima da média e centroide espectral vocal agudo (2188 Hz).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 4.35,
+      "timestamp_fim": 5.55,
+      "tipo_evento": "scream_or_shout",
+      "descricao": "Grito, risada alta ou reação vocal expressiva do streamer",
+      "evidencia_observada": "Elevação de 2.6x acima da média e centroide espectral vocal agudo (1876 Hz).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 24.35,
+      "timestamp_fim": 25.55,
+      "tipo_evento": "scream_or_shout",
+      "descricao": "Grito, risada alta ou reação vocal expressiva do streamer",
+      "evidencia_observada": "Elevação de 2.3x acima da média e centroide espectral vocal agudo (1844 Hz).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 43.6,
+      "timestamp_fim": 44.8,
+      "tipo_evento": "scream_or_shout",
+      "descricao": "Grito, risada alta ou reação vocal expressiva do streamer",
+      "evidencia_observada": "Elevação de 2.5x acima da média e centroide espectral vocal agudo (2191 Hz).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 44.85,
+      "timestamp_fim": 46.05,
+      "tipo_evento": "scream_or_shout",
+      "descricao": "Grito, risada alta ou reação vocal expressiva do streamer",
+      "evidencia_observada": "Elevação de 2.4x acima da média e centroide espectral vocal agudo (1829 Hz).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 45.35,
+      "timestamp_fim": 46.55,
+      "tipo_evento": "scream_or_shout",
+      "descricao": "Grito, risada alta ou reação vocal expressiva do streamer",
+      "evidencia_observada": "Elevação de 2.3x acima da média e centroide espectral vocal agudo (2065 Hz).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 54.35,
+      "timestamp_fim": 55.55,
+      "tipo_evento": "scream_or_shout",
+      "descricao": "Grito, risada alta ou reação vocal expressiva do streamer",
+      "evidencia_observada": "Elevação de 2.3x acima da média e centroide espectral vocal agudo (2164 Hz).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 54.6,
+      "timestamp_fim": 55.8,
+      "tipo_evento": "scream_or_shout",
+      "descricao": "Grito, risada alta ou reação vocal expressiva do streamer",
+      "evidencia_observada": "Elevação de 2.7x acima da média e centroide espectral vocal agudo (2232 Hz).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 54.85,
+      "timestamp_fim": 56.05,
+      "tipo_evento": "scream_or_shout",
+      "descricao": "Grito, risada alta ou reação vocal expressiva do streamer",
+      "evidencia_observada": "Elevação de 2.6x acima da média e centroide espectral vocal agudo (2144 Hz).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 0.25,
+      "timestamp_fim": 1.25,
+      "tipo_evento": "pausa_ou_silencio",
+      "descricao": "Pausa natural na fala ou silêncio na trilha sonora (ponto ideal de transição)",
+      "evidencia_observada": "Energia RMS abaixo de 15% da média de áudio da cena (1.0s).",
+      "confianca": 0.9
+    },
+    {
+      "timestamp_inicio": 5.5,
+      "timestamp_fim": 6.25,
+      "tipo_evento": "pausa_ou_silencio",
+      "descricao": "Pausa natural na fala ou silêncio na trilha sonora (ponto ideal de transição)",
+      "evidencia_observada": "Energia RMS abaixo de 15% da média de áudio da cena (0.8s).",
+      "confianca": 0.9
+    }
+  ],
+  "falas_transcritas": [
+    {
+      "timestamp_inicio": 1.65,
+      "timestamp_fim": 2.61,
+      "texto": "Sai fora.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Sai",
+          "start": 1.65,
+          "end": 2.19,
+          "probability": 0.02
+        },
+        {
+          "word": "fora.",
+          "start": 2.19,
+          "end": 2.61,
+          "probability": 0.88
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 4.31,
+      "timestamp_fim": 4.95,
+      "texto": "Sai fora.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Sai",
+          "start": 4.31,
+          "end": 4.45,
+          "probability": 0.37
+        },
+        {
+          "word": "fora.",
+          "start": 4.45,
+          "end": 4.95,
+          "probability": 0.94
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 8.6,
+      "timestamp_fim": 10.76,
+      "texto": "Sai fora.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Sai",
+          "start": 8.6,
+          "end": 9.68,
+          "probability": 0.02
+        },
+        {
+          "word": "fora.",
+          "start": 9.68,
+          "end": 10.76,
+          "probability": 0.66
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 11.32,
+      "timestamp_fim": 19.78,
+      "texto": "Meu Deus.",
+      "buzz_score": 0.35,
+      "palavras": [
+        {
+          "word": "Meu",
+          "start": 11.32,
+          "end": 11.32,
+          "probability": 0.07
+        },
+        {
+          "word": "Deus.",
+          "start": 13.3,
+          "end": 19.78,
+          "probability": 1.0
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 25.92,
+      "timestamp_fim": 26.72,
+      "texto": "Meu Deus.",
+      "buzz_score": 0.35,
+      "palavras": [
+        {
+          "word": "Meu",
+          "start": 25.92,
+          "end": 26.24,
+          "probability": 0.88
+        },
+        {
+          "word": "Deus.",
+          "start": 26.24,
+          "end": 26.72,
+          "probability": 1.0
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 32.45,
+      "timestamp_fim": 35.09,
+      "texto": "Primeira Ferrari na nossa mão rapaz.",
+      "buzz_score": 0.35,
+      "palavras": [
+        {
+          "word": "Primeira",
+          "start": 32.45,
+          "end": 32.91,
+          "probability": 0.66
+        },
+        {
+          "word": "Ferrari",
+          "start": 32.91,
+          "end": 33.33,
+          "probability": 0.72
+        },
+        {
+          "word": "na",
+          "start": 33.33,
+          "end": 33.63,
+          "probability": 0.61
+        },
+        {
+          "word": "nossa",
+          "start": 33.63,
+          "end": 33.91,
+          "probability": 0.98
+        },
+        {
+          "word": "mão",
+          "start": 33.91,
+          "end": 34.23,
+          "probability": 0.51
+        },
+        {
+          "word": "rapaz.",
+          "start": 34.23,
+          "end": 35.09,
+          "probability": 0.79
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 35.63,
+      "timestamp_fim": 37.33,
+      "texto": "Nossa, tá muito caro.",
+      "buzz_score": 0.35,
+      "palavras": [
+        {
+          "word": "Nossa,",
+          "start": 35.63,
+          "end": 36.49,
+          "probability": 0.53
+        },
+        {
+          "word": "tá",
+          "start": 36.49,
+          "end": 36.79,
+          "probability": 0.24
+        },
+        {
+          "word": "muito",
+          "start": 36.79,
+          "end": 37.01,
+          "probability": 0.69
+        },
+        {
+          "word": "caro.",
+          "start": 37.01,
+          "end": 37.33,
+          "probability": 0.78
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 37.47,
+      "timestamp_fim": 39.05,
+      "texto": "Vê, vê.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Vê,",
+          "start": 37.47,
+          "end": 37.51,
+          "probability": 0.2
+        },
+        {
+          "word": "vê.",
+          "start": 37.77,
+          "end": 39.05,
+          "probability": 0.27
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 45.31,
+      "timestamp_fim": 46.57,
+      "texto": "Nossa, bate a Ferrari.",
+      "buzz_score": 0.35,
+      "palavras": [
+        {
+          "word": "Nossa,",
+          "start": 45.31,
+          "end": 45.91,
+          "probability": 0.21
+        },
+        {
+          "word": "bate",
+          "start": 45.97,
+          "end": 46.15,
+          "probability": 0.39
+        },
+        {
+          "word": "a",
+          "start": 46.15,
+          "end": 46.25,
+          "probability": 0.5
+        },
+        {
+          "word": "Ferrari.",
+          "start": 46.25,
+          "end": 46.57,
+          "probability": 0.04
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 56.41,
+      "timestamp_fim": 57.03,
+      "texto": "Isso, gente.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Isso,",
+          "start": 56.41,
+          "end": 56.67,
+          "probability": 0.12
+        },
+        {
+          "word": "gente.",
+          "start": 57.03,
+          "end": 57.03,
+          "probability": 0.46
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    }
+  ]
+}

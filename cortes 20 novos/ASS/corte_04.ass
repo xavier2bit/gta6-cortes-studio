@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:14.88,0:00:16.08,Default,,0,0,0,,DESPROMOTO, DESPROMOTO...
+Dialogue: 0,0:00:16.08,0:00:16.72,Accent,,0,0,0,,O QUE
+Dialogue: 0,0:00:16.72,0:00:17.02,Default,,0,0,0,,ESTÁ ACONTECENDO?
+Dialogue: 0,0:00:17.62,0:00:17.62,Accent,,0,0,0,,RECONNECTA ELE,
+Dialogue: 0,0:00:17.62,0:00:18.08,Default,,0,0,0,,SEIT O
+Dialogue: 0,0:00:18.08,0:00:18.08,Accent,,0,0,0,,QUE ESTÁ
+Dialogue: 0,0:00:18.08,0:00:18.26,Default,,0,0,0,,ACONTECENDO? ACE,
+Dialogue: 0,0:00:21.76,0:00:22.48,Accent,,0,0,0,,PEPPER E
+Dialogue: 0,0:00:22.48,0:00:22.78,Default,,0,0,0,,FEDE A
+Dialogue: 0,0:00:22.78,0:00:23.52,Accent,,0,0,0,,GENTE. O
+Dialogue: 0,0:00:23.52,0:00:23.60,Default,,0,0,0,,QUE ESTÁ
+Dialogue: 0,0:00:23.60,0:00:23.68,Accent,,0,0,0,,ACONTECENDO? AFF...
+Dialogue: 0,0:00:23.68,0:00:23.74,Default,,0,0,0,,FIQUEI NA
+Dialogue: 0,0:00:23.74,0:00:24.30,Accent,,0,0,0,,ESCUTA. FIQUEI
+Dialogue: 0,0:00:24.30,0:00:24.34,Default,,0,0,0,,NA ESCUTA.
+Dialogue: 0,0:00:25.04,0:00:25.96,Accent,,0,0,0,,APENAS DE
+Dialogue: 0,0:00:25.96,0:00:27.22,Default,,0,0,0,,ONDE? O
+Dialogue: 0,0:00:27.22,0:00:28.38,Accent,,0,0,0,,QUE ESTÁ
+Dialogue: 0,0:00:28.38,0:00:28.98,Default,,0,0,0,,ACONTECENDO? RIOTA.
+Dialogue: 0,0:00:29.56,0:00:29.70,Accent,,0,0,0,,COM A국A
+Dialogue: 0,0:00:29.70,0:00:30.08,Default,,0,0,0,,PASSA! O
+Dialogue: 0,0:00:30.08,0:00:30.34,Accent,,0,0,0,,QUE É
+Dialogue: 0,0:00:30.34,0:00:30.48,Default,,0,0,0,,ISSO?

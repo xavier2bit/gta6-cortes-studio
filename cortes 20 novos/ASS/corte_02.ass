@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.66,0:00:01.30,Default,,0,0,0,,APESAR DISSO,
+Dialogue: 0,0:00:01.40,0:00:01.64,Accent,,0,0,0,,TÁ VENDO
+Dialogue: 0,0:00:01.64,0:00:02.14,Default,,0,0,0,,BEM, FALA
+Dialogue: 0,0:00:02.14,0:00:02.48,Accent,,0,0,0,,A VERDADE,
+Dialogue: 0,0:00:02.64,0:00:03.00,Default,,0,0,0,,GALERA, EU
+Dialogue: 0,0:00:03.00,0:00:03.36,Accent,,0,0,0,,TÔ AFIZUÊ,
+Dialogue: 0,0:00:03.44,0:00:08.36,Default,,0,0,0,,NÉ? VAMOS
+Dialogue: 0,0:00:08.36,0:00:08.90,Accent,,0,0,0,,EMBORA, VAMOS
+Dialogue: 0,0:00:09.24,0:00:14.06,Accent,,0,0,0,,EMBORA. DE
+Dialogue: 0,0:00:14.06,0:00:14.52,Default,,0,0,0,,BOA, DE
+Dialogue: 0,0:00:16.18,0:00:17.78,Accent,,0,0,0,,BOA. DE
+Dialogue: 0,0:00:17.78,0:00:18.50,Default,,0,0,0,,BOA, DE
+Dialogue: 0,0:00:18.50,0:00:19.44,Accent,,0,0,0,,BOA. DE
+Dialogue: 0,0:00:19.44,0:00:19.86,Default,,0,0,0,,BOA, VOCÊ
+Dialogue: 0,0:00:19.86,0:00:20.04,Accent,,0,0,0,,NÃO VAI
+Dialogue: 0,0:00:20.04,0:00:20.78,Default,,0,0,0,,QUERER ARRUMAR
+Dialogue: 0,0:00:20.78,0:00:21.28,Accent,,0,0,0,,TRETA POR
+Dialogue: 0,0:00:21.28,0:00:21.70,Default,,0,0,0,,CAUSA DE
+Dialogue: 0,0:00:21.70,0:00:22.10,Accent,,0,0,0,,UM NEGÓCIO
+Dialogue: 0,0:00:22.10,0:00:22.38,Default,,0,0,0,,QUE NÃO
+Dialogue: 0,0:00:22.38,0:00:22.70,Accent,,0,0,0,,É SEU,
+Dialogue: 0,0:00:22.82,0:00:23.22,Default,,0,0,0,,NÉ IRMÃO?
+Dialogue: 0,0:00:24.52,0:00:25.00,Accent,,0,0,0,,FICA DE
+Dialogue: 0,0:00:25.00,0:00:37.98,Default,,0,0,0,,BOA. FICA
+Dialogue: 0,0:00:37.98,0:00:37.98,Accent,,0,0,0,,DE BOA.

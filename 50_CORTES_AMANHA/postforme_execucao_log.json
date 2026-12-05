@@ -1,0 +1,141 @@
+[
+  {
+    "corte_id": "corte_01",
+    "success": true,
+    "post_id": "sp_uGlLZhEZwXWXzFkTjYN8",
+    "scheduled_at_brt": "2026-11-23 09:00",
+    "scheduled_at_utc": "2026-11-23T12:00:00.000Z",
+    "media_url": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_P2rOh8vlMzxLaL9uNWC/5a4b9ad5d4048de33297b571"
+  },
+  {
+    "corte_id": "corte_02",
+    "success": true,
+    "post_id": "sp_s16ntdhyHVkKoWFDgv6J",
+    "scheduled_at_brt": "2026-11-23 09:45",
+    "scheduled_at_utc": "2026-11-23T12:45:00.000Z",
+    "media_url": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_P2rOh8vlMzxLaL9uNWC/f3683c05a39ff625d8e5dcc4"
+  },
+  {
+    "corte_id": "corte_03",
+    "success": true,
+    "post_id": "sp_xvbY6Ng5KOfhrgo3BWA",
+    "scheduled_at_brt": "2026-11-23 10:30",
+    "scheduled_at_utc": "2026-11-23T13:30:00.000Z",
+    "media_url": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_P2rOh8vlMzxLaL9uNWC/cba1c129d44b020fb4135e42"
+  },
+  {
+    "corte_id": "corte_04",
+    "success": true,
+    "post_id": "sp_goHNR9XxSmF5NNif8fxFF",
+    "scheduled_at_brt": "2026-11-23 11:15",
+    "scheduled_at_utc": "2026-11-23T14:15:00.000Z",
+    "media_url": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_P2rOh8vlMzxLaL9uNWC/ea626793c1981272fe831d10"
+  },
+  {
+    "corte_id": "corte_05",
+    "success": true,
+    "post_id": "sp_39LdXKyOha7nCHVPBJgI",
+    "scheduled_at_brt": "2026-11-23 12:00",
+    "scheduled_at_utc": "2026-11-23T15:00:00.000Z",
+    "media_url": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_P2rOh8vlMzxLaL9uNWC/0b072a3907e62be1f50ed5a9"
+  },
+  {
+    "corte_id": "corte_06",
+    "success": true,
+    "post_id": "sp_773AJuGfJLDnjvNXg40Y",
+    "scheduled_at_brt": "2026-11-23 12:45",
+    "scheduled_at_utc": "2026-11-23T15:45:00.000Z",
+    "media_url": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_P2rOh8vlMzxLaL9uNWC/638b91065cc6a0338681aa81"
+  },
+  {
+    "corte_id": "corte_07",
+    "success": true,
+    "post_id": "sp_rq0JMzNbNMjNGDCANapy",
+    "scheduled_at_brt": "2026-11-23 13:30",
+    "scheduled_at_utc": "2026-11-23T16:30:00.000Z",
+    "media_url": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_P2rOh8vlMzxLaL9uNWC/229ddfcf1bd47dedbf162a37"
+  },
+  {
+    "corte_id": "corte_08",
+    "success": true,
+    "post_id": "sp_yiqMjevPa6MMw2INN6CV0",
+    "scheduled_at_brt": "2026-11-23 14:15",
+    "scheduled_at_utc": "2026-11-23T17:15:00.000Z",
+    "media_url": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_P2rOh8vlMzxLaL9uNWC/b390cbac1017523379996054"
+  },
+  {
+    "corte_id": "corte_09",
+    "success": true,
+    "post_id": "sp_Fer5TqQalmMAfLddQIQqe",
+    "scheduled_at_brt": "2026-11-23 15:00",
+    "scheduled_at_utc": "2026-11-23T18:00:00.000Z",
+    "media_url": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_P2rOh8vlMzxLaL9uNWC/1552b2d7aff1bf29c88f1f79"
+  },
+  {
+    "corte_id": "corte_10",
+    "success": true,
+    "post_id": "sp_UxG1mencjf91vhdzcfs",
+    "scheduled_at_brt": "2026-11-23 15:45",
+    "scheduled_at_utc": "2026-11-23T18:45:00.000Z",
+    "media_url": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_P2rOh8vlMzxLaL9uNWC/c0481a15fa6578a59da82252"
+  },
+  {
+    "corte_id": "corte_11",
+    "success": true,
+    "post_id": "sp_NWPYRGUoFJmtTGbpY95XV",
+    "scheduled_at_brt": "2026-11-23 16:30",
+    "scheduled_at_utc": "2026-11-23T19:30:00.000Z",
+    "media_url": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_P2rOh8vlMzxLaL9uNWC/c31446239f37becee5e6b0d1"
+  },
+  {
+    "corte_id": "corte_12",
+    "success": true,
+    "post_id": null,
+    "scheduled_at_brt": "2026-11-23 17:15",
+    "scheduled_at_utc": "2026-11-23T20:15:00.000Z",
+    "media_url": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_P2rOh8vlMzxLaL9uNWC/70ef46fca50f2c3e7b551905",
+    "status": "CANCELADO_PELO_USUARIO",
+    "cancelled_at": "2026-11-22T22:52:43.358Z",
+    "deleted_post_id": "sp_1fCox7PkUWr7l43wDJ7kq"
+  },
+  {
+    "corte_id": "corte_13",
+    "success": true,
+    "post_id": "sp_9lAK3erx81ZflspJby4yX",
+    "scheduled_at_brt": "2026-11-23 18:00",
+    "scheduled_at_utc": "2026-11-23T21:00:00.000Z",
+    "media_url": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_P2rOh8vlMzxLaL9uNWC/cd995a9910406817bdc3c9e3"
+  },
+  {
+    "corte_id": "corte_14",
+    "success": true,
+    "post_id": "sp_AH7X9z9Y3xLlQitHLIA1",
+    "scheduled_at_brt": "2026-11-23 19:00",
+    "scheduled_at_utc": "2026-11-23T22:00:00.000Z",
+    "media_url": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_P2rOh8vlMzxLaL9uNWC/396f2e52f47d6e1421de546f"
+  },
+  {
+    "corte_id": "corte_15",
+    "success": true,
+    "post_id": "sp_99kyemwHz61oA9K2FIk",
+    "scheduled_at_brt": "2026-11-23 19:45",
+    "scheduled_at_utc": "2026-11-23T22:45:00.000Z",
+    "media_url": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_P2rOh8vlMzxLaL9uNWC/2d67d0746f11f987e8f439a0"
+  },
+  {
+    "corte_id": "corte_16",
+    "success": true,
+    "post_id": "sp_PZZP24NsA9esavKIIERG",
+    "scheduled_at_brt": "2026-11-23 20:30",
+    "scheduled_at_utc": "2026-11-23T23:30:00.000Z",
+    "media_url": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_P2rOh8vlMzxLaL9uNWC/81dd137d5d407de2af770f33"
+  },
+  {
+    "corte_id": "corte_17",
+    "success": true,
+    "post_id": "sp_xrv1JlRN1rdml6RNwaouw",
+    "scheduled_at_brt": "2026-11-23 21:30",
+    "scheduled_at_utc": "2026-11-24T00:30:00.000Z",
+    "media_url": "https://data.postforme.dev/storage/v1/object/public/post-media/proj_P2rOh8vlMzxLaL9uNWC/66674c9a108a6ff401cc6be2"
+  }
+]

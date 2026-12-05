@@ -1,0 +1,3070 @@
+{
+  "asset_id": "asset_66781000698c",
+  "tempo_processamento_segundos": 39.71,
+  "metadados_tecnicos": {
+    "asset_id": "asset_66781000698c",
+    "arquivo_origem": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_rRLET-lWrfU_rRLET-lWrfU.mp4",
+    "nome_arquivo": "youtube_rRLET-lWrfU_rRLET-lWrfU.mp4",
+    "tamanho_bytes": 12938808,
+    "tamanho_mb": 12.34,
+    "duracao_segundos": 109.69,
+    "largura": 608,
+    "altura": 1080,
+    "fps": 30.0,
+    "proporcao_aspecto": 0.563,
+    "is_vertical": true,
+    "orientacao_status": "FORMATO_VERTICAL_CONFIRMADO",
+    "codec_video": "av1",
+    "codec_audio": "aac",
+    "canais_audio": 2,
+    "sample_rate_audio": 44100,
+    "taxa_bits_total": 943654,
+    "integridade_verificada": true,
+    "ingestado_em_utc": "2026-11-24T02:28:01.580781+00:00"
+  },
+  "resumo_eventos": {
+    "total_eventos_visuais": 37,
+    "total_cortes_plano": 26,
+    "total_eventos_sonoros": 12,
+    "total_falas_transcritas": 50,
+    "total_highlights_selecionados": 1
+  },
+  "highlights": [
+    {
+      "id": "highlight_1_21s",
+      "rank": 1,
+      "categoria": "Police Chases",
+      "start": 21.53,
+      "end": 47.4,
+      "duration": 25.87,
+      "climax_time": 32,
+      "highlight_score": 77.0,
+      "sub_scores": {
+        "intensidade_visual": 67.0,
+        "intensidade_sonora": 65.0,
+        "surpresa": 75.0,
+        "clareza_narrativa": 90.0,
+        "potencial_reacao": 100.0,
+        "potencial_entretenimento": 68.8,
+        "facilidade_compreensao_sem_contexto": 90.0
+      },
+      "classificacao_explicavel": {
+        "potencial_retencao": 83.0,
+        "forca_gancho_inicial": 72.9,
+        "intensidade_acontecimento": 66.0,
+        "clareza_contexto": 90.0,
+        "qualidade_climax": 71.0,
+        "forca_reacao_conclusao": 100.0,
+        "independencia_narrativa": 90.0,
+        "qualidade_audiovisual": 95.0
+      },
+      "retencao_audiencia": {
+        "tipo": "potencial_estimado",
+        "retencao_real_disponivel": false,
+        "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+        "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+        "score_potencial_retencao": 83.0,
+        "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+        "indicadores_estimados": {
+          "picos_audio_reacao": 65.0,
+          "mudancas_visuais_bruscas": 67.0,
+          "acontecimento_inesperado": 75.0,
+          "clareza_contexto": 90.0,
+          "ritmo_sem_zonas_mortas": 100.0
+        }
+      },
+      "confianca": "ALTA",
+      "hook_title": "E ESTRIME DO AQUI O DEVER, É UMA FORA DE...",
+      "dossie_editorial": {
+        "1_nome_do_momento": "Highlight #1: E ESTRIME DO AQUI O DEVER, É UMA FORA DE...",
+        "2_categoria": "Police Chases",
+        "3_timestamp_inicial_final": "21.53s até 47.40s",
+        "4_duracao_sugerida": "25.9 segundos",
+        "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Police Chases) com transição clara entre preparação, choque e consequência.",
+        "6_gancho_recomendado": "[STATUS: INFERIDO] 'E ESTRIME DO AQUI O DEVER, É UMA FORA DE...' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+        "7_climax": "[STATUS: VERIFICADO] Clímax em t=32.0s — Ruptura de energia e acontecimento principal da cena.",
+        "8_desfecho": "Resolução em t=47.4s após clímax de energia em t=32.0s. Conclusão com fala de reação: \"Vou ter que baixar o jogo.\".",
+        "9_falas_relevantes": "\"Quando ele abriu a porta do carro, a travessou a NPC.\" (19.61s) | \"E estrime do aqui o dever, é uma fora de uma NPC velha.\" (21.93s) | \"Asveia! Dá pra você passar até só vozou um bado ser.\" (25.39s) | \"E estrime!\" (27.43s) | \"Mano, eu espandei a velha.\" (30.81s) | \"Simplesmente um evento ali atólico.\" (33.13s) | \"Quanto isso, o Bistecuane esperava o GTA 6 abriu.\" (34.71s) | \"Só que eles esqueceu de um detalhe.\" (37.19s) | \"Comprar o jogo.\" (38.87s) | \"3, 2, 1, 2, 1!\" (39.79s) | \"E no coprejo, o futeio.\" (44.68s) | \"Vou ter que baixar o jogo.\" (46.84s)",
+        "10_eventos_sonoros": "scream_or_shout (40.6s)",
+        "11_eventos_visuais": "mudanca_de_cena (17.03s) | mudanca_de_cena (22.17s) | mudanca_de_cena (23.33s) | mudanca_de_cena (32.9s) | mudanca_de_cena (34.53s) | mudanca_de_cena (38.73s) | mudanca_de_cena (39.9s) | movimentacao_intensa (25.5s) | estrelas_policia_ativas (25.5s) | estrelas_policia_ativas (26.0s) | estrelas_policia_ativas (26.5s) | dano_critico_vida (31.0s) | dano_critico_vida (31.5s) | dano_critico_vida (32.0s) | dano_critico_vida (32.5s) | dano_critico_vida (33.5s)",
+        "12_highlight_score": 77.0,
+        "13_justificativa_da_pontuacao": "Intensidade Visual 67.0/100, Sonora 65.0/100, Surpresa 75.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 68.8/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+        "14_confianca_da_analise": "ALTA",
+        "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+        "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+        "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+        "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 21.53s (alinhado a pausa). Ponto ótimo de saída: 47.40s (após o desfecho). Não cortar antes de 32.00s."
+      },
+      "production_brief": {
+        "brief_id": "brief_asset_66781000698c_1",
+        "asset_id": "asset_66781000698c",
+        "origem_autorizada": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_rRLET-lWrfU_rRLET-lWrfU.mp4",
+        "duracao_total_origem_segundos": 109.69,
+        "in_point": 21.53,
+        "out_point": 47.4,
+        "duration": 25.87,
+        "duracao_corte_segundos": 25.87,
+        "climax_point": 32,
+        "category": "Police Chases",
+        "highlight_score": 77.0,
+        "hook_title": "E ESTRIME DO AQUI O DEVER, É UMA FORA DE...",
+        "justificativa": "Intensidade Visual 67.0/100, Sonora 65.0/100, Surpresa 75.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 68.8/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+        "video_original_id": "asset_66781000698c",
+        "arquivo_local_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_rRLET-lWrfU_rRLET-lWrfU.mp4",
+        "titulo_highlight": "E ESTRIME DO AQUI O DEVER, É UMA FORA DE... — Police Chases",
+        "contexto_anterior": "Cena inicia em t=21.5s. Contexto preparatório antes da ruptura em t=32.0s. Abertura com diálogo: \"Quando ele abriu a porta do carro, a travessou a NPC.\".",
+        "descricao_acontecimento": "Sequência de Police Chases em GTA VI com preparação e reação integradas.",
+        "climax": "[STATUS: VERIFICADO] Clímax em t=32.0s — Ruptura de energia e acontecimento principal da cena.",
+        "reacao_conclusao": "Resolução em t=47.4s após clímax de energia em t=32.0s. Conclusão com fala de reação: \"Vou ter que baixar o jogo.\".",
+        "transcricao_completa": "Quando ele abriu a porta do carro, a travessou a NPC. | E estrime do aqui o dever, é uma fora de uma NPC velha. | Asveia! Dá pra você passar até só vozou um bado ser. | E estrime! | Mano, eu espandei a velha. | Simplesmente um evento ali atólico. | Quanto isso, o Bistecuane esperava o GTA 6 abriu. | Só que eles esqueceu de um detalhe. | Comprar o jogo. | 3, 2, 1, 2, 1! | E no coprejo, o futeio. | Vou ter que baixar o jogo.",
+        "hook_sugerido": "E ESTRIME DO AQUI O DEVER, É UMA FORA DE...",
+        "justificativa_selecao": "Intensidade Visual 67.0/100, Sonora 65.0/100, Surpresa 75.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 68.8/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+        "score_editorial": 77.0,
+        "retencao_audiencia": {
+          "tipo": "potencial_estimado",
+          "retencao_real_disponivel": false,
+          "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+          "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+          "score_potencial_retencao": 83.0,
+          "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+          "indicadores_estimados": {
+            "picos_audio_reacao": 65.0,
+            "mudancas_visuais_bruscas": 67.0,
+            "acontecimento_inesperado": 75.0,
+            "clareza_contexto": 90.0,
+            "ritmo_sem_zonas_mortas": 100.0
+          }
+        },
+        "classificacao_explicavel_8_criterios": {
+          "potencial_retencao": 83.0,
+          "forca_gancho_inicial": 72.9,
+          "intensidade_acontecimento": 66.0,
+          "clareza_contexto": 90.0,
+          "qualidade_climax": 71.0,
+          "forca_reacao_conclusao": 100.0,
+          "independencia_narrativa": 90.0,
+          "qualidade_audiovisual": 95.0
+        },
+        "orientacao_edicao": {
+          "layout": "SPLIT_OR_PIP_9_16",
+          "safe_zone_bottom_px": 380,
+          "target_lufs": -16.0,
+          "unsharp_filter": "3:3:0.5"
+        },
+        "elementos_audio_preservar": [
+          "Voz do streamer limpa de ruídos",
+          "Efeito sonoro do impacto / explosão",
+          "Reação vocal espontânea"
+        ],
+        "faixas_duracao": {
+          "15_20s": "23.0s a 41.0s (18.0s) — Corte dinâmico ultrarrápido para Reels",
+          "20_30s": "19.5s a 44.5s (25.0s) — Recomendado GG NO CHAT — Retenção Ouro",
+          "30_45s": "13.0s a 51.0s (38.0s) — Narrativa estendida com contexto completo",
+          "45_60s": "6.0s a 58.0s (52.0s) — Apenas se houver diálogo crucial"
+        }
+      }
+    }
+  ],
+  "eventos_visuais": [
+    {
+      "timestamp_inicio": 0.0,
+      "timestamp_fim": 3.5,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 3.5s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 0.0s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 3.5,
+      "timestamp_fim": 6.53,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 3.03s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 3.5s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 6.53,
+      "timestamp_fim": 7.7,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 1.17s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 6.53s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 7.7,
+      "timestamp_fim": 10.27,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 2.57s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 7.7s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 10.27,
+      "timestamp_fim": 12.13,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 1.86s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 10.27s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 12.13,
+      "timestamp_fim": 14.93,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 2.8s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 12.13s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 14.93,
+      "timestamp_fim": 17.03,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 2.1s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 14.93s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 17.03,
+      "timestamp_fim": 22.17,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 5.14s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 17.03s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 22.17,
+      "timestamp_fim": 23.33,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 1.16s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 22.17s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 23.33,
+      "timestamp_fim": 32.9,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 9.57s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 23.33s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 32.9,
+      "timestamp_fim": 34.53,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 1.63s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 32.9s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 34.53,
+      "timestamp_fim": 38.73,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 4.2s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 34.53s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 38.73,
+      "timestamp_fim": 39.9,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 1.17s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 38.73s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 39.9,
+      "timestamp_fim": 48.07,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 8.17s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 39.9s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 48.07,
+      "timestamp_fim": 50.4,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 2.33s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 48.07s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 50.4,
+      "timestamp_fim": 52.5,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 2.1s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 50.4s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 52.5,
+      "timestamp_fim": 59.27,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 6.77s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 52.5s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 59.27,
+      "timestamp_fim": 62.77,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 3.5s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 59.27s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 62.77,
+      "timestamp_fim": 66.5,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 3.73s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 62.77s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 66.5,
+      "timestamp_fim": 68.6,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 2.1s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 66.5s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 68.6,
+      "timestamp_fim": 77.23,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 8.63s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 68.6s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 77.23,
+      "timestamp_fim": 78.87,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 1.64s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 77.23s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 78.87,
+      "timestamp_fim": 84.0,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 5.13s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 78.87s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 84.0,
+      "timestamp_fim": 87.73,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 3.73s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 84.0s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 87.73,
+      "timestamp_fim": 107.57,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 19.84s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 87.73s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 107.57,
+      "timestamp_fim": 109.6,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 2.03s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 107.57s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 25.5,
+      "timestamp_fim": 26.5,
+      "tipo_evento": "movimentacao_intensa",
+      "descricao": "Movimentação visual de alta velocidade na cena (perseguição, manobra ou ação rápida)",
+      "evidencia_observada": "Fluxo óptico/diferença de frames atingiu pico de 63.1 (média da cena: 31.2).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 88.0,
+      "timestamp_fim": 89.0,
+      "tipo_evento": "movimentacao_intensa",
+      "descricao": "Movimentação visual de alta velocidade na cena (perseguição, manobra ou ação rápida)",
+      "evidencia_observada": "Fluxo óptico/diferença de frames atingiu pico de 69.8 (média da cena: 31.2).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 25.5,
+      "timestamp_fim": 27.0,
+      "tipo_evento": "estrelas_policia_ativas",
+      "descricao": "Nível de Procurado da Polícia detectado ativo no HUD",
+      "evidencia_observada": "Brilho e pulso de estrelas identificados na ROI superior direita da tela.",
+      "confianca": 0.89
+    },
+    {
+      "timestamp_inicio": 26.0,
+      "timestamp_fim": 27.5,
+      "tipo_evento": "estrelas_policia_ativas",
+      "descricao": "Nível de Procurado da Polícia detectado ativo no HUD",
+      "evidencia_observada": "Brilho e pulso de estrelas identificados na ROI superior direita da tela.",
+      "confianca": 0.89
+    },
+    {
+      "timestamp_inicio": 26.5,
+      "timestamp_fim": 28.0,
+      "tipo_evento": "estrelas_policia_ativas",
+      "descricao": "Nível de Procurado da Polícia detectado ativo no HUD",
+      "evidencia_observada": "Brilho e pulso de estrelas identificados na ROI superior direita da tela.",
+      "confianca": 0.89
+    },
+    {
+      "timestamp_inicio": 31.0,
+      "timestamp_fim": 31.8,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    },
+    {
+      "timestamp_inicio": 31.5,
+      "timestamp_fim": 32.3,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    },
+    {
+      "timestamp_inicio": 32.0,
+      "timestamp_fim": 32.8,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    },
+    {
+      "timestamp_inicio": 32.5,
+      "timestamp_fim": 33.3,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    },
+    {
+      "timestamp_inicio": 33.5,
+      "timestamp_fim": 34.3,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    },
+    {
+      "timestamp_inicio": 91.0,
+      "timestamp_fim": 91.8,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    }
+  ],
+  "eventos_sonoros": [
+    {
+      "timestamp_inicio": 5.35,
+      "timestamp_fim": 6.55,
+      "tipo_evento": "loud_burst",
+      "descricao": "Aumento brusco de intensidade sonora (explosão, impacto ou tiro)",
+      "evidencia_observada": "Pico de energia RMS com boost de 4.2x relativo à linha de base local.",
+      "confianca": 0.82
+    },
+    {
+      "timestamp_inicio": 5.6,
+      "timestamp_fim": 6.8,
+      "tipo_evento": "loud_burst",
+      "descricao": "Aumento brusco de intensidade sonora (explosão, impacto ou tiro)",
+      "evidencia_observada": "Pico de energia RMS com boost de 4.2x relativo à linha de base local.",
+      "confianca": 0.82
+    },
+    {
+      "timestamp_inicio": 15.35,
+      "timestamp_fim": 16.55,
+      "tipo_evento": "scream_or_shout",
+      "descricao": "Grito, risada alta ou reação vocal expressiva do streamer",
+      "evidencia_observada": "Elevação de 2.7x acima da média e centroide espectral vocal agudo (2390 Hz).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 15.6,
+      "timestamp_fim": 16.8,
+      "tipo_evento": "scream_or_shout",
+      "descricao": "Grito, risada alta ou reação vocal expressiva do streamer",
+      "evidencia_observada": "Elevação de 3.7x acima da média e centroide espectral vocal agudo (1858 Hz).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 15.85,
+      "timestamp_fim": 17.05,
+      "tipo_evento": "loud_burst",
+      "descricao": "Aumento brusco de intensidade sonora (explosão, impacto ou tiro)",
+      "evidencia_observada": "Pico de energia RMS com boost de 2.8x relativo à linha de base local.",
+      "confianca": 0.82
+    },
+    {
+      "timestamp_inicio": 40.6,
+      "timestamp_fim": 41.8,
+      "tipo_evento": "scream_or_shout",
+      "descricao": "Grito, risada alta ou reação vocal expressiva do streamer",
+      "evidencia_observada": "Elevação de 2.2x acima da média e centroide espectral vocal agudo (2196 Hz).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 74.35,
+      "timestamp_fim": 75.55,
+      "tipo_evento": "loud_burst",
+      "descricao": "Aumento brusco de intensidade sonora (explosão, impacto ou tiro)",
+      "evidencia_observada": "Pico de energia RMS com boost de 2.8x relativo à linha de base local.",
+      "confianca": 0.82
+    },
+    {
+      "timestamp_inicio": 74.6,
+      "timestamp_fim": 75.8,
+      "tipo_evento": "loud_burst",
+      "descricao": "Aumento brusco de intensidade sonora (explosão, impacto ou tiro)",
+      "evidencia_observada": "Pico de energia RMS com boost de 4.0x relativo à linha de base local.",
+      "confianca": 0.82
+    },
+    {
+      "timestamp_inicio": 74.85,
+      "timestamp_fim": 76.05,
+      "tipo_evento": "loud_burst",
+      "descricao": "Aumento brusco de intensidade sonora (explosão, impacto ou tiro)",
+      "evidencia_observada": "Pico de energia RMS com boost de 2.4x relativo à linha de base local.",
+      "confianca": 0.82
+    },
+    {
+      "timestamp_inicio": 70.5,
+      "timestamp_fim": 71.0,
+      "tipo_evento": "pausa_ou_silencio",
+      "descricao": "Pausa natural na fala ou silêncio na trilha sonora (ponto ideal de transição)",
+      "evidencia_observada": "Energia RMS abaixo de 15% da média de áudio da cena (0.5s).",
+      "confianca": 0.9
+    },
+    {
+      "timestamp_inicio": 73.5,
+      "timestamp_fim": 74.25,
+      "tipo_evento": "pausa_ou_silencio",
+      "descricao": "Pausa natural na fala ou silêncio na trilha sonora (ponto ideal de transição)",
+      "evidencia_observada": "Energia RMS abaixo de 15% da média de áudio da cena (0.8s).",
+      "confianca": 0.9
+    },
+    {
+      "timestamp_inicio": 75.75,
+      "timestamp_fim": 77.0,
+      "tipo_evento": "pausa_ou_silencio",
+      "descricao": "Pausa natural na fala ou silêncio na trilha sonora (ponto ideal de transição)",
+      "evidencia_observada": "Energia RMS abaixo de 15% da média de áudio da cena (1.2s).",
+      "confianca": 0.9
+    }
+  ],
+  "falas_transcritas": [
+    {
+      "timestamp_inicio": 0.0,
+      "timestamp_fim": 3.14,
+      "texto": "Mumentos mais inusitados dos estrimes no GTA 6.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Mumentos",
+          "start": 0.0,
+          "end": 0.46,
+          "probability": 0.46
+        },
+        {
+          "word": "mais",
+          "start": 0.46,
+          "end": 0.74,
+          "probability": 0.87
+        },
+        {
+          "word": "inusitados",
+          "start": 0.74,
+          "end": 1.36,
+          "probability": 0.67
+        },
+        {
+          "word": "dos",
+          "start": 1.36,
+          "end": 1.66,
+          "probability": 0.95
+        },
+        {
+          "word": "estrimes",
+          "start": 1.66,
+          "end": 2.1,
+          "probability": 0.48
+        },
+        {
+          "word": "no",
+          "start": 2.1,
+          "end": 2.34,
+          "probability": 0.55
+        },
+        {
+          "word": "GTA",
+          "start": 2.34,
+          "end": 2.62,
+          "probability": 0.65
+        },
+        {
+          "word": "6.",
+          "start": 2.62,
+          "end": 3.14,
+          "probability": 0.31
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 3.26,
+      "timestamp_fim": 4.26,
+      "texto": "Hortem um disco.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Hortem",
+          "start": 3.26,
+          "end": 3.56,
+          "probability": 0.35
+        },
+        {
+          "word": "um",
+          "start": 3.56,
+          "end": 3.76,
+          "probability": 0.87
+        },
+        {
+          "word": "disco.",
+          "start": 3.76,
+          "end": 4.26,
+          "probability": 0.26
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 5.64,
+      "timestamp_fim": 10.14,
+      "texto": "A! Começando pelo alanozóca que decidiu testar a sua obstatira o Bug da geladeira.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "A!",
+          "start": 5.64,
+          "end": 6.08,
+          "probability": 0.2
+        },
+        {
+          "word": "Começando",
+          "start": 6.38,
+          "end": 6.78,
+          "probability": 0.7
+        },
+        {
+          "word": "pelo",
+          "start": 6.78,
+          "end": 7.06,
+          "probability": 0.91
+        },
+        {
+          "word": "alanozóca",
+          "start": 7.06,
+          "end": 7.66,
+          "probability": 0.43
+        },
+        {
+          "word": "que",
+          "start": 7.66,
+          "end": 7.8,
+          "probability": 0.75
+        },
+        {
+          "word": "decidiu",
+          "start": 7.8,
+          "end": 8.08,
+          "probability": 0.87
+        },
+        {
+          "word": "testar",
+          "start": 8.08,
+          "end": 8.5,
+          "probability": 0.91
+        },
+        {
+          "word": "a",
+          "start": 8.5,
+          "end": 8.58,
+          "probability": 0.5
+        },
+        {
+          "word": "sua",
+          "start": 8.58,
+          "end": 8.68,
+          "probability": 0.2
+        },
+        {
+          "word": "obstatira",
+          "start": 8.68,
+          "end": 9.12,
+          "probability": 0.38
+        },
+        {
+          "word": "o",
+          "start": 9.12,
+          "end": 9.36,
+          "probability": 0.54
+        },
+        {
+          "word": "Bug",
+          "start": 9.36,
+          "end": 9.48,
+          "probability": 0.24
+        },
+        {
+          "word": "da",
+          "start": 9.48,
+          "end": 9.68,
+          "probability": 0.72
+        },
+        {
+          "word": "geladeira.",
+          "start": 9.68,
+          "end": 10.14,
+          "probability": 0.76
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 10.2,
+      "timestamp_fim": 11.84,
+      "texto": "E o mais engraçado foi a reação dele.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "E",
+          "start": 10.2,
+          "end": 10.26,
+          "probability": 0.42
+        },
+        {
+          "word": "o",
+          "start": 10.26,
+          "end": 10.32,
+          "probability": 0.98
+        },
+        {
+          "word": "mais",
+          "start": 10.32,
+          "end": 10.44,
+          "probability": 0.86
+        },
+        {
+          "word": "engraçado",
+          "start": 10.44,
+          "end": 10.82,
+          "probability": 0.75
+        },
+        {
+          "word": "foi",
+          "start": 10.82,
+          "end": 11.04,
+          "probability": 0.99
+        },
+        {
+          "word": "a",
+          "start": 11.04,
+          "end": 11.4,
+          "probability": 0.99
+        },
+        {
+          "word": "reação",
+          "start": 11.4,
+          "end": 11.48,
+          "probability": 0.95
+        },
+        {
+          "word": "dele.",
+          "start": 11.48,
+          "end": 11.84,
+          "probability": 0.92
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 11.88,
+      "timestamp_fim": 15.0,
+      "texto": "Ah, tinha o momento da verdade para ver se eles corrigiram a geladeira, mano.",
+      "buzz_score": 0.35,
+      "palavras": [
+        {
+          "word": "Ah,",
+          "start": 11.88,
+          "end": 12.04,
+          "probability": 0.26
+        },
+        {
+          "word": "tinha",
+          "start": 12.04,
+          "end": 12.22,
+          "probability": 0.43
+        },
+        {
+          "word": "o",
+          "start": 12.22,
+          "end": 12.3,
+          "probability": 0.46
+        },
+        {
+          "word": "momento",
+          "start": 12.3,
+          "end": 12.52,
+          "probability": 0.78
+        },
+        {
+          "word": "da",
+          "start": 12.52,
+          "end": 12.76,
+          "probability": 0.86
+        },
+        {
+          "word": "verdade",
+          "start": 12.76,
+          "end": 12.9,
+          "probability": 0.95
+        },
+        {
+          "word": "para",
+          "start": 12.9,
+          "end": 13.08,
+          "probability": 0.55
+        },
+        {
+          "word": "ver",
+          "start": 13.08,
+          "end": 13.22,
+          "probability": 0.94
+        },
+        {
+          "word": "se",
+          "start": 13.22,
+          "end": 13.3,
+          "probability": 0.93
+        },
+        {
+          "word": "eles",
+          "start": 13.3,
+          "end": 13.46,
+          "probability": 0.99
+        },
+        {
+          "word": "corrigiram",
+          "start": 13.46,
+          "end": 13.94,
+          "probability": 0.84
+        },
+        {
+          "word": "a",
+          "start": 13.94,
+          "end": 14.2,
+          "probability": 0.82
+        },
+        {
+          "word": "geladeira,",
+          "start": 14.2,
+          "end": 14.62,
+          "probability": 1.0
+        },
+        {
+          "word": "mano.",
+          "start": 15.0,
+          "end": 15.0,
+          "probability": 0.33
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 16.73,
+      "timestamp_fim": 19.53,
+      "texto": "Já o coche que encontrou primeiro Bug e do GTA 6.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Já",
+          "start": 16.73,
+          "end": 16.87,
+          "probability": 0.74
+        },
+        {
+          "word": "o",
+          "start": 16.87,
+          "end": 17.15,
+          "probability": 0.58
+        },
+        {
+          "word": "coche",
+          "start": 17.15,
+          "end": 17.29,
+          "probability": 0.18
+        },
+        {
+          "word": "que",
+          "start": 17.29,
+          "end": 17.51,
+          "probability": 0.93
+        },
+        {
+          "word": "encontrou",
+          "start": 17.51,
+          "end": 17.73,
+          "probability": 0.67
+        },
+        {
+          "word": "primeiro",
+          "start": 17.73,
+          "end": 18.17,
+          "probability": 0.68
+        },
+        {
+          "word": "Bug",
+          "start": 18.17,
+          "end": 18.63,
+          "probability": 0.86
+        },
+        {
+          "word": "e",
+          "start": 18.63,
+          "end": 18.83,
+          "probability": 0.23
+        },
+        {
+          "word": "do",
+          "start": 18.83,
+          "end": 18.87,
+          "probability": 0.71
+        },
+        {
+          "word": "GTA",
+          "start": 18.87,
+          "end": 19.21,
+          "probability": 0.99
+        },
+        {
+          "word": "6.",
+          "start": 19.21,
+          "end": 19.53,
+          "probability": 0.83
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 19.61,
+      "timestamp_fim": 21.87,
+      "texto": "Quando ele abriu a porta do carro, a travessou a NPC.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Quando",
+          "start": 19.61,
+          "end": 19.73,
+          "probability": 0.93
+        },
+        {
+          "word": "ele",
+          "start": 19.73,
+          "end": 19.95,
+          "probability": 0.73
+        },
+        {
+          "word": "abriu",
+          "start": 19.95,
+          "end": 20.05,
+          "probability": 0.86
+        },
+        {
+          "word": "a",
+          "start": 20.05,
+          "end": 20.31,
+          "probability": 0.91
+        },
+        {
+          "word": "porta",
+          "start": 20.31,
+          "end": 20.35,
+          "probability": 0.94
+        },
+        {
+          "word": "do",
+          "start": 20.35,
+          "end": 20.59,
+          "probability": 0.97
+        },
+        {
+          "word": "carro,",
+          "start": 20.59,
+          "end": 20.79,
+          "probability": 0.98
+        },
+        {
+          "word": "a",
+          "start": 21.01,
+          "end": 21.01,
+          "probability": 0.5
+        },
+        {
+          "word": "travessou",
+          "start": 21.01,
+          "end": 21.45,
+          "probability": 0.67
+        },
+        {
+          "word": "a",
+          "start": 21.45,
+          "end": 21.55,
+          "probability": 0.63
+        },
+        {
+          "word": "NPC.",
+          "start": 21.55,
+          "end": 21.87,
+          "probability": 0.94
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 21.93,
+      "timestamp_fim": 25.07,
+      "texto": "E estrime do aqui o dever, é uma fora de uma NPC velha.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "E",
+          "start": 21.93,
+          "end": 22.15,
+          "probability": 0.22
+        },
+        {
+          "word": "estrime",
+          "start": 22.15,
+          "end": 22.39,
+          "probability": 0.66
+        },
+        {
+          "word": "do",
+          "start": 22.39,
+          "end": 22.59,
+          "probability": 0.58
+        },
+        {
+          "word": "aqui",
+          "start": 22.59,
+          "end": 22.81,
+          "probability": 0.13
+        },
+        {
+          "word": "o",
+          "start": 22.81,
+          "end": 23.13,
+          "probability": 0.56
+        },
+        {
+          "word": "dever,",
+          "start": 23.13,
+          "end": 23.29,
+          "probability": 0.2
+        },
+        {
+          "word": "é",
+          "start": 23.41,
+          "end": 23.51,
+          "probability": 0.39
+        },
+        {
+          "word": "uma",
+          "start": 23.51,
+          "end": 23.67,
+          "probability": 0.14
+        },
+        {
+          "word": "fora",
+          "start": 23.67,
+          "end": 23.91,
+          "probability": 0.64
+        },
+        {
+          "word": "de",
+          "start": 23.91,
+          "end": 24.11,
+          "probability": 0.98
+        },
+        {
+          "word": "uma",
+          "start": 24.11,
+          "end": 24.23,
+          "probability": 0.99
+        },
+        {
+          "word": "NPC",
+          "start": 24.23,
+          "end": 24.53,
+          "probability": 0.99
+        },
+        {
+          "word": "velha.",
+          "start": 24.53,
+          "end": 25.07,
+          "probability": 0.9
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 25.39,
+      "timestamp_fim": 27.43,
+      "texto": "Asveia! Dá pra você passar até só vozou um bado ser.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Asveia!",
+          "start": 25.39,
+          "end": 25.83,
+          "probability": 0.38
+        },
+        {
+          "word": "Dá",
+          "start": 25.89,
+          "end": 26.07,
+          "probability": 0.72
+        },
+        {
+          "word": "pra",
+          "start": 26.07,
+          "end": 26.13,
+          "probability": 0.39
+        },
+        {
+          "word": "você",
+          "start": 26.13,
+          "end": 26.17,
+          "probability": 0.24
+        },
+        {
+          "word": "passar",
+          "start": 26.17,
+          "end": 26.41,
+          "probability": 0.22
+        },
+        {
+          "word": "até",
+          "start": 26.41,
+          "end": 26.59,
+          "probability": 0.82
+        },
+        {
+          "word": "só",
+          "start": 26.59,
+          "end": 26.75,
+          "probability": 0.49
+        },
+        {
+          "word": "vozou",
+          "start": 26.75,
+          "end": 26.95,
+          "probability": 0.37
+        },
+        {
+          "word": "um",
+          "start": 26.95,
+          "end": 27.07,
+          "probability": 0.7
+        },
+        {
+          "word": "bado",
+          "start": 27.07,
+          "end": 27.19,
+          "probability": 0.73
+        },
+        {
+          "word": "ser.",
+          "start": 27.19,
+          "end": 27.43,
+          "probability": 0.43
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 27.43,
+      "timestamp_fim": 28.45,
+      "texto": "E estrime!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "E",
+          "start": 27.43,
+          "end": 27.79,
+          "probability": 0.02
+        },
+        {
+          "word": "estrime!",
+          "start": 27.79,
+          "end": 28.45,
+          "probability": 0.0
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 30.81,
+      "timestamp_fim": 32.91,
+      "texto": "Mano, eu espandei a velha.",
+      "buzz_score": 0.35,
+      "palavras": [
+        {
+          "word": "Mano,",
+          "start": 30.81,
+          "end": 31.33,
+          "probability": 0.46
+        },
+        {
+          "word": "eu",
+          "start": 31.45,
+          "end": 31.63,
+          "probability": 0.92
+        },
+        {
+          "word": "espandei",
+          "start": 31.63,
+          "end": 32.21,
+          "probability": 0.57
+        },
+        {
+          "word": "a",
+          "start": 32.21,
+          "end": 32.57,
+          "probability": 0.82
+        },
+        {
+          "word": "velha.",
+          "start": 32.57,
+          "end": 32.91,
+          "probability": 0.53
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 33.13,
+      "timestamp_fim": 34.71,
+      "texto": "Simplesmente um evento ali atólico.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Simplesmente",
+          "start": 33.13,
+          "end": 33.65,
+          "probability": 0.68
+        },
+        {
+          "word": "um",
+          "start": 33.65,
+          "end": 33.83,
+          "probability": 0.62
+        },
+        {
+          "word": "evento",
+          "start": 33.83,
+          "end": 34.05,
+          "probability": 0.91
+        },
+        {
+          "word": "ali",
+          "start": 34.05,
+          "end": 34.31,
+          "probability": 0.38
+        },
+        {
+          "word": "atólico.",
+          "start": 34.31,
+          "end": 34.71,
+          "probability": 0.59
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 34.71,
+      "timestamp_fim": 37.19,
+      "texto": "Quanto isso, o Bistecuane esperava o GTA 6 abriu.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Quanto",
+          "start": 34.71,
+          "end": 34.99,
+          "probability": 0.5
+        },
+        {
+          "word": "isso,",
+          "start": 34.99,
+          "end": 35.23,
+          "probability": 0.99
+        },
+        {
+          "word": "o",
+          "start": 35.55,
+          "end": 35.55,
+          "probability": 0.24
+        },
+        {
+          "word": "Bistecuane",
+          "start": 35.55,
+          "end": 35.83,
+          "probability": 0.29
+        },
+        {
+          "word": "esperava",
+          "start": 35.83,
+          "end": 36.23,
+          "probability": 0.7
+        },
+        {
+          "word": "o",
+          "start": 36.23,
+          "end": 36.55,
+          "probability": 0.18
+        },
+        {
+          "word": "GTA",
+          "start": 36.55,
+          "end": 36.63,
+          "probability": 0.13
+        },
+        {
+          "word": "6",
+          "start": 36.63,
+          "end": 36.93,
+          "probability": 0.59
+        },
+        {
+          "word": "abriu.",
+          "start": 36.93,
+          "end": 37.19,
+          "probability": 0.26
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 37.19,
+      "timestamp_fim": 38.63,
+      "texto": "Só que eles esqueceu de um detalhe.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Só",
+          "start": 37.19,
+          "end": 37.33,
+          "probability": 0.14
+        },
+        {
+          "word": "que",
+          "start": 37.33,
+          "end": 37.43,
+          "probability": 0.35
+        },
+        {
+          "word": "eles",
+          "start": 37.43,
+          "end": 37.53,
+          "probability": 0.21
+        },
+        {
+          "word": "esqueceu",
+          "start": 37.53,
+          "end": 37.83,
+          "probability": 0.72
+        },
+        {
+          "word": "de",
+          "start": 37.83,
+          "end": 38.01,
+          "probability": 0.99
+        },
+        {
+          "word": "um",
+          "start": 38.01,
+          "end": 38.11,
+          "probability": 0.98
+        },
+        {
+          "word": "detalhe.",
+          "start": 38.11,
+          "end": 38.63,
+          "probability": 0.97
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 38.87,
+      "timestamp_fim": 39.71,
+      "texto": "Comprar o jogo.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Comprar",
+          "start": 38.87,
+          "end": 39.19,
+          "probability": 0.6
+        },
+        {
+          "word": "o",
+          "start": 39.19,
+          "end": 39.35,
+          "probability": 0.57
+        },
+        {
+          "word": "jogo.",
+          "start": 39.35,
+          "end": 39.71,
+          "probability": 0.86
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 39.79,
+      "timestamp_fim": 43.29,
+      "texto": "3, 2, 1, 2, 1!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "3,",
+          "start": 39.79,
+          "end": 40.31,
+          "probability": 0.06
+        },
+        {
+          "word": "2,",
+          "start": 40.65,
+          "end": 41.49,
+          "probability": 0.87
+        },
+        {
+          "word": "1,",
+          "start": 41.99,
+          "end": 42.25,
+          "probability": 0.26
+        },
+        {
+          "word": "2,",
+          "start": 42.25,
+          "end": 42.45,
+          "probability": 0.12
+        },
+        {
+          "word": "1!",
+          "start": 42.45,
+          "end": 43.29,
+          "probability": 0.61
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 44.68,
+      "timestamp_fim": 46.8,
+      "texto": "E no coprejo, o futeio.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "E",
+          "start": 44.68,
+          "end": 44.94,
+          "probability": 0.29
+        },
+        {
+          "word": "no",
+          "start": 44.94,
+          "end": 45.86,
+          "probability": 0.22
+        },
+        {
+          "word": "coprejo,",
+          "start": 45.86,
+          "end": 46.38,
+          "probability": 0.32
+        },
+        {
+          "word": "o",
+          "start": 46.48,
+          "end": 46.62,
+          "probability": 0.24
+        },
+        {
+          "word": "futeio.",
+          "start": 46.62,
+          "end": 46.8,
+          "probability": 0.39
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 46.84,
+      "timestamp_fim": 47.88,
+      "texto": "Vou ter que baixar o jogo.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Vou",
+          "start": 46.84,
+          "end": 46.98,
+          "probability": 0.6
+        },
+        {
+          "word": "ter",
+          "start": 46.98,
+          "end": 47.1,
+          "probability": 0.78
+        },
+        {
+          "word": "que",
+          "start": 47.1,
+          "end": 47.24,
+          "probability": 0.99
+        },
+        {
+          "word": "baixar",
+          "start": 47.24,
+          "end": 47.5,
+          "probability": 0.95
+        },
+        {
+          "word": "o",
+          "start": 47.5,
+          "end": 47.68,
+          "probability": 0.98
+        },
+        {
+          "word": "jogo.",
+          "start": 47.68,
+          "end": 47.88,
+          "probability": 1.0
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 48.04,
+      "timestamp_fim": 50.08,
+      "texto": "A polinha logo foi assaltado por NPC.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "A",
+          "start": 48.04,
+          "end": 48.2,
+          "probability": 0.04
+        },
+        {
+          "word": "polinha",
+          "start": 48.2,
+          "end": 48.36,
+          "probability": 0.41
+        },
+        {
+          "word": "logo",
+          "start": 48.36,
+          "end": 48.68,
+          "probability": 0.36
+        },
+        {
+          "word": "foi",
+          "start": 48.68,
+          "end": 48.86,
+          "probability": 0.85
+        },
+        {
+          "word": "assaltado",
+          "start": 48.86,
+          "end": 49.42,
+          "probability": 0.91
+        },
+        {
+          "word": "por",
+          "start": 49.42,
+          "end": 49.64,
+          "probability": 0.95
+        },
+        {
+          "word": "NPC.",
+          "start": 49.64,
+          "end": 50.08,
+          "probability": 0.67
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 50.14,
+      "timestamp_fim": 52.28,
+      "texto": "Só que a reação dele todo mundo já esperava.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Só",
+          "start": 50.14,
+          "end": 50.28,
+          "probability": 0.58
+        },
+        {
+          "word": "que",
+          "start": 50.28,
+          "end": 50.4,
+          "probability": 0.93
+        },
+        {
+          "word": "a",
+          "start": 50.4,
+          "end": 50.5,
+          "probability": 0.94
+        },
+        {
+          "word": "reação",
+          "start": 50.5,
+          "end": 50.76,
+          "probability": 0.94
+        },
+        {
+          "word": "dele",
+          "start": 50.76,
+          "end": 51.18,
+          "probability": 0.99
+        },
+        {
+          "word": "todo",
+          "start": 51.18,
+          "end": 51.44,
+          "probability": 0.82
+        },
+        {
+          "word": "mundo",
+          "start": 51.44,
+          "end": 51.64,
+          "probability": 0.99
+        },
+        {
+          "word": "já",
+          "start": 51.64,
+          "end": 51.8,
+          "probability": 0.97
+        },
+        {
+          "word": "esperava.",
+          "start": 51.8,
+          "end": 52.28,
+          "probability": 0.98
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 52.9,
+      "timestamp_fim": 53.6,
+      "texto": "Ai, ai.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Ai,",
+          "start": 52.9,
+          "end": 52.9,
+          "probability": 0.12
+        },
+        {
+          "word": "ai.",
+          "start": 52.9,
+          "end": 53.6,
+          "probability": 0.8
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 56.92,
+      "timestamp_fim": 57.36,
+      "texto": "O que?",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 56.92,
+          "end": 57.36,
+          "probability": 0.06
+        },
+        {
+          "word": "que?",
+          "start": 57.36,
+          "end": 57.36,
+          "probability": 0.33
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 58.9,
+      "timestamp_fim": 61.84,
+      "texto": "O gabim contra um evento ali atólico, que um avião caiman.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 58.9,
+          "end": 59.06,
+          "probability": 0.26
+        },
+        {
+          "word": "gabim",
+          "start": 59.06,
+          "end": 59.4,
+          "probability": 0.21
+        },
+        {
+          "word": "contra",
+          "start": 59.4,
+          "end": 59.66,
+          "probability": 0.36
+        },
+        {
+          "word": "um",
+          "start": 59.66,
+          "end": 59.82,
+          "probability": 0.7
+        },
+        {
+          "word": "evento",
+          "start": 59.82,
+          "end": 60.02,
+          "probability": 0.85
+        },
+        {
+          "word": "ali",
+          "start": 60.02,
+          "end": 60.36,
+          "probability": 0.32
+        },
+        {
+          "word": "atólico,",
+          "start": 60.36,
+          "end": 60.62,
+          "probability": 0.33
+        },
+        {
+          "word": "que",
+          "start": 60.62,
+          "end": 60.84,
+          "probability": 0.44
+        },
+        {
+          "word": "um",
+          "start": 60.84,
+          "end": 60.98,
+          "probability": 0.74
+        },
+        {
+          "word": "avião",
+          "start": 60.98,
+          "end": 61.38,
+          "probability": 0.92
+        },
+        {
+          "word": "caiman.",
+          "start": 61.38,
+          "end": 61.84,
+          "probability": 0.38
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 61.96,
+      "timestamp_fim": 64.56,
+      "texto": "O extremelo do arte descobriu um bug.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 61.96,
+          "end": 62.18,
+          "probability": 0.15
+        },
+        {
+          "word": "extremelo",
+          "start": 62.18,
+          "end": 63.26,
+          "probability": 0.26
+        },
+        {
+          "word": "do",
+          "start": 63.26,
+          "end": 63.54,
+          "probability": 0.37
+        },
+        {
+          "word": "arte",
+          "start": 63.54,
+          "end": 63.76,
+          "probability": 0.38
+        },
+        {
+          "word": "descobriu",
+          "start": 63.76,
+          "end": 64.18,
+          "probability": 0.71
+        },
+        {
+          "word": "um",
+          "start": 64.18,
+          "end": 64.32,
+          "probability": 0.88
+        },
+        {
+          "word": "bug.",
+          "start": 64.32,
+          "end": 64.56,
+          "probability": 0.55
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 64.7,
+      "timestamp_fim": 66.48,
+      "texto": "Você pode atirar no Pinou do carro e ele capólico.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Você",
+          "start": 64.7,
+          "end": 64.94,
+          "probability": 0.28
+        },
+        {
+          "word": "pode",
+          "start": 64.94,
+          "end": 65.16,
+          "probability": 0.87
+        },
+        {
+          "word": "atirar",
+          "start": 65.16,
+          "end": 65.52,
+          "probability": 0.6
+        },
+        {
+          "word": "no",
+          "start": 65.52,
+          "end": 65.66,
+          "probability": 0.97
+        },
+        {
+          "word": "Pinou",
+          "start": 65.66,
+          "end": 65.8,
+          "probability": 0.29
+        },
+        {
+          "word": "do",
+          "start": 65.8,
+          "end": 65.96,
+          "probability": 0.88
+        },
+        {
+          "word": "carro",
+          "start": 65.96,
+          "end": 66.12,
+          "probability": 0.18
+        },
+        {
+          "word": "e",
+          "start": 66.12,
+          "end": 66.22,
+          "probability": 0.45
+        },
+        {
+          "word": "ele",
+          "start": 66.22,
+          "end": 66.28,
+          "probability": 0.78
+        },
+        {
+          "word": "capólico.",
+          "start": 66.28,
+          "end": 66.48,
+          "probability": 0.65
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 66.48,
+      "timestamp_fim": 69.34,
+      "texto": "O Bistecuane contra um mendigo na rua e ele só o que ele faz.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 66.48,
+          "end": 66.74,
+          "probability": 0.26
+        },
+        {
+          "word": "Bistecuane",
+          "start": 66.74,
+          "end": 67.22,
+          "probability": 0.2
+        },
+        {
+          "word": "contra",
+          "start": 67.22,
+          "end": 67.56,
+          "probability": 0.64
+        },
+        {
+          "word": "um",
+          "start": 67.56,
+          "end": 67.66,
+          "probability": 0.9
+        },
+        {
+          "word": "mendigo",
+          "start": 67.66,
+          "end": 67.98,
+          "probability": 0.77
+        },
+        {
+          "word": "na",
+          "start": 67.98,
+          "end": 68.3,
+          "probability": 0.49
+        },
+        {
+          "word": "rua",
+          "start": 68.3,
+          "end": 68.44,
+          "probability": 0.83
+        },
+        {
+          "word": "e",
+          "start": 68.44,
+          "end": 68.52,
+          "probability": 0.53
+        },
+        {
+          "word": "ele",
+          "start": 68.52,
+          "end": 68.68,
+          "probability": 0.56
+        },
+        {
+          "word": "só",
+          "start": 68.68,
+          "end": 68.82,
+          "probability": 0.62
+        },
+        {
+          "word": "o",
+          "start": 68.82,
+          "end": 68.96,
+          "probability": 0.34
+        },
+        {
+          "word": "que",
+          "start": 68.96,
+          "end": 68.98,
+          "probability": 0.89
+        },
+        {
+          "word": "ele",
+          "start": 68.98,
+          "end": 69.08,
+          "probability": 0.99
+        },
+        {
+          "word": "faz.",
+          "start": 69.08,
+          "end": 69.34,
+          "probability": 0.82
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 69.44,
+      "timestamp_fim": 70.22,
+      "texto": "O mendigo é me diga me diga.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 69.44,
+          "end": 69.52,
+          "probability": 0.31
+        },
+        {
+          "word": "mendigo",
+          "start": 69.52,
+          "end": 69.76,
+          "probability": 0.94
+        },
+        {
+          "word": "é",
+          "start": 69.76,
+          "end": 69.88,
+          "probability": 0.28
+        },
+        {
+          "word": "me",
+          "start": 69.88,
+          "end": 69.98,
+          "probability": 0.45
+        },
+        {
+          "word": "diga",
+          "start": 69.98,
+          "end": 70.04,
+          "probability": 0.7
+        },
+        {
+          "word": "me",
+          "start": 70.04,
+          "end": 70.04,
+          "probability": 0.19
+        },
+        {
+          "word": "diga.",
+          "start": 70.04,
+          "end": 70.22,
+          "probability": 0.81
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 71.38,
+      "timestamp_fim": 71.82,
+      "texto": "Nossa.",
+      "buzz_score": 0.35,
+      "palavras": [
+        {
+          "word": "Nossa.",
+          "start": 71.38,
+          "end": 71.82,
+          "probability": 0.42
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 72.34,
+      "timestamp_fim": 73.14,
+      "texto": "Ó, se me um digo.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Ó,",
+          "start": 72.34,
+          "end": 72.58,
+          "probability": 0.48
+        },
+        {
+          "word": "se",
+          "start": 72.58,
+          "end": 72.72,
+          "probability": 0.23
+        },
+        {
+          "word": "me",
+          "start": 72.72,
+          "end": 72.82,
+          "probability": 0.21
+        },
+        {
+          "word": "um",
+          "start": 72.82,
+          "end": 72.9,
+          "probability": 0.2
+        },
+        {
+          "word": "digo.",
+          "start": 72.9,
+          "end": 73.14,
+          "probability": 0.53
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 77.2,
+      "timestamp_fim": 78.38,
+      "texto": "Que delícia, mano.",
+      "buzz_score": 0.35,
+      "palavras": [
+        {
+          "word": "Que",
+          "start": 77.2,
+          "end": 77.44,
+          "probability": 0.58
+        },
+        {
+          "word": "delícia,",
+          "start": 77.44,
+          "end": 78.08,
+          "probability": 0.94
+        },
+        {
+          "word": "mano.",
+          "start": 78.38,
+          "end": 78.38,
+          "probability": 0.31
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 78.42,
+      "timestamp_fim": 80.72,
+      "texto": "Bebe um gringo que roubou um avião para ver o que acontece.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Bebe",
+          "start": 78.42,
+          "end": 78.68,
+          "probability": 0.29
+        },
+        {
+          "word": "um",
+          "start": 78.68,
+          "end": 78.8,
+          "probability": 0.61
+        },
+        {
+          "word": "gringo",
+          "start": 78.8,
+          "end": 79.02,
+          "probability": 0.9
+        },
+        {
+          "word": "que",
+          "start": 79.02,
+          "end": 79.18,
+          "probability": 0.79
+        },
+        {
+          "word": "roubou",
+          "start": 79.18,
+          "end": 79.5,
+          "probability": 0.81
+        },
+        {
+          "word": "um",
+          "start": 79.5,
+          "end": 79.84,
+          "probability": 0.56
+        },
+        {
+          "word": "avião",
+          "start": 79.84,
+          "end": 79.84,
+          "probability": 1.0
+        },
+        {
+          "word": "para",
+          "start": 79.84,
+          "end": 80.06,
+          "probability": 0.29
+        },
+        {
+          "word": "ver",
+          "start": 80.06,
+          "end": 80.18,
+          "probability": 0.77
+        },
+        {
+          "word": "o",
+          "start": 80.18,
+          "end": 80.28,
+          "probability": 0.98
+        },
+        {
+          "word": "que",
+          "start": 80.28,
+          "end": 80.36,
+          "probability": 0.99
+        },
+        {
+          "word": "acontece.",
+          "start": 80.36,
+          "end": 80.72,
+          "probability": 0.85
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 80.72,
+      "timestamp_fim": 83.84,
+      "texto": "Eles me pareciam uma avião escasa de militares atrás dele.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Eles",
+          "start": 80.72,
+          "end": 80.96,
+          "probability": 0.25
+        },
+        {
+          "word": "me",
+          "start": 80.96,
+          "end": 81.1,
+          "probability": 0.16
+        },
+        {
+          "word": "pareciam",
+          "start": 81.1,
+          "end": 81.56,
+          "probability": 0.37
+        },
+        {
+          "word": "uma",
+          "start": 81.56,
+          "end": 81.82,
+          "probability": 0.21
+        },
+        {
+          "word": "avião",
+          "start": 81.82,
+          "end": 82.06,
+          "probability": 0.9
+        },
+        {
+          "word": "escasa",
+          "start": 82.06,
+          "end": 82.56,
+          "probability": 0.29
+        },
+        {
+          "word": "de",
+          "start": 82.56,
+          "end": 82.74,
+          "probability": 0.94
+        },
+        {
+          "word": "militares",
+          "start": 82.74,
+          "end": 83.2,
+          "probability": 0.93
+        },
+        {
+          "word": "atrás",
+          "start": 83.2,
+          "end": 83.5,
+          "probability": 0.9
+        },
+        {
+          "word": "dele.",
+          "start": 83.5,
+          "end": 83.84,
+          "probability": 0.89
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 83.88,
+      "timestamp_fim": 84.92,
+      "texto": "Isso foi sano.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Isso",
+          "start": 83.88,
+          "end": 84.12,
+          "probability": 0.87
+        },
+        {
+          "word": "foi",
+          "start": 84.12,
+          "end": 84.38,
+          "probability": 0.14
+        },
+        {
+          "word": "sano.",
+          "start": 84.38,
+          "end": 84.92,
+          "probability": 0.18
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 85.02,
+      "timestamp_fim": 86.94,
+      "texto": "Só que o melhor clipe de hoje foi do chorúmista.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Só",
+          "start": 85.02,
+          "end": 85.16,
+          "probability": 0.96
+        },
+        {
+          "word": "que",
+          "start": 85.16,
+          "end": 85.26,
+          "probability": 0.17
+        },
+        {
+          "word": "o",
+          "start": 85.26,
+          "end": 85.3,
+          "probability": 0.87
+        },
+        {
+          "word": "melhor",
+          "start": 85.3,
+          "end": 85.48,
+          "probability": 0.96
+        },
+        {
+          "word": "clipe",
+          "start": 85.48,
+          "end": 85.74,
+          "probability": 0.79
+        },
+        {
+          "word": "de",
+          "start": 85.74,
+          "end": 85.96,
+          "probability": 0.95
+        },
+        {
+          "word": "hoje",
+          "start": 85.96,
+          "end": 86.06,
+          "probability": 0.96
+        },
+        {
+          "word": "foi",
+          "start": 86.06,
+          "end": 86.24,
+          "probability": 0.84
+        },
+        {
+          "word": "do",
+          "start": 86.24,
+          "end": 86.4,
+          "probability": 0.92
+        },
+        {
+          "word": "chorúmista.",
+          "start": 86.4,
+          "end": 86.94,
+          "probability": 0.42
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 86.94,
+      "timestamp_fim": 87.72,
+      "texto": "E de mim, ó.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "E",
+          "start": 86.94,
+          "end": 87.08,
+          "probability": 0.11
+        },
+        {
+          "word": "de",
+          "start": 87.08,
+          "end": 87.16,
+          "probability": 0.02
+        },
+        {
+          "word": "mim,",
+          "start": 87.16,
+          "end": 87.44,
+          "probability": 0.14
+        },
+        {
+          "word": "ó.",
+          "start": 87.44,
+          "end": 87.72,
+          "probability": 0.0
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 87.86,
+      "timestamp_fim": 88.54,
+      "texto": "E de mim, ó!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "E",
+          "start": 87.86,
+          "end": 88.02,
+          "probability": 0.05
+        },
+        {
+          "word": "de",
+          "start": 88.02,
+          "end": 88.2,
+          "probability": 0.55
+        },
+        {
+          "word": "mim,",
+          "start": 88.2,
+          "end": 88.4,
+          "probability": 0.91
+        },
+        {
+          "word": "ó!",
+          "start": 88.46,
+          "end": 88.54,
+          "probability": 0.79
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 88.76,
+      "timestamp_fim": 89.16,
+      "texto": "O que é comigo, pai?",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 88.76,
+          "end": 88.76,
+          "probability": 0.02
+        },
+        {
+          "word": "que",
+          "start": 88.76,
+          "end": 88.76,
+          "probability": 0.5
+        },
+        {
+          "word": "é",
+          "start": 88.76,
+          "end": 88.76,
+          "probability": 0.3
+        },
+        {
+          "word": "comigo,",
+          "start": 88.76,
+          "end": 88.86,
+          "probability": 0.37
+        },
+        {
+          "word": "pai?",
+          "start": 89.16,
+          "end": 89.16,
+          "probability": 0.63
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 89.36,
+      "timestamp_fim": 90.74,
+      "texto": "Já eu já faço todo dia.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Já",
+          "start": 89.36,
+          "end": 89.5,
+          "probability": 0.3
+        },
+        {
+          "word": "eu",
+          "start": 89.5,
+          "end": 89.66,
+          "probability": 0.65
+        },
+        {
+          "word": "já",
+          "start": 89.66,
+          "end": 89.86,
+          "probability": 0.97
+        },
+        {
+          "word": "faço",
+          "start": 89.86,
+          "end": 90.06,
+          "probability": 0.9
+        },
+        {
+          "word": "todo",
+          "start": 90.06,
+          "end": 90.28,
+          "probability": 0.2
+        },
+        {
+          "word": "dia.",
+          "start": 90.28,
+          "end": 90.74,
+          "probability": 0.99
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 90.98,
+      "timestamp_fim": 91.74,
+      "texto": "Oi, ai.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Oi,",
+          "start": 90.98,
+          "end": 90.98,
+          "probability": 0.07
+        },
+        {
+          "word": "ai.",
+          "start": 90.98,
+          "end": 91.74,
+          "probability": 0.2
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 91.74,
+      "timestamp_fim": 92.72,
+      "texto": "Isso tá mesmo, pai.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Isso",
+          "start": 91.74,
+          "end": 92.04,
+          "probability": 0.11
+        },
+        {
+          "word": "tá",
+          "start": 92.04,
+          "end": 92.18,
+          "probability": 0.71
+        },
+        {
+          "word": "mesmo,",
+          "start": 92.18,
+          "end": 92.46,
+          "probability": 0.01
+        },
+        {
+          "word": "pai.",
+          "start": 92.72,
+          "end": 92.72,
+          "probability": 0.71
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 93.1,
+      "timestamp_fim": 94.16,
+      "texto": "O que é o que?",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 93.1,
+          "end": 93.5,
+          "probability": 0.09
+        },
+        {
+          "word": "que",
+          "start": 93.5,
+          "end": 93.5,
+          "probability": 0.45
+        },
+        {
+          "word": "é",
+          "start": 93.5,
+          "end": 93.5,
+          "probability": 0.61
+        },
+        {
+          "word": "o",
+          "start": 93.5,
+          "end": 93.52,
+          "probability": 0.23
+        },
+        {
+          "word": "que?",
+          "start": 93.52,
+          "end": 94.16,
+          "probability": 0.43
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 94.46,
+      "timestamp_fim": 95.36,
+      "texto": "O que é o que eu entendi?",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 94.46,
+          "end": 94.86,
+          "probability": 0.06
+        },
+        {
+          "word": "que",
+          "start": 94.86,
+          "end": 94.88,
+          "probability": 0.95
+        },
+        {
+          "word": "é",
+          "start": 94.88,
+          "end": 94.88,
+          "probability": 0.85
+        },
+        {
+          "word": "o",
+          "start": 94.88,
+          "end": 94.88,
+          "probability": 0.87
+        },
+        {
+          "word": "que",
+          "start": 94.88,
+          "end": 94.88,
+          "probability": 0.98
+        },
+        {
+          "word": "eu",
+          "start": 94.88,
+          "end": 94.88,
+          "probability": 0.02
+        },
+        {
+          "word": "entendi?",
+          "start": 94.88,
+          "end": 95.36,
+          "probability": 0.09
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 96.04,
+      "timestamp_fim": 97.22,
+      "texto": "Você é na mão fãs.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Você",
+          "start": 96.04,
+          "end": 96.42,
+          "probability": 0.04
+        },
+        {
+          "word": "é",
+          "start": 96.42,
+          "end": 96.54,
+          "probability": 0.24
+        },
+        {
+          "word": "na",
+          "start": 96.54,
+          "end": 96.62,
+          "probability": 0.24
+        },
+        {
+          "word": "mão",
+          "start": 96.62,
+          "end": 96.82,
+          "probability": 0.88
+        },
+        {
+          "word": "fãs.",
+          "start": 96.82,
+          "end": 97.22,
+          "probability": 0.5
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 97.5,
+      "timestamp_fim": 98.3,
+      "texto": "Você é que o ganho não tiga.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Você",
+          "start": 97.5,
+          "end": 97.66,
+          "probability": 0.74
+        },
+        {
+          "word": "é",
+          "start": 97.66,
+          "end": 97.78,
+          "probability": 0.89
+        },
+        {
+          "word": "que",
+          "start": 97.78,
+          "end": 97.8,
+          "probability": 0.2
+        },
+        {
+          "word": "o",
+          "start": 97.8,
+          "end": 97.82,
+          "probability": 0.55
+        },
+        {
+          "word": "ganho",
+          "start": 97.82,
+          "end": 97.94,
+          "probability": 0.75
+        },
+        {
+          "word": "não",
+          "start": 97.94,
+          "end": 98.1,
+          "probability": 0.42
+        },
+        {
+          "word": "tiga.",
+          "start": 98.1,
+          "end": 98.3,
+          "probability": 0.61
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 98.92,
+      "timestamp_fim": 100.2,
+      "texto": "O que é o que é o que o que o que ela for?",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "O",
+          "start": 98.92,
+          "end": 99.04,
+          "probability": 0.23
+        },
+        {
+          "word": "que",
+          "start": 99.04,
+          "end": 99.04,
+          "probability": 0.4
+        },
+        {
+          "word": "é",
+          "start": 99.04,
+          "end": 99.04,
+          "probability": 0.88
+        },
+        {
+          "word": "o",
+          "start": 99.04,
+          "end": 99.2,
+          "probability": 0.72
+        },
+        {
+          "word": "que",
+          "start": 99.2,
+          "end": 99.36,
+          "probability": 0.33
+        },
+        {
+          "word": "é",
+          "start": 99.36,
+          "end": 99.36,
+          "probability": 0.35
+        },
+        {
+          "word": "o",
+          "start": 99.36,
+          "end": 99.36,
+          "probability": 0.78
+        },
+        {
+          "word": "que",
+          "start": 99.36,
+          "end": 99.38,
+          "probability": 0.55
+        },
+        {
+          "word": "o",
+          "start": 99.38,
+          "end": 99.38,
+          "probability": 0.33
+        },
+        {
+          "word": "que",
+          "start": 99.38,
+          "end": 99.6,
+          "probability": 0.28
+        },
+        {
+          "word": "o",
+          "start": 99.6,
+          "end": 99.64,
+          "probability": 0.14
+        },
+        {
+          "word": "que",
+          "start": 99.64,
+          "end": 99.78,
+          "probability": 0.19
+        },
+        {
+          "word": "ela",
+          "start": 99.78,
+          "end": 99.88,
+          "probability": 0.13
+        },
+        {
+          "word": "for?",
+          "start": 99.88,
+          "end": 100.2,
+          "probability": 0.04
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 100.28,
+      "timestamp_fim": 100.52,
+      "texto": "Você é essa.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Você",
+          "start": 100.28,
+          "end": 100.32,
+          "probability": 0.5
+        },
+        {
+          "word": "é",
+          "start": 100.32,
+          "end": 100.44,
+          "probability": 0.18
+        },
+        {
+          "word": "essa.",
+          "start": 100.44,
+          "end": 100.52,
+          "probability": 0.01
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 102.81,
+      "timestamp_fim": 103.21,
+      "texto": "Tchau.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Tchau.",
+          "start": 102.81,
+          "end": 103.21,
+          "probability": 0.17
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 103.21,
+      "timestamp_fim": 103.59,
+      "texto": "Tchau.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Tchau.",
+          "start": 103.21,
+          "end": 103.59,
+          "probability": 0.85
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 106.18,
+      "timestamp_fim": 106.98,
+      "texto": "Por quê?",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Por",
+          "start": 106.18,
+          "end": 106.58,
+          "probability": 0.17
+        },
+        {
+          "word": "quê?",
+          "start": 106.58,
+          "end": 106.98,
+          "probability": 0.28
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 107.38,
+      "timestamp_fim": 109.66,
+      "texto": "Você quer mais conteúdo de até a seis me segue aí.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Você",
+          "start": 107.38,
+          "end": 107.58,
+          "probability": 0.71
+        },
+        {
+          "word": "quer",
+          "start": 107.58,
+          "end": 107.72,
+          "probability": 0.77
+        },
+        {
+          "word": "mais",
+          "start": 107.72,
+          "end": 107.92,
+          "probability": 0.99
+        },
+        {
+          "word": "conteúdo",
+          "start": 107.92,
+          "end": 108.26,
+          "probability": 0.92
+        },
+        {
+          "word": "de",
+          "start": 108.26,
+          "end": 108.48,
+          "probability": 0.87
+        },
+        {
+          "word": "até",
+          "start": 108.48,
+          "end": 108.74,
+          "probability": 0.68
+        },
+        {
+          "word": "a",
+          "start": 108.74,
+          "end": 108.8,
+          "probability": 0.52
+        },
+        {
+          "word": "seis",
+          "start": 108.8,
+          "end": 108.96,
+          "probability": 0.65
+        },
+        {
+          "word": "me",
+          "start": 108.96,
+          "end": 109.18,
+          "probability": 0.37
+        },
+        {
+          "word": "segue",
+          "start": 109.18,
+          "end": 109.4,
+          "probability": 0.84
+        },
+        {
+          "word": "aí.",
+          "start": 109.4,
+          "end": 109.66,
+          "probability": 0.85
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    }
+  ]
+}

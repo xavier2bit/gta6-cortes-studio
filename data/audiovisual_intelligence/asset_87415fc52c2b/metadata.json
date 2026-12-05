@@ -1,0 +1,21 @@
+{
+  "asset_id": "asset_87415fc52c2b",
+  "arquivo_origem": "F:\\GTA 6 CORTES\\50_CORTES_AMANHA\\RAW\\02_coringa_tiro_policia_moto_raw.mp4",
+  "nome_arquivo": "02_coringa_tiro_policia_moto_raw.mp4",
+  "tamanho_bytes": 12300265,
+  "tamanho_mb": 11.73,
+  "duracao_segundos": 18.0,
+  "largura": 1920,
+  "altura": 1080,
+  "fps": 60.0,
+  "proporcao_aspecto": 1.778,
+  "is_vertical": false,
+  "orientacao_status": "FORMATO_HORIZONTAL_CONFIRMADO",
+  "codec_video": "h264",
+  "codec_audio": "aac",
+  "canais_audio": 2,
+  "sample_rate_audio": 48000,
+  "taxa_bits_total": 5466784,
+  "integridade_verificada": true,
+  "ingestado_em_utc": "2026-11-22T23:54:57.957648+00:00"
+}

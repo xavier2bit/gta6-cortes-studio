@@ -1,0 +1,68 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.90,Default,,0,0,0,,GOSTO MISSILANES
+Dialogue: 0,0:00:00.90,0:00:01.16,Accent,,0,0,0,,QUE SÃO
+Dialogue: 0,0:00:01.16,0:00:02.62,Default,,0,0,0,,TIPO O
+Dialogue: 0,0:00:02.62,0:00:02.92,Accent,,0,0,0,,QUE QUE
+Dialogue: 0,0:00:02.92,0:00:03.70,Default,,0,0,0,,ACONTECEU AQUI
+Dialogue: 0,0:00:03.70,0:00:04.34,Accent,,0,0,0,,MANO SIM
+Dialogue: 0,0:00:04.34,0:00:05.32,Default,,0,0,0,,TEM A
+Dialogue: 0,0:00:05.32,0:00:06.38,Accent,,0,0,0,,OS EVENTOS
+Dialogue: 0,0:00:06.38,0:00:07.08,Default,,0,0,0,,ALIENS TAMBÉM
+Dialogue: 0,0:00:07.08,0:00:07.62,Accent,,0,0,0,,TIPO TEM
+Dialogue: 0,0:00:07.62,0:00:08.24,Default,,0,0,0,,MUITA COISA
+Dialogue: 0,0:00:08.24,0:00:09.02,Accent,,0,0,0,,ALI EU
+Dialogue: 0,0:00:09.02,0:00:09.24,Default,,0,0,0,,NÃO QUERO
+Dialogue: 0,0:00:09.24,0:00:09.84,Accent,,0,0,0,,ME APROFUNDAR
+Dialogue: 0,0:00:09.84,0:00:10.16,Default,,0,0,0,,MUITO PRA
+Dialogue: 0,0:00:10.16,0:00:10.58,Accent,,0,0,0,,GALERA TAMBÉM
+Dialogue: 0,0:00:10.58,0:00:10.96,Default,,0,0,0,,PODER TER
+Dialogue: 0,0:00:10.96,0:00:11.46,Accent,,0,0,0,,ESSA EXPERIÊNCIA
+Dialogue: 0,0:00:11.46,0:00:12.14,Default,,0,0,0,,MAS ASSIM
+Dialogue: 0,0:00:12.14,0:00:13.54,Accent,,0,0,0,,CARA TEM
+Dialogue: 0,0:00:13.54,0:00:14.94,Default,,0,0,0,,UNS EVENTOS
+Dialogue: 0,0:00:14.94,0:00:15.36,Accent,,0,0,0,,QUE ACONTECE
+Dialogue: 0,0:00:15.36,0:00:16.00,Default,,0,0,0,,NO JOGO
+Dialogue: 0,0:00:16.00,0:00:16.68,Accent,,0,0,0,,QUE É
+Dialogue: 0,0:00:16.68,0:00:17.50,Default,,0,0,0,,GENIAL TIPO
+Dialogue: 0,0:00:17.50,0:00:18.14,Accent,,0,0,0,,EU EU
+Dialogue: 0,0:00:18.14,0:00:18.72,Default,,0,0,0,,VEJO COMO
+Dialogue: 0,0:00:18.72,0:00:19.16,Accent,,0,0,0,,A ROXTER
+Dialogue: 0,0:00:19.16,0:00:19.62,Default,,0,0,0,,GAME E
+Dialogue: 0,0:00:19.62,0:00:20.14,Accent,,0,0,0,,ELA TIPO
+Dialogue: 0,0:00:20.14,0:00:22.26,Default,,0,0,0,,ELA USOU
+Dialogue: 0,0:00:22.26,0:00:22.86,Accent,,0,0,0,,DE CERTA
+Dialogue: 0,0:00:22.86,0:00:24.16,Default,,0,0,0,,FORMA COLOCAR
+Dialogue: 0,0:00:24.16,0:00:25.64,Accent,,0,0,0,,ALGUNS DESSAS
+Dialogue: 0,0:00:25.64,0:00:26.48,Default,,0,0,0,,SITUAÇÕES DENTRO
+Dialogue: 0,0:00:26.48,0:00:26.92,Accent,,0,0,0,,DO JOGO
+Dialogue: 0,0:00:26.92,0:00:28.82,Default,,0,0,0,,PORQUE ALÉM
+Dialogue: 0,0:00:28.82,0:00:29.12,Accent,,0,0,0,,DE SER
+Dialogue: 0,0:00:29.12,0:00:29.46,Default,,0,0,0,,TIPO UMA
+Dialogue: 0,0:00:29.46,0:00:29.88,Accent,,0,0,0,,PARADA QUE
+Dialogue: 0,0:00:29.88,0:00:30.22,Default,,0,0,0,,VAI GERAR
+Dialogue: 0,0:00:30.22,0:00:30.68,Accent,,0,0,0,,UM COMENTÁRIO
+Dialogue: 0,0:00:30.68,0:00:31.02,Default,,0,0,0,,DA GALERA
+Dialogue: 0,0:00:31.02,0:00:31.40,Accent,,0,0,0,,E TAL
+Dialogue: 0,0:00:31.40,0:00:32.22,Default,,0,0,0,,ELES CONSEGUIRAM
+Dialogue: 0,0:00:32.22,0:00:32.70,Accent,,0,0,0,,TRAZER UMA
+Dialogue: 0,0:00:32.70,0:00:33.32,Default,,0,0,0,,EXPERIÊNCIA DE
+Dialogue: 0,0:00:33.32,0:00:33.84,Accent,,0,0,0,,GAME TOTALMENTE
+Dialogue: 0,0:00:33.84,0:00:35.46,Default,,0,0,0,,DIFERENTE UMA
+Dialogue: 0,0:00:35.46,0:00:36.32,Accent,,0,0,0,,EXPERIÊNCIA DE
+Dialogue: 0,0:00:36.32,0:00:36.74,Default,,0,0,0,,GAME MAIS
+Dialogue: 0,0:00:36.74,0:00:38.08,Accent,,0,0,0,,ARTÍSTICA ELES
+Dialogue: 0,0:00:38.08,0:00:39.08,Default,,0,0,0,,CONSEGUIRAM DAR
+Dialogue: 0,0:00:39.08,0:00:39.28,Accent,,0,0,0,,O MEU
+Dialogue: 0,0:00:39.28,0:00:39.82,Default,,0,0,0,,VER TRAZER

@@ -156,43 +156,71 @@ class RankingEngine:
             raw_score = cluster["peak_score"]
 
             # Narrative window:
-            # Setup: ~6s before peak
-            # Climax + Reaction: ~9s after peak
-            raw_start = max(0.0, float(peak - 6.0))
-            raw_end = min(video_duration, float(peak + 9.0))
+            # 1. Análise de Contexto Anterior (Setup, Preparação, Gatilho)
+            # Busca o início de falas ou perguntas preparatórias até 18s antes do pico
+            pre_start = max(0.0, float(peak - 6.0))
+            if transcript_data:
+                # Procura segmento de fala que se estende antes do pico
+                for seg in sorted(transcript_data, key=lambda s: s["start"]):
+                    # Se a fala começou entre peak - 18s e peak - 2s e forma a preparação
+                    if peak - 18.0 <= seg["start"] <= peak - 3.0 and seg["end"] >= peak - 7.0:
+                        pre_start = max(0.0, seg["start"] - 0.4)
+                        break
+                    # Se uma fala atravessa a fronteira inicial (peak - 6s), não cortar a frase no meio!
+                    elif seg["start"] < pre_start < seg["end"]:
+                        pre_start = max(0.0, seg["start"] - 0.4)
+                        break
+
+            # 2. Análise de Consequência e Desfecho (Reação, Gargalhada, Resolução)
+            # Acompanha a reação do streamer / desfecho da cena até 16s após o pico
+            post_end = min(video_duration, float(peak + 9.0))
+            if transcript_data:
+                for seg in sorted(transcript_data, key=lambda s: s["end"], reverse=True):
+                    # Se a fala de reação continua após peak + 8s, estende para não cortar no meio
+                    if peak + 2.0 <= seg["start"] <= peak + 14.0 and seg["end"] >= post_end:
+                        post_end = min(video_duration, seg["end"] + 0.6)
+                        break
+                    elif seg["start"] < post_end < seg["end"]:
+                        post_end = min(video_duration, seg["end"] + 0.6)
+                        break
 
             # Snap boundaries to silence or speech pauses
-            best_start = raw_start
+            best_start = pre_start
             for s_pt in silence_pts:
-                if raw_start - 3.0 <= s_pt <= raw_start + 2.0:
+                if pre_start - 2.5 <= s_pt <= pre_start + 1.5:
                     best_start = s_pt
                     break
 
-            best_end = raw_end
+            best_end = post_end
             for s_pt in silence_pts:
-                if raw_end - 2.0 <= s_pt <= raw_end + 4.0:
+                if post_end - 1.5 <= s_pt <= post_end + 3.0:
                     best_end = s_pt
                     break
-
-            # Further refine with speech boundaries if transcription exists
-            if transcript_data:
-                for seg in transcript_data:
-                    if abs(seg["start"] - best_start) <= 2.5:
-                        best_start = seg["start"]
-                        break
-                for seg in reversed(transcript_data):
-                    if abs(seg["end"] - best_end) <= 3.0:
-                        best_end = seg["end"]
-                        break
 
             # Guarantee valid duration between min and max
             duration = best_end - best_start
             if duration < self.min_clip_duration:
+                # Estende simetricamente em torno do pico respeitando limites do vídeo
+                deficit = self.min_clip_duration - duration
+                half = deficit / 2.0
+                best_start = max(0.0, best_start - half)
                 best_end = min(video_duration, best_start + self.min_clip_duration)
+                if best_end >= video_duration:
+                    best_start = max(0.0, video_duration - self.min_clip_duration)
             elif duration > self.max_clip_duration:
+                # Comprime mantendo o clímax centralizado
+                excess = duration - self.max_clip_duration
+                best_start = min(best_start + (excess * 0.4), max(0.0, peak - 8.0))
                 best_end = best_start + self.max_clip_duration
 
-            # Collect evidence across the clip interval
+            # Coleta falas relevantes do trecho do corte
+            cut_transcripts = []
+            if transcript_data:
+                for seg in transcript_data:
+                    if (best_start <= seg["start"] <= best_end) or (best_start <= seg["end"] <= best_end):
+                        cut_transcripts.append(seg["text"].strip())
+
+            # Coleta evidências visuais e acústicas na janela
             clip_evidences = []
             ev_seen = set()
             for t in range(int(best_start), min(timeline_len, int(best_end) + 1)):
@@ -201,6 +229,15 @@ class RankingEngine:
                     if key not in ev_seen:
                         ev_seen.add(key)
                         clip_evidences.append(ev)
+
+            # Contexto textual estruturado
+            ctx_antes = f"Cena inicia em t={best_start:.1f}s. Contexto preparatório antes da ruptura em t={peak:.1f}s."
+            if cut_transcripts:
+                ctx_antes += f" Abertura com diálogo: \"{cut_transcripts[0][:60]}\"."
+            
+            reacao_desc = f"Resolução em t={best_end:.1f}s após clímax de energia em t={peak:.1f}s."
+            if len(cut_transcripts) > 1:
+                reacao_desc += f" Conclusão com fala de reação: \"{cut_transcripts[-1][:60]}\"."
 
             # Generate honest, content-grounded suggested hook title
             suggested_hook = self._generate_honest_hook(best_start, best_end, clip_evidences, transcript_data)
@@ -222,12 +259,36 @@ class RankingEngine:
                 "score": round(final_score, 1),
                 "confidence": confidence,
                 "suggested_hook": suggested_hook,
+                "contexto_anterior": ctx_antes,
+                "reacao_conclusao": reacao_desc,
+                "transcricao_trecho": " | ".join(cut_transcripts) if cut_transcripts else "",
                 "reasons": [ev["text"] for ev in clip_evidences[:4]],
                 "evidence_breakdown": clip_evidences[:6],
                 "modalities_count": num_modalities
             })
 
-        return candidates
+        # Deduplicação inteligente de candidatos (elimina trechos com sobreposição temporal excessiva > 35%)
+        deduped = []
+        for cand in candidates:
+            is_dup = False
+            for existing in deduped:
+                # Calcula sobreposição
+                overlap_start = max(cand["start"], existing["start"])
+                overlap_end = min(cand["end"], existing["end"])
+                if overlap_end > overlap_start:
+                    overlap_dur = overlap_end - overlap_start
+                    min_dur = min(cand["duration"], existing["duration"])
+                    if (overlap_dur / min_dur) > 0.35 or abs(cand["peak_time"] - existing["peak_time"]) < 12.0:
+                        is_dup = True
+                        break
+            if not is_dup:
+                deduped.append(cand)
+
+        # Re-indexa os ranks
+        for idx, c in enumerate(deduped, 1):
+            c["rank"] = idx
+
+        return deduped
 
     def _generate_honest_hook(self, start: float, end: float, evidences: List[Dict[str, Any]], transcript: List[Dict[str, Any]]) -> str:
         """Generates a truthful hook conditioned on what actually happens in the scene."""

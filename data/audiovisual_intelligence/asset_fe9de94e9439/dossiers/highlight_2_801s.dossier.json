@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #2: MOMENTO VIRAL: REAÇÃO AO VIVO",
+  "2_categoria": "Police Chases",
+  "3_timestamp_inicial_final": "801.89s até 818.98s",
+  "4_duracao_sugerida": "17.1 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Police Chases) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] 'MOMENTO VIRAL: REAÇÃO AO VIVO' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=807.0s — Ruptura de energia e acontecimento principal da cena.",
+  "8_desfecho": "Resolução em t=819.0s após clímax de energia em t=807.0s. Conclusão com fala de reação: \"Come on.\".",
+  "9_falas_relevantes": "\"Oh!\" (802.29s) | \"To the one guy who said the beach wasn't packed,\" (802.71s) | \"I think the speaks for itself.\" (804.97s) | \"You were fancy, baby.\" (808.74s) | \"Can't see.\" (809.86s) | \"Save me.\" (813.2s) | \"What?\" (814.06s) | \"Come on.\" (817.58s)",
+  "10_eventos_sonoros": "scream_or_shout (801.6s) | scream_or_shout (801.85s)",
+  "11_eventos_visuais": "mudanca_de_cena (778.63s) | mudanca_de_cena (802.67s) | mudanca_de_cena (808.73s) | mudanca_de_cena (818.53s) | tela_morte_wasted (802.5s) | tela_morte_wasted (803.0s) | tela_morte_wasted (803.5s) | tela_morte_wasted (804.0s) | tela_morte_wasted (804.5s) | estrelas_policia_ativas (805.0s) | estrelas_policia_ativas (805.5s) | estrelas_policia_ativas (806.0s) | tela_morte_wasted (806.0s) | estrelas_policia_ativas (806.5s) | tela_morte_wasted (806.5s) | estrelas_policia_ativas (807.0s) | tela_morte_wasted (807.0s) | estrelas_policia_ativas (807.5s) | tela_morte_wasted (807.5s) | estrelas_policia_ativas (808.0s) | tela_morte_wasted (808.0s) | estrelas_policia_ativas (818.0s) | estrelas_policia_ativas (818.5s)",
+  "12_highlight_score": 80.6,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 45.0/100, Sonora 90.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 72.6/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "14_confianca_da_analise": "MÉDIA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 801.89s (alinhado a pausa). Ponto ótimo de saída: 818.98s (após o desfecho). Não cortar antes de 807.00s."
+}

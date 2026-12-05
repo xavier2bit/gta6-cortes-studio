@@ -1,0 +1,142 @@
+[
+  {
+    "id": "corte_01",
+    "success": true,
+    "post_id": "sp_9Xqyv0YjVTyjtAJPNUyxc",
+    "scheduled_at": "2026-11-27T12:00:00Z",
+    "horario_brt": "27/11/2026 09:00"
+  },
+  {
+    "id": "corte_02",
+    "success": true,
+    "post_id": "sp_0CiUOqlGOiFzxdHOEiduQ",
+    "scheduled_at": "2026-11-27T13:15:00Z",
+    "horario_brt": "27/11/2026 10:15"
+  },
+  {
+    "id": "corte_03",
+    "success": true,
+    "post_id": "sp_uBkiXxp2HD4f6qT3jgOV",
+    "scheduled_at": "2026-11-27T14:30:00Z",
+    "horario_brt": "27/11/2026 11:30"
+  },
+  {
+    "id": "corte_04",
+    "success": true,
+    "post_id": "sp_tDoZo4T9se2QBVKBpVr",
+    "scheduled_at": "2026-11-27T15:45:00Z",
+    "horario_brt": "27/11/2026 12:45"
+  },
+  {
+    "id": "corte_05",
+    "success": true,
+    "post_id": "sp_FDXnc39Nyb0ojqSCYSL",
+    "scheduled_at": "2026-11-27T17:00:00Z",
+    "horario_brt": "27/11/2026 14:00"
+  },
+  {
+    "id": "corte_06",
+    "success": true,
+    "post_id": "sp_WoPKkaNm3s3VHyNxmGm8T",
+    "scheduled_at": "2026-11-27T18:15:00Z",
+    "horario_brt": "27/11/2026 15:15"
+  },
+  {
+    "id": "corte_07",
+    "success": true,
+    "post_id": "sp_yrkZpXToIRrRs003RqPzY",
+    "scheduled_at": "2026-11-27T19:30:00Z",
+    "horario_brt": "27/11/2026 16:30"
+  },
+  {
+    "id": "corte_08",
+    "success": true,
+    "post_id": "sp_THnH76ulyYxT6jQRDHlpE",
+    "scheduled_at": "2026-11-27T20:45:00Z",
+    "horario_brt": "27/11/2026 17:45"
+  },
+  {
+    "id": "corte_09",
+    "success": true,
+    "post_id": "sp_ua3N4u7Gni0AQ3JCuVauf",
+    "scheduled_at": "2026-11-27T22:00:00Z",
+    "horario_brt": "27/11/2026 19:00"
+  },
+  {
+    "id": "corte_10",
+    "success": true,
+    "post_id": "sp_BZKYC3qqR6KVVFit04VOo",
+    "scheduled_at": "2026-11-27T23:30:00Z",
+    "horario_brt": "27/11/2026 20:30"
+  },
+  {
+    "id": "corte_11",
+    "success": true,
+    "post_id": "sp_hFrnGGowfNAVSOPozsgV1",
+    "scheduled_at": "2026-11-28T12:30:00Z",
+    "horario_brt": "28/11/2026 09:30"
+  },
+  {
+    "id": "corte_12",
+    "success": true,
+    "post_id": "sp_cn6JxP2jULL2Wt3d3uXNS",
+    "scheduled_at": "2026-11-28T13:45:00Z",
+    "horario_brt": "28/11/2026 10:45"
+  },
+  {
+    "id": "corte_13",
+    "success": true,
+    "post_id": "sp_lnrwEFNO7QCw4XcKGpl",
+    "scheduled_at": "2026-11-28T15:00:00Z",
+    "horario_brt": "28/11/2026 12:00"
+  },
+  {
+    "id": "corte_14",
+    "success": true,
+    "post_id": "sp_7pOtcFWGJv3BQH9BDoifA",
+    "scheduled_at": "2026-11-28T16:15:00Z",
+    "horario_brt": "28/11/2026 13:15"
+  },
+  {
+    "id": "corte_15",
+    "success": true,
+    "post_id": "sp_rAWhvL3zcK9gAo6V90FKi",
+    "scheduled_at": "2026-11-28T17:30:00Z",
+    "horario_brt": "28/11/2026 14:30"
+  },
+  {
+    "id": "corte_16",
+    "success": true,
+    "post_id": "sp_rn7uew8MAMRMrflIa3Dn",
+    "scheduled_at": "2026-11-28T19:00:00Z",
+    "horario_brt": "28/11/2026 16:00"
+  },
+  {
+    "id": "corte_17",
+    "success": true,
+    "post_id": "sp_pGMmjdKTKL3bgCjnFrStA",
+    "scheduled_at": "2026-11-28T20:15:00Z",
+    "horario_brt": "28/11/2026 17:15"
+  },
+  {
+    "id": "corte_18",
+    "success": true,
+    "post_id": "sp_mIde7frqXEmr7TxgHz4VS",
+    "scheduled_at": "2026-11-28T21:30:00Z",
+    "horario_brt": "28/11/2026 18:30"
+  },
+  {
+    "id": "corte_19",
+    "success": true,
+    "post_id": "sp_krcQ2wG1RD3r871TQg",
+    "scheduled_at": "2026-11-28T22:45:00Z",
+    "horario_brt": "28/11/2026 19:45"
+  },
+  {
+    "id": "corte_20",
+    "success": true,
+    "post_id": "sp_sE0F7NxUAUBtpWJLmwZL",
+    "scheduled_at": "2026-11-29T00:00:00Z",
+    "horario_brt": "28/11/2026 21:00"
+  }
+]

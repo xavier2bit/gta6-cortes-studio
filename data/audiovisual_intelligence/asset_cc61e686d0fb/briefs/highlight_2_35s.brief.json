@@ -1,0 +1,68 @@
+{
+  "brief_id": "brief_asset_cc61e686d0fb_2",
+  "asset_id": "asset_cc61e686d0fb",
+  "origem_autorizada": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_vlq7aUr4Zf0_ferrari_full_minute.mp4",
+  "duracao_total_origem_segundos": 60.0,
+  "in_point": 35.23,
+  "out_point": 57.63,
+  "duration": 22.4,
+  "duracao_corte_segundos": 22.4,
+  "climax_point": 44,
+  "category": "Funny Moments",
+  "highlight_score": 92.0,
+  "hook_title": "'NOSSA, TÁ MUITO CARO.'",
+  "justificativa": "Intensidade Visual 100.0/100, Sonora 100.0/100, Surpresa 75.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 92.5/100, Sem Contexto 80.0/100. Motivo: Reação vocal expressiva / risada marcante detectada no áudio.",
+  "video_original_id": "asset_cc61e686d0fb",
+  "arquivo_local_id": "F:\\GTA 6 CORTES\\VIDEOS RAIZ\\youtube_vlq7aUr4Zf0_ferrari_full_minute.mp4",
+  "titulo_highlight": "'NOSSA, TÁ MUITO CARO.' — Funny Moments",
+  "contexto_anterior": "Cena inicia em t=35.2s. Contexto preparatório antes da ruptura em t=44.0s. Abertura com diálogo: \"Nossa, tá muito caro.\".",
+  "descricao_acontecimento": "Sequência de Funny Moments em GTA VI com preparação e reação integradas.",
+  "climax": "[STATUS: VERIFICADO] Clímax em t=44.0s — Ruptura de energia e acontecimento principal da cena.",
+  "reacao_conclusao": "Resolução em t=57.6s após clímax de energia em t=44.0s. Conclusão com fala de reação: \"Isso, gente.\".",
+  "transcricao_completa": "Nossa, tá muito caro. | Vê, vê. | Nossa, bate a Ferrari. | Isso, gente.",
+  "hook_sugerido": "'NOSSA, TÁ MUITO CARO.'",
+  "justificativa_selecao": "Intensidade Visual 100.0/100, Sonora 100.0/100, Surpresa 75.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 92.5/100, Sem Contexto 80.0/100. Motivo: Reação vocal expressiva / risada marcante detectada no áudio.",
+  "score_editorial": 92.0,
+  "retencao_audiencia": {
+    "tipo": "potencial_estimado",
+    "retencao_real_disponivel": false,
+    "fonte": "Modelo Multimodal de IA (Acústica + Visão + HUD + Transcrição)",
+    "motivo_retencao_real": "A YouTube Data API v3 não fornece curvas de retenção de terceiros. Requer OAuth oficial via YouTube Analytics API.",
+    "score_potencial_retencao": 91.8,
+    "rotulo_explicativo": "Potencial de Retenção Estimado por IA Multimodal",
+    "indicadores_estimados": {
+      "picos_audio_reacao": 100.0,
+      "mudancas_visuais_bruscas": 100.0,
+      "acontecimento_inesperado": 75.0,
+      "clareza_contexto": 90.0,
+      "ritmo_sem_zonas_mortas": 95.0
+    }
+  },
+  "classificacao_explicavel_8_criterios": {
+    "potencial_retencao": 91.8,
+    "forca_gancho_inicial": 100.0,
+    "intensidade_acontecimento": 100.0,
+    "clareza_contexto": 90.0,
+    "qualidade_climax": 85.0,
+    "forca_reacao_conclusao": 100.0,
+    "independencia_narrativa": 80.0,
+    "qualidade_audiovisual": 95.0
+  },
+  "orientacao_edicao": {
+    "layout": "SPLIT_OR_PIP_9_16",
+    "safe_zone_bottom_px": 380,
+    "target_lufs": -16.0,
+    "unsharp_filter": "3:3:0.5"
+  },
+  "elementos_audio_preservar": [
+    "Voz do streamer limpa de ruídos",
+    "Efeito sonoro do impacto / explosão",
+    "Reação vocal espontânea"
+  ],
+  "faixas_duracao": {
+    "15_20s": "35.0s a 53.0s (18.0s) — Corte dinâmico ultrarrápido para Reels",
+    "20_30s": "31.5s a 56.5s (25.0s) — Recomendado GG NO CHAT — Retenção Ouro",
+    "30_45s": "22.0s a 60.0s (38.0s) — Narrativa estendida com contexto completo",
+    "45_60s": "8.0s a 60.0s (52.0s) — Apenas se houver diálogo crucial"
+  }
+}

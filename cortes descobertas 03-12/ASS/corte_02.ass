@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.70,Default,,0,0,0,,OS PIORES
+Dialogue: 0,0:00:00.72,0:00:01.52,Accent,,0,0,0,,NEGÓCIOS QUE
+Dialogue: 0,0:00:01.54,0:00:02.00,Default,,0,0,0,,AINDA AVIAM.
+Dialogue: 0,0:00:03.70,0:00:04.18,Accent,,0,0,0,,TEM UMA
+Dialogue: 0,0:00:04.20,0:00:04.82,Default,,0,0,0,,FERRADURA PRA
+Dialogue: 0,0:00:04.84,0:00:05.30,Accent,,0,0,0,,CIMA EM
+Dialogue: 0,0:00:05.32,0:00:05.72,Default,,0,0,0,,TODOS ELES,
+Dialogue: 0,0:00:05.84,0:00:06.10,Accent,,0,0,0,,ELES IRAM
+Dialogue: 0,0:00:06.12,0:00:06.28,Default,,0,0,0,,ALI, UMA
+Dialogue: 0,0:00:06.30,0:00:06.92,Accent,,0,0,0,,FERRADURINHA PRA
+Dialogue: 0,0:00:06.94,0:00:07.72,Default,,0,0,0,,CIMA COMO...
+Dialogue: 0,0:00:07.74,0:00:08.26,Accent,,0,0,0,,CARALHO QUE
+Dialogue: 0,0:00:08.28,0:00:08.78,Default,,0,0,0,,MEDO, PARECIA
+Dialogue: 0,0:00:08.80,0:00:08.98,Accent,,0,0,0,,QUE TINHA
+Dialogue: 0,0:00:09.00,0:00:10.04,Default,,0,0,0,,ALGUÉM NA...
+Dialogue: 0,0:00:10.06,0:00:10.26,Accent,,0,0,0,,PRA DAR
+Dialogue: 0,0:00:10.28,0:00:10.66,Default,,0,0,0,,PORTA TAVA
+Dialogue: 0,0:00:10.68,0:00:11.20,Accent,,0,0,0,,FECHANDO, FEZ
+Dialogue: 0,0:00:11.22,0:00:11.76,Default,,0,0,0,,UMA SOMBRA
+Dialogue: 0,0:00:11.78,0:00:12.32,Accent,,0,0,0,,EM CIMA.
+Dialogue: 0,0:00:14.68,0:00:15.22,Default,,0,0,0,,E COMO
+Dialogue: 0,0:00:15.24,0:00:15.38,Accent,,0,0,0,,EU JÁ
+Dialogue: 0,0:00:15.40,0:00:16.08,Default,,0,0,0,,TÔ NUM...
+Dialogue: 0,0:00:16.10,0:00:16.70,Accent,,0,0,0,,NUM PAPO
+Dialogue: 0,0:00:16.72,0:00:17.98,Default,,0,0,0,,MEIO DE...
+Dialogue: 0,0:00:18.00,0:00:18.26,Accent,,0,0,0,,EU SEMPRE
+Dialogue: 0,0:00:18.28,0:00:18.50,Default,,0,0,0,,FUI COM
+Dialogue: 0,0:00:18.52,0:00:18.72,Accent,,0,0,0,,MEIO TEMPO
+Dialogue: 0,0:00:18.74,0:00:19.22,Default,,0,0,0,,FAZENDO ESSAS
+Dialogue: 0,0:00:19.24,0:00:19.66,Accent,,0,0,0,,COISAS, TÁ
+Dialogue: 0,0:00:19.68,0:00:20.06,Default,,0,0,0,,LIGADO? PARECIA
+Dialogue: 0,0:00:20.08,0:00:20.24,Accent,,0,0,0,,QUE TÔ
+Dialogue: 0,0:00:20.26,0:00:20.52,Default,,0,0,0,,UM LUGAR
+Dialogue: 0,0:00:20.54,0:00:21.58,Accent,,0,0,0,,MEIO SECRETO.
+Dialogue: 0,0:00:24.82,0:00:25.40,Default,,0,0,0,,SEI LÁ,
+Dialogue: 0,0:00:25.66,0:00:27.30,Accent,,0,0,0,,ESTRANHO. FALTA...
+Dialogue: 0,0:00:27.32,0:00:28.12,Default,,0,0,0,,ESSE AQUI
+Dialogue: 0,0:00:28.14,0:00:28.24,Accent,,0,0,0,,A GENTE
+Dialogue: 0,0:00:28.26,0:00:28.58,Default,,0,0,0,,NÃO FOI
+Dialogue: 0,0:00:28.60,0:00:28.92,Accent,,0,0,0,,NÉ, FALTAM
+Dialogue: 0,0:00:28.94,0:00:29.24,Default,,0,0,0,,AS DUAS
+Dialogue: 0,0:00:29.26,0:00:29.76,Accent,,0,0,0,,DE BAIXO
+Dialogue: 0,0:00:29.78,0:00:36.58,Default,,0,0,0,,AS... E
+Dialogue: 0,0:00:36.60,0:00:39.58,Accent,,0,0,0,,MOIEI... CARA,
+Dialogue: 0,0:00:39.66,0:00:39.80,Default,,0,0,0,,TEM UM
+Dialogue: 0,0:00:39.82,0:00:39.98,Accent,,0,0,0,,CARRIL...

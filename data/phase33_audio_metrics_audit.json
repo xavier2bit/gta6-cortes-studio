@@ -1,0 +1,24 @@
+[
+  {
+    "id": "asset_f3637f668850_brief_asset_f3637f668850_2_funny_moments",
+    "nome": "Master 1 (Paulinho Ferrari no Poste)",
+    "integrated_lufs": -16.7,
+    "lra_lu": 0.0,
+    "sample_peak_dbfs": -1.1,
+    "true_peak_dbtp": -1.0,
+    "inter_sample_delta_db": 0.1,
+    "mean_volume_dbfs": -19.9,
+    "ffmpeg_printed_tp_string": "-1.0 dBFS (FFmpeg f_ebur128 label)"
+  },
+  {
+    "id": "asset_87415fc52c2b_brief_asset_87415fc52c2b_1_insane_gameplay",
+    "nome": "Master 2 (Coringa Tiroteio e Fuga Moto)",
+    "integrated_lufs": -16.7,
+    "lra_lu": 0.0,
+    "sample_peak_dbfs": -3.1,
+    "true_peak_dbtp": -3.1,
+    "inter_sample_delta_db": 0.0,
+    "mean_volume_dbfs": -21.5,
+    "ffmpeg_printed_tp_string": "-3.1 dBFS (FFmpeg f_ebur128 label)"
+  }
+]

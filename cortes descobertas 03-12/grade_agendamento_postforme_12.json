@@ -1,0 +1,110 @@
+[
+  {
+    "id": "corte_01",
+    "video_file": "cortes descobertas 03-12/VIDEOS/corte_01.mp4",
+    "copy_file": "cortes descobertas 03-12/METADADOS/corte_01-copy.txt",
+    "titulo": "A TERRA É OCA DE VERDADE NO GTA 6!",
+    "criador": "DMenor11",
+    "horario_brt": "04/12/2026 09:30",
+    "scheduled_at": "2026-12-04T12:30:00Z"
+  },
+  {
+    "id": "corte_04",
+    "video_file": "cortes descobertas 03-12/VIDEOS/corte_04.mp4",
+    "copy_file": "cortes descobertas 03-12/METADADOS/corte_04-copy.txt",
+    "titulo": "ENTREI NO TETO RETRÁTIL DO ESTÁDIO GIGANTE!",
+    "criador": "OsielCDB",
+    "horario_brt": "04/12/2026 11:30",
+    "scheduled_at": "2026-12-04T14:30:00Z"
+  },
+  {
+    "id": "corte_07",
+    "video_file": "cortes descobertas 03-12/VIDEOS/corte_07.mp4",
+    "copy_file": "cortes descobertas 03-12/METADADOS/corte_07-copy.txt",
+    "titulo": "A CRATERA GIGANTE ESCONDIDA NO MAPA!",
+    "criador": "Zero",
+    "horario_brt": "04/12/2026 13:30",
+    "scheduled_at": "2026-12-04T16:30:00Z"
+  },
+  {
+    "id": "corte_09",
+    "video_file": "cortes descobertas 03-12/VIDEOS/corte_09.mp4",
+    "copy_file": "cortes descobertas 03-12/METADADOS/corte_09-copy.txt",
+    "titulo": "LOCAL SECRETO CHEIO DE CARROS E HELICÓPTERO!",
+    "criador": "Ewerton Frazão",
+    "horario_brt": "04/12/2026 16:00",
+    "scheduled_at": "2026-12-04T19:00:00Z"
+  },
+  {
+    "id": "corte_11",
+    "video_file": "cortes descobertas 03-12/VIDEOS/corte_11.mp4",
+    "copy_file": "cortes descobertas 03-12/METADADOS/corte_11-copy.txt",
+    "titulo": "EXPERIMENTOS SECRETOS COM CARANGUEJOS NO GTA 6?!",
+    "criador": "Diogo Matheus",
+    "horario_brt": "04/12/2026 18:30",
+    "scheduled_at": "2026-12-04T21:30:00Z"
+  },
+  {
+    "id": "corte_02",
+    "video_file": "cortes descobertas 03-12/VIDEOS/corte_02.mp4",
+    "copy_file": "cortes descobertas 03-12/METADADOS/corte_02-copy.txt",
+    "titulo": "SOMBRA MISTERIOSA ATRÁS DA PORTA SECRETA!",
+    "criador": "DMenor11",
+    "horario_brt": "04/12/2026 20:30",
+    "scheduled_at": "2026-12-04T23:30:00Z"
+  },
+  {
+    "id": "corte_05",
+    "video_file": "cortes descobertas 03-12/VIDEOS/corte_05.mp4",
+    "copy_file": "cortes descobertas 03-12/METADADOS/corte_05-copy.txt",
+    "titulo": "A ARENA REAL DE MIAMI RECRIADA NO GTA 6!",
+    "criador": "OsielCDB",
+    "horario_brt": "05/12/2026 09:30",
+    "scheduled_at": "2026-12-05T12:30:00Z"
+  },
+  {
+    "id": "corte_08",
+    "video_file": "cortes descobertas 03-12/VIDEOS/corte_08.mp4",
+    "copy_file": "cortes descobertas 03-12/METADADOS/corte_08-copy.txt",
+    "titulo": "O DETALHE SECRETO NOS CARROS DE JASON E LUCIA!",
+    "criador": "Zero",
+    "horario_brt": "05/12/2026 11:30",
+    "scheduled_at": "2026-12-05T14:30:00Z"
+  },
+  {
+    "id": "corte_10",
+    "video_file": "cortes descobertas 03-12/VIDEOS/corte_10.mp4",
+    "copy_file": "cortes descobertas 03-12/METADADOS/corte_10-copy.txt",
+    "titulo": "A MANSÃO GIGANTE ESCONDIDA EM LEONIDA!",
+    "criador": "Ewerton Frazão",
+    "horario_brt": "05/12/2026 13:30",
+    "scheduled_at": "2026-12-05T16:30:00Z"
+  },
+  {
+    "id": "corte_12",
+    "video_file": "cortes descobertas 03-12/VIDEOS/corte_12.mp4",
+    "copy_file": "cortes descobertas 03-12/METADADOS/corte_12-copy.txt",
+    "titulo": "ENCONTREI UM CARANGUEJO GIGANTE NA MINHA FRENTE!",
+    "criador": "Diogo Matheus",
+    "horario_brt": "05/12/2026 16:00",
+    "scheduled_at": "2026-12-05T19:00:00Z"
+  },
+  {
+    "id": "corte_03",
+    "video_file": "cortes descobertas 03-12/VIDEOS/corte_03.mp4",
+    "copy_file": "cortes descobertas 03-12/METADADOS/corte_03-copy.txt",
+    "titulo": "O MISTÉRIO DO CLONE CONFIRMADO NO MAPA!",
+    "criador": "DMenor11",
+    "horario_brt": "05/12/2026 18:30",
+    "scheduled_at": "2026-12-05T21:30:00Z"
+  },
+  {
+    "id": "corte_06",
+    "video_file": "cortes descobertas 03-12/VIDEOS/corte_06.mp4",
+    "copy_file": "cortes descobertas 03-12/METADADOS/corte_06-copy.txt",
+    "titulo": "O QUE ACONTECE AO PULAR DENTRO DO ESTÁDIO?",
+    "criador": "OsielCDB",
+    "horario_brt": "05/12/2026 20:30",
+    "scheduled_at": "2026-12-05T23:30:00Z"
+  }
+]

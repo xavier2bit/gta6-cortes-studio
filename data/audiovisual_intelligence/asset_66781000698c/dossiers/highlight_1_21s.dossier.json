@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #1: E ESTRIME DO AQUI O DEVER, É UMA FORA DE...",
+  "2_categoria": "Police Chases",
+  "3_timestamp_inicial_final": "21.53s até 47.40s",
+  "4_duracao_sugerida": "25.9 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Police Chases) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] 'E ESTRIME DO AQUI O DEVER, É UMA FORA DE...' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=32.0s — Ruptura de energia e acontecimento principal da cena.",
+  "8_desfecho": "Resolução em t=47.4s após clímax de energia em t=32.0s. Conclusão com fala de reação: \"Vou ter que baixar o jogo.\".",
+  "9_falas_relevantes": "\"Quando ele abriu a porta do carro, a travessou a NPC.\" (19.61s) | \"E estrime do aqui o dever, é uma fora de uma NPC velha.\" (21.93s) | \"Asveia! Dá pra você passar até só vozou um bado ser.\" (25.39s) | \"E estrime!\" (27.43s) | \"Mano, eu espandei a velha.\" (30.81s) | \"Simplesmente um evento ali atólico.\" (33.13s) | \"Quanto isso, o Bistecuane esperava o GTA 6 abriu.\" (34.71s) | \"Só que eles esqueceu de um detalhe.\" (37.19s) | \"Comprar o jogo.\" (38.87s) | \"3, 2, 1, 2, 1!\" (39.79s) | \"E no coprejo, o futeio.\" (44.68s) | \"Vou ter que baixar o jogo.\" (46.84s)",
+  "10_eventos_sonoros": "scream_or_shout (40.6s)",
+  "11_eventos_visuais": "mudanca_de_cena (17.03s) | mudanca_de_cena (22.17s) | mudanca_de_cena (23.33s) | mudanca_de_cena (32.9s) | mudanca_de_cena (34.53s) | mudanca_de_cena (38.73s) | mudanca_de_cena (39.9s) | movimentacao_intensa (25.5s) | estrelas_policia_ativas (25.5s) | estrelas_policia_ativas (26.0s) | estrelas_policia_ativas (26.5s) | dano_critico_vida (31.0s) | dano_critico_vida (31.5s) | dano_critico_vida (32.0s) | dano_critico_vida (32.5s) | dano_critico_vida (33.5s)",
+  "12_highlight_score": 77.0,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 67.0/100, Sonora 65.0/100, Surpresa 75.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 68.8/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "14_confianca_da_analise": "ALTA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 21.53s (alinhado a pausa). Ponto ótimo de saída: 47.40s (após o desfecho). Não cortar antes de 32.00s."
+}

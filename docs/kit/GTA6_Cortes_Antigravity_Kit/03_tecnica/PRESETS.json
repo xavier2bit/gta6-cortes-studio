@@ -1,0 +1,15 @@
+{
+  "meta": {"version":"pilot-1", "prepared_on":"2026-11-22", "status":"initial_hypotheses_not_platform_rules", "render_with_existing_assets_first":true},
+  "render": {"width":1080,"height":1920,"aspect_ratio":"9:16","video_codec":"h264","audio_codec":"aac","pixel_format":"yuv420p","fps_policy":"prefer_source_30_or_60","mp4_faststart":true},
+  "safe_zone": {"policy":"conservative_internal_profile_for_universal_review", "x_min":90,"x_max":930,"y_min":270,"y_max":1220,"note":"This is an internal overlay. Meta ad safe zones 14% top 35% bottom 6% sides are not universal organic exact sizes. Verify platform preview."},
+  "copy": {"hook_words_max":8,"caption_lines_max":2,"headline_px":[78,104],"caption_px":[58,80],"outline_px":[5,8],"text_color":"#FFFFFF","accent":"#F6D33E","dark_shadow":true},
+  "motion": {"subtle_zoom":[1.05,1.12],"special_zoom_max":1.25,"punch_ms":[120,240],"return_ms":[180,300],"replay_s":[0.6,2.0],"motion_when_necessary_only":true},
+  "layouts": {
+    "reaction_stack":{"facecam_y":[0,690],"gameplay_y":[690,1920],"divider_px":6,"caption_center_y":1100},
+    "gameplay_full":{"gameplay":"full_canvas_with_intelligent_reframe","facecam_optional":true,"pinned_facecam_rect":[75,490,250,250]},
+    "replay_zoom":{"base":"gameplay_full","replay_optional":true,"only_if_new_info":true},
+    "comparison":{"labels":["GTA V","GTA VI"],"verify_equivalent_events":true}
+  },
+  "ranking": {"fields":["hook_visual","clareza","tensao","payoff","qualidade_av"],"each_min":0,"each_max":5,"test_candidate_threshold":19,"rights_ok_is_hard_gate":true},
+  "approval": {"must_be_human":true,"publish_automatically":false}
+}

@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.22,Default,,0,0,0,,O CIEL
+Dialogue: 0,0:00:00.24,0:00:01.08,Accent,,0,0,0,,FOI APRENDIDO?
+Dialogue: 0,0:00:05.52,0:00:06.06,Default,,0,0,0,,CADÊ O
+Dialogue: 0,0:00:06.08,0:00:06.60,Accent,,0,0,0,,CARRO DELES?
+Dialogue: 0,0:00:09.84,0:00:10.46,Default,,0,0,0,,CARALHO, MAU
+Dialogue: 0,0:00:10.48,0:00:14.66,Accent,,0,0,0,,VACÍLIO! ESTOU
+Dialogue: 0,0:00:14.68,0:00:14.98,Default,,0,0,0,,LÁ BUSCAR.
+Dialogue: 0,0:00:16.18,0:00:16.48,Accent,,0,0,0,,É PORQUE
+Dialogue: 0,0:00:16.50,0:00:16.88,Default,,0,0,0,,CADA UM
+Dialogue: 0,0:00:16.90,0:00:17.18,Accent,,0,0,0,,TEM UMA
+Dialogue: 0,0:00:17.20,0:00:17.76,Default,,0,0,0,,PREFERÊNCIA DE
+Dialogue: 0,0:00:17.78,0:00:18.42,Accent,,0,0,0,,CARRO. PELO
+Dialogue: 0,0:00:18.44,0:00:18.66,Default,,0,0,0,,QUE EU
+Dialogue: 0,0:00:18.68,0:00:19.24,Accent,,0,0,0,,PERCEBI, A
+Dialogue: 0,0:00:19.26,0:00:19.84,Default,,0,0,0,,LUCIA GOSTA
+Dialogue: 0,0:00:19.86,0:00:20.20,Accent,,0,0,0,,DE CARROS
+Dialogue: 0,0:00:20.22,0:00:21.06,Default,,0,0,0,,ESPORTIVOS E
+Dialogue: 0,0:00:21.08,0:00:21.34,Accent,,0,0,0,,O JASON
+Dialogue: 0,0:00:21.36,0:00:21.94,Default,,0,0,0,,GOSTA DE
+Dialogue: 0,0:00:21.96,0:00:23.10,Accent,,0,0,0,,MUSCLE CARS,
+Dialogue: 0,0:00:23.14,0:00:23.86,Default,,0,0,0,,NÉ? TIPO,
+Dialogue: 0,0:00:23.96,0:00:24.06,Accent,,0,0,0,,O CARRO
+Dialogue: 0,0:00:24.08,0:00:24.66,Default,,0,0,0,,DO TORETTO.
+Dialogue: 0,0:00:30.38,0:00:31.04,Accent,,0,0,0,,PAROU PARA
+Dialogue: 0,0:00:31.06,0:00:31.32,Default,,0,0,0,,O HOMEM,
+Dialogue: 0,0:00:31.42,0:00:31.92,Accent,,0,0,0,,NÃO. PAROU
+Dialogue: 0,0:00:31.94,0:00:32.46,Default,,0,0,0,,PARA O
+Dialogue: 0,0:00:32.48,0:00:33.18,Accent,,0,0,0,,HOMEM CARROSO?
+Dialogue: 0,0:00:36.12,0:00:36.94,Default,,0,0,0,,OS ANIMAIS
+Dialogue: 0,0:00:36.96,0:00:37.14,Accent,,0,0,0,,E OS
+Dialogue: 0,0:00:37.16,0:00:37.72,Default,,0,0,0,,LOCAIS QUE
+Dialogue: 0,0:00:37.74,0:00:37.84,Accent,,0,0,0,,EU ESTOU
+Dialogue: 0,0:00:37.86,0:00:38.48,Default,,0,0,0,,TENTANDO FAZER
+Dialogue: 0,0:00:38.50,0:00:39.56,Accent,,0,0,0,,ISSO... VAMOS
+Dialogue: 0,0:00:39.58,0:00:39.86,Default,,0,0,0,,SABER.

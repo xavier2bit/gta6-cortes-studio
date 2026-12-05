@@ -1,0 +1,64 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.26,Default,,0,0,0,,VEM AQUI,
+Dialogue: 0,0:00:00.40,0:00:01.10,Accent,,0,0,0,,PATROA! É
+Dialogue: 0,0:00:01.10,0:00:01.60,Default,,0,0,0,,ISSO! NAQUELE
+Dialogue: 0,0:00:01.60,0:00:02.14,Accent,,0,0,0,,ESPÍRCULO QUE
+Dialogue: 0,0:00:02.14,0:00:02.70,Default,,0,0,0,,VEM, VENHO
+Dialogue: 0,0:00:02.70,0:00:03.18,Accent,,0,0,0,,LUCÍA! VEM,
+Dialogue: 0,0:00:03.24,0:00:05.84,Default,,0,0,0,,VENHO! QUERO,
+Dialogue: 0,0:00:05.90,0:00:06.12,Accent,,0,0,0,,VAI SER
+Dialogue: 0,0:00:06.12,0:00:06.48,Default,,0,0,0,,UM BANQUINHO
+Dialogue: 0,0:00:06.48,0:00:07.40,Accent,,0,0,0,,FLECA, MANO!
+Dialogue: 0,0:00:08.54,0:00:09.02,Default,,0,0,0,,O PRIMEIRO
+Dialogue: 0,0:00:09.02,0:00:09.84,Accent,,0,0,0,,ROUBA AO
+Dialogue: 0,0:00:09.84,0:00:10.88,Default,,0,0,0,,BANCO OFICIAL,
+Dialogue: 0,0:00:11.08,0:00:11.36,Accent,,0,0,0,,NÉ, MANO!
+Dialogue: 0,0:00:11.78,0:00:12.30,Default,,0,0,0,,AGORA VAMOS
+Dialogue: 0,0:00:12.30,0:00:13.38,Accent,,0,0,0,,TENTAR ENCONTRAR,
+Dialogue: 0,0:00:13.64,0:00:14.38,Default,,0,0,0,,GENTE, UMA
+Dialogue: 0,0:00:14.38,0:00:15.24,Accent,,0,0,0,,LOJA DE
+Dialogue: 0,0:00:15.24,0:00:16.84,Default,,0,0,0,,UM MERCADO
+Dialogue: 0,0:00:16.84,0:00:18.04,Accent,,0,0,0,,PRA GENTE
+Dialogue: 0,0:00:18.04,0:00:18.46,Default,,0,0,0,,MELHORAR A
+Dialogue: 0,0:00:18.46,0:00:19.04,Accent,,0,0,0,,NOSSA VIDA
+Dialogue: 0,0:00:19.04,0:00:19.78,Default,,0,0,0,,TÃO BEM!
+Dialogue: 0,0:00:20.26,0:00:20.88,Accent,,0,0,0,,Ó, ANTES,
+Dialogue: 0,0:00:21.00,0:00:21.30,Default,,0,0,0,,GALERA DA
+Dialogue: 0,0:00:21.30,0:00:21.76,Accent,,0,0,0,,GENTE PEGAR
+Dialogue: 0,0:00:21.76,0:00:22.34,Default,,0,0,0,,O BANQUINHO,
+Dialogue: 0,0:00:23.10,0:00:24.34,Accent,,0,0,0,,VAMOS AQUI
+Dialogue: 0,0:00:24.34,0:00:24.62,Default,,0,0,0,,Ó, COMO
+Dialogue: 0,0:00:24.62,0:00:24.70,Accent,,0,0,0,,É UM
+Dialogue: 0,0:00:24.70,0:00:25.32,Default,,0,0,0,,CROÇÃ, A
+Dialogue: 0,0:00:25.32,0:00:25.82,Accent,,0,0,0,,LUCÍA JÁ
+Dialogue: 0,0:00:25.82,0:00:26.32,Default,,0,0,0,,SENTOU ALI
+Dialogue: 0,0:00:26.32,0:00:26.70,Accent,,0,0,0,,PRA LER,
+Dialogue: 0,0:00:26.70,0:00:27.90,Default,,0,0,0,,Ó! ANDA,
+Dialogue: 0,0:00:28.04,0:00:28.58,Accent,,0,0,0,,LUCÍA, QUE
+Dialogue: 0,0:00:28.58,0:00:29.14,Default,,0,0,0,,LEIA, AGORA
+Dialogue: 0,0:00:29.14,0:00:29.42,Accent,,0,0,0,,NA HORA
+Dialogue: 0,0:00:29.42,0:00:29.76,Default,,0,0,0,,DE LER,
+Dialogue: 0,0:00:29.90,0:00:31.00,Accent,,0,0,0,,NÃO! DEVARAM
+Dialogue: 0,0:00:31.00,0:00:31.30,Default,,0,0,0,,QUE O
+Dialogue: 0,0:00:31.30,0:00:32.04,Accent,,0,0,0,,CROÇAZINHO AQUI
+Dialogue: 0,0:00:32.04,0:00:33.82,Default,,0,0,0,,Ó, NOS
+Dialogue: 0,0:00:33.82,0:00:35.26,Accent,,0,0,0,,PIQUE, BELEZA!
+Dialogue: 0,0:00:36.62,0:00:37.18,Default,,0,0,0,,AGORA A
+Dialogue: 0,0:00:37.18,0:00:37.40,Accent,,0,0,0,,GENTE PEGA
+Dialogue: 0,0:00:37.40,0:00:37.72,Default,,0,0,0,,AQUI A
+Dialogue: 0,0:00:37.72,0:00:38.04,Accent,,0,0,0,,ARMA, QUE
+Dialogue: 0,0:00:38.04,0:00:38.18,Default,,0,0,0,,TÁ NO
+Dialogue: 0,0:00:38.18,0:00:38.56,Accent,,0,0,0,,PORTA DA
+Dialogue: 0,0:00:38.56,0:00:38.80,Default,,0,0,0,,MALA!

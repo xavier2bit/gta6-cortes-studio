@@ -1,0 +1,23 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.08,0:00:06.13,TikTokYellow,,0,0,0,,VOCÊ DEVE TÁ PREPARANDO CONTEÚDO!
+Dialogue: 0,0:00:06.66,0:00:09.48,TikTokWhite,,0,0,0,,PRIMEIRA COISA: TEM QUE CURTIR O JOGO!
+Dialogue: 0,0:00:10.06,0:00:12.63,TikTokYellow,,0,0,0,,INICIALMENTE É JOGAR A HISTÓRIA
+Dialogue: 0,0:00:13.27,0:00:16.76,TikTokWhite,,0,0,0,,ENTENDER TUDO E SE APROFUNDAR
+Dialogue: 0,0:00:17.21,0:00:19.94,TikTokYellow,,0,0,0,,ZERAR E EXPLORAR O MAPA EM PARALELO
+Dialogue: 0,0:00:20.55,0:00:23.44,TikTokWhite,,0,0,0,,NÃO VOU QUERER SÓ IR NA MISSÃO
+Dialogue: 0,0:00:23.73,0:00:26.92,TikTokYellow,,0,0,0,,VOU FAZER LIVES E CURIOSIDADES!
+Dialogue: 0,0:00:27.23,0:00:30.62,TikTokWhite,,0,0,0,,MISTÉRIOS E TEORIAS DO GTA 6!
+Dialogue: 0,0:00:32.56,0:00:34.98,TikTokYellow,,0,0,0,,E NÃO VOU PARAR COM O GTA RP!
+Dialogue: 0,0:00:35.32,0:00:38.96,TikTokWhite,,0,0,0,,A GENTE VAI VIR COM TUDO!

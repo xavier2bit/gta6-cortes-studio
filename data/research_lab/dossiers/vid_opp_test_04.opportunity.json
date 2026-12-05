@@ -1,0 +1,144 @@
+{
+  "id": "vid_opp_test_04",
+  "url": "https://www.youtube.com/shorts/vid_opp_test_04",
+  "titulo_original": "A POLICIA ME FECHOU NA PONTE DE VICE CITY #Shorts",
+  "canal": "LOUD Coringa",
+  "nivel_profundidade_dados": "APENAS TÍTULO E DESCRIÇÃO (METADADOS PÚBLICOS)",
+  "declaracao_epistemologica": "Esta ficha é estritamente preliminar baseada em metadados públicos da API. O modelo NÃO assistiu ao vídeo. Fatos visuais e sonoros exigem decodificação de frames.",
+  "ponto_1_o_que_acontece": "[STATUS: INFERIDA] Registro baseado estritamente no texto do título ('A POLICIA ME FECHOU NA PONTE DE VICE CITY #Shorts') e descrição pública. AVISO: O stream de vídeo NÃO foi baixado nem assistido frame a frame. Nenhuma ação de tela ou reação foi observada diretamente.",
+  "ponto_2_categoria": {
+    "categoria_atribuida": "Police Chases",
+    "confianca": 0.85,
+    "tipo_de_conteudo": "Tipo não identificado",
+    "confianca_tipo": 0.7,
+    "motivo_tipo": "Tipificação baseada em regras léxicas.",
+    "alerta_editorial": null,
+    "palavras_chave_detectadas": [
+      "policia",
+      "fuga"
+    ]
+  },
+  "ponto_3_metricas_disponiveis": {
+    "reais_confirmadas": {
+      "visualizacoes": 1200000,
+      "curtidas": 110000,
+      "comentarios": 4500,
+      "duracao_segundos": 32.0,
+      "inscritos_canal": 500000,
+      "data_publicacao": "20261118",
+      "timestamp_utc": 1794976800,
+      "idade_dias": 5.9,
+      "dentro_periodo_30d": true,
+      "orientation_status": "desconhecido",
+      "is_vertical": null,
+      "youtube_short_signal": false,
+      "youtube_short_status": "desconhecido",
+      "largura_pixel": null,
+      "altura_pixel": null,
+      "aspect_ratio": null
+    },
+    "estimadas_calculadas": {
+      "score_oportunidade": 87.2,
+      "score_popularidade": 97.4,
+      "score_desempenho_relativo": 87.2,
+      "classificacao_desempenho": "Alto desempenho observado",
+      "regra_determinante_classificacao": "Score de oportunidade 87.2 (>= 68.0) e volume de 1,200,000 views (>= 15.000).",
+      "score_components_breakdown": {
+        "recencia": {
+          "nome": "Recência Temporal",
+          "pontuacao_base": 85.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 21.25,
+          "informacao_ausente": false,
+          "motivo": "Publicado há 5.9 dias (140h decorridas)."
+        },
+        "superacao_canal": {
+          "nome": "Superação da Base de Inscritos",
+          "pontuacao_base": 100.0,
+          "peso": 0.25,
+          "contribuicao_ponderada": 25.0,
+          "informacao_ausente": false,
+          "motivo": "Razão views/inscritos confirmada em 2.40x (1,200,000 views / 500,000 inscritos)."
+        },
+        "velocidade": {
+          "nome": "Velocidade de Crescimento Observada",
+          "pontuacao_base": 55.0,
+          "peso": 0.2,
+          "contribuicao_ponderada": 11.0,
+          "informacao_ausente": true,
+          "motivo": "Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (8545.8 v/h) com teto conservador de 55.0 pts."
+        },
+        "relevancia": {
+          "nome": "Relevância Semântica GTA VI",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "Relevância temática para GTA VI confirmada (100 pts)."
+        },
+        "qualidade_dados": {
+          "nome": "Qualidade e Confiabilidade dos Dados",
+          "pontuacao_base": 100.0,
+          "peso": 0.15,
+          "contribuicao_ponderada": 15.0,
+          "informacao_ausente": false,
+          "motivo": "5/5 campos essenciais confirmados (100% preenchimento)."
+        }
+      },
+      "pesos_oportunidade": "25% Recência + 25% Superação Canal + 20% Velocidade + 15% Relevância + 15% Qualidade",
+      "pesos_popularidade": "70% Volume Views + 30% Taxa Engajamento",
+      "taxa_engajamento_observavel": 0.0954,
+      "razao_views_por_inscrito": 2.4,
+      "media_historica_views_hora": 8545.83,
+      "velocidade_crescimento_real_vph": "NÃO DISPONÍVEL (requer 2+ snapshots)",
+      "qualidade_dados_pct": 100.0
+    },
+    "dados_ausentes_na_fonte": [
+      "dimensoes_pixel"
+    ]
+  },
+  "ponto_4_desempenho_relativo": {
+    "diagnostico_canal": "[STATUS: VERIFICADO] Desempenho proporcional à base habitual do canal (2.40x inscritos).",
+    "regra_determinante": "[STATUS: VERIFICADO] Score de oportunidade 87.2 (>= 68.0) e volume de 1,200,000 views (>= 15.000).",
+    "opportunity_score_audit": [
+      "[STATUS: VERIFICADO] Recência Temporal: Base 85.0/100 x Peso 0.25 = +21.25 pts (Publicado há 5.9 dias (140h decorridas).)",
+      "[STATUS: VERIFICADO] Superação da Base de Inscritos: Base 100.0/100 x Peso 0.25 = +25.0 pts (Razão views/inscritos confirmada em 2.40x (1,200,000 views / 500,000 inscritos).)",
+      "[STATUS: NÃO DISPONÍVEL] Velocidade de Crescimento Observada: Base 55.0/100 x Peso 0.2 = +11.0 pts (Velocidade cronológica não confirmada por snapshots (coleta única). Baseada na média histórica (8545.8 v/h) com teto conservador de 55.0 pts.)",
+      "[STATUS: VERIFICADO] Relevância Semântica GTA VI: Base 100.0/100 x Peso 0.15 = +15.0 pts (Relevância temática para GTA VI confirmada (100 pts).)",
+      "[STATUS: VERIFICADO] Qualidade e Confiabilidade dos Dados: Base 100.0/100 x Peso 0.15 = +15.0 pts (5/5 campos essenciais confirmados (100% preenchimento).)"
+    ]
+  },
+  "ponto_5_elementos_curiosidade": [
+    "[STATUS: INFERIDA] Gatilhos léxicos identificados no título: policia, fuga",
+    "[STATUS: INFERIDA] Promessa textual de clímax ou novidade no nicho de gameplay",
+    "[STATUS: VERIFICADA] Duração de 32s compatível com formato curto (Shorts/Reels/TikTok)"
+  ],
+  "ponto_6_potencial_corte_vertical": {
+    "classificacao_desempenho": "Alto desempenho observado",
+    "regra_determinante": "Score de oportunidade 87.2 (>= 68.0) e volume de 1,200,000 views (>= 15.000).",
+    "score_oportunidade": 87.2,
+    "score_popularidade": 97.4,
+    "orientation_status": "desconhecido",
+    "is_vertical": null,
+    "youtube_short_signal": false,
+    "youtube_short_status": "desconhecido",
+    "duration_seconds": 32.0,
+    "dimensoes_pixel": "NÃO DISPONÍVEL (extração flat)",
+    "layout_sugerido": {
+      "tipo_layout": "GAMEPLAY_DOMINANTE_9_16",
+      "proporcao": "9:16 (1080x1920)",
+      "estrutura": "Gameplay 100% vertical com blur estético nas barras laterais ou crop centralizado no ponto focal da ação.",
+      "justificativa": "Sem webcam identificada: foco total no visual e no impacto do gameplay de GTA VI sem obstrução."
+    },
+    "gancho_visual_frame_zero": "[STATUS: NÃO DISPONÍVEL] Gancho visual no frame zero requer download e decodificação dos frames reais.",
+    "desfecho_climax": "[STATUS: NÃO DISPONÍVEL] Desfecho exato e clímax da cena não verificáveis sem inspeção direta do vídeo."
+  },
+  "ponto_7_informacoes_a_verificar": [
+    "Download do stream e inspeção visual do frame zero para determinar gancho real",
+    "Checagem visual para confirmar ausência de marcas d'água de terceiros invasivas",
+    "Verificação de procedência e licença: assegurar que o conteúdo pode ser adaptado editorialmente",
+    "Avaliação da trilha de áudio (substituição obrigatória de músicas com copyright por SFX procedural)",
+    "Confirmação de que o clímax anunciado no título ocorre de fato no vídeo"
+  ],
+  "gerado_em_utc": "2026-11-24T01:05:09.930553+00:00"
+}

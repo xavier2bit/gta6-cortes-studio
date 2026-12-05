@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #4: THE POLICE CAN'T POLICE, JUST GIVE ME AN...",
+  "2_categoria": "Police Chases",
+  "3_timestamp_inicial_final": "1550.36s até 1576.84s",
+  "4_duracao_sugerida": "26.5 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Police Chases) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] 'THE POLICE CAN'T POLICE, JUST GIVE ME AN...' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=1558.0s — Ruptura de energia e acontecimento principal da cena.",
+  "8_desfecho": "Resolução em t=1576.8s após clímax de energia em t=1558.0s. Conclusão com fala de reação: \"And it's got it, it's got it\".",
+  "9_falas_relevantes": "\"The police can't police, just give me an alarm\" (1550.76s) | \"No, no, we can't be nice, be nice, damn\" (1552.72s) | \"Police take it back home, I say my gear\" (1555.9s) | \"Is he doing it?\" (1566.88s) | \"And it's got it, it's got it\" (1571.52s)",
+  "10_eventos_sonoros": "[STATUS: VERIFICADO] Trilha sonora contínua sem picos isolados.",
+  "11_eventos_visuais": "mudanca_de_cena (1541.5s) | mudanca_de_cena (1553.75s) | mudanca_de_cena (1554.75s) | mudanca_de_cena (1556.0s) | mudanca_de_cena (1566.75s) | mudanca_de_cena (1568.0s) | mudanca_de_cena (1575.0s) | mudanca_de_cena (1576.0s) | movimentacao_intensa (1558.0s) | estrelas_policia_ativas (1549.0s) | estrelas_policia_ativas (1549.5s) | estrelas_policia_ativas (1552.0s) | tela_morte_wasted (1554.5s) | tela_morte_wasted (1555.0s) | dano_critico_vida (1555.5s) | estrelas_policia_ativas (1555.5s) | tela_morte_wasted (1555.5s) | tela_morte_wasted (1556.0s) | tela_morte_wasted (1556.5s) | tela_morte_wasted (1557.0s) | tela_morte_wasted (1557.5s) | estrelas_policia_ativas (1558.0s) | tela_morte_wasted (1558.0s) | tela_morte_wasted (1558.5s) | estrelas_policia_ativas (1559.0s) | estrelas_policia_ativas (1560.0s) | tela_morte_wasted (1560.0s) | estrelas_policia_ativas (1560.5s)",
+  "12_highlight_score": 74.3,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 67.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 66.4/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "14_confianca_da_analise": "MODERADA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 1550.36s (alinhado a pausa). Ponto ótimo de saída: 1576.84s (após o desfecho). Não cortar antes de 1558.00s."
+}

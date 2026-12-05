@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #2: 'MAGICAL PLACE, FANCY CHOCOLATE.'",
+  "2_categoria": "Police Chases",
+  "3_timestamp_inicial_final": "460.00s até 480.86s",
+  "4_duracao_sugerida": "20.9 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Police Chases) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] ''MAGICAL PLACE, FANCY CHOCOLATE.'' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=466.0s — Ruptura de energia e acontecimento principal da cena.",
+  "8_desfecho": "Resolução em t=480.9s após clímax de energia em t=466.0s. Conclusão com fala de reação: \"Hey, need a hand.\".",
+  "9_falas_relevantes": "\"Magical place, fancy chocolate.\" (463.44s) | \"I've got a chocolate in this guy.\" (467.12s) | \"Whatever happened, we'll need you right behind him.\" (468.92s) | \"Yeah.\" (471.22s) | \"You're gonna have fun taking this guy's prints.\" (471.66s) | \"All right, leave me the fuck alone.\" (473.9s) | \"You're magic.\" (475.1s) | \"A good deed in GTA Cics can have unexpected consequences.\" (475.84s) | \"Hey, need a hand.\" (479.34s)",
+  "10_eventos_sonoros": "[STATUS: VERIFICADO] Trilha sonora contínua sem picos isolados.",
+  "11_eventos_visuais": "mudanca_de_cena (432.6s) | mudanca_de_cena (462.93s) | mudanca_de_cena (476.0s) | movimentacao_intensa (458.5s) | movimentacao_intensa (460.5s) | movimentacao_intensa (462.5s) | estrelas_policia_ativas (462.5s) | estrelas_policia_ativas (463.0s) | estrelas_policia_ativas (463.5s) | estrelas_policia_ativas (464.0s) | estrelas_policia_ativas (464.5s) | estrelas_policia_ativas (465.0s) | estrelas_policia_ativas (465.5s) | estrelas_policia_ativas (466.0s) | estrelas_policia_ativas (466.5s) | estrelas_policia_ativas (467.0s) | estrelas_policia_ativas (467.5s) | estrelas_policia_ativas (468.0s) | estrelas_policia_ativas (471.0s)",
+  "12_highlight_score": 74.7,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 100.0/100, Sonora 40.0/100, Surpresa 50.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 67.0/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "14_confianca_da_analise": "MODERADA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 460.00s (alinhado a pausa). Ponto ótimo de saída: 480.86s (após o desfecho). Não cortar antes de 466.00s."
+}

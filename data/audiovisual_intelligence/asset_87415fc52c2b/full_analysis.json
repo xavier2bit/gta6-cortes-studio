@@ -1,0 +1,428 @@
+{
+  "asset_id": "asset_87415fc52c2b",
+  "tempo_processamento_segundos": 11.47,
+  "metadados_tecnicos": {
+    "asset_id": "asset_87415fc52c2b",
+    "arquivo_origem": "F:\\GTA 6 CORTES\\50_CORTES_AMANHA\\RAW\\02_coringa_tiro_policia_moto_raw.mp4",
+    "nome_arquivo": "02_coringa_tiro_policia_moto_raw.mp4",
+    "tamanho_bytes": 12300265,
+    "tamanho_mb": 11.73,
+    "duracao_segundos": 18.0,
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 60.0,
+    "proporcao_aspecto": 1.778,
+    "is_vertical": false,
+    "orientacao_status": "FORMATO_HORIZONTAL_CONFIRMADO",
+    "codec_video": "h264",
+    "codec_audio": "aac",
+    "canais_audio": 2,
+    "sample_rate_audio": 48000,
+    "taxa_bits_total": 5466784,
+    "integridade_verificada": true,
+    "ingestado_em_utc": "2026-11-22T23:54:57.957648+00:00"
+  },
+  "resumo_eventos": {
+    "total_eventos_visuais": 8,
+    "total_cortes_plano": 1,
+    "total_eventos_sonoros": 0,
+    "total_falas_transcritas": 8,
+    "total_highlights_selecionados": 1
+  },
+  "highlights": [
+    {
+      "id": "highlight_1_2s",
+      "rank": 1,
+      "categoria": "Insane Gameplay",
+      "start": 2.0,
+      "end": 17.98,
+      "duration": 15.98,
+      "climax_time": 8,
+      "highlight_score": 71.1,
+      "sub_scores": {
+        "intensidade_visual": 89.0,
+        "intensidade_sonora": 40.0,
+        "surpresa": 50.0,
+        "clareza_narrativa": 90.0,
+        "potencial_reacao": 100.0,
+        "potencial_entretenimento": 62.6,
+        "facilidade_compreensao_sem_contexto": 80.0
+      },
+      "confianca": "MODERADA",
+      "hook_title": "'DAGA A MORTO!'",
+      "dossie_editorial": {
+        "1_nome_do_momento": "Highlight #1: 'DAGA A MORTO!'",
+        "2_categoria": "Insane Gameplay",
+        "3_timestamp_inicial_final": "2.00s até 17.98s",
+        "4_duracao_sugerida": "16.0 segundos",
+        "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Insane Gameplay) com transição clara entre preparação, choque e consequência.",
+        "6_gancho_recomendado": "[STATUS: INFERIDO] ''DAGA A MORTO!'' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+        "7_climax": "[STATUS: VERIFICADO] Clímax em t=8.0s — Pico de energia com ruptura do acontecimento.",
+        "8_desfecho": "[STATUS: VERIFICADO] Resolução em t=18.0s. Conclusão da manobra, estabilização do áudio ou comentário de alívio/reação.",
+        "9_falas_relevantes": "\"Daga a morto!\" (2.0s) | \"Daga a morto, porque só, porque é bramato!\" (4.02s) | \"A polícia!\" (8.08s) | \"Vamo!\" (9.42s) | \"Tô, a polícia!\" (10.0s) | \"Vou pegar essa pistola, gente.\" (12.66s) | \"Peguei!\" (14.76s) | \"Cê é louco, mandou estranho, já!\" (16.6s)",
+        "10_eventos_sonoros": "[STATUS: VERIFICADO] Trilha sonora contínua sem picos isolados.",
+        "11_eventos_visuais": "mudanca_de_cena (0.0s) | movimentacao_intensa (6.5s) | movimentacao_intensa (8.0s) | dano_critico_vida (6.5s) | dano_critico_vida (7.0s) | dano_critico_vida (7.5s) | dano_critico_vida (8.5s) | dano_critico_vida (10.0s)",
+        "12_highlight_score": 71.1,
+        "13_justificativa_da_pontuacao": "Intensidade Visual 89.0/100, Sonora 40.0/100, Surpresa 50.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 62.6/100, Sem Contexto 80.0/100. Motivo: Movimentação rápida e manobras mecânicas contínuas na cena.",
+        "14_confianca_da_analise": "MODERADA",
+        "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+        "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+        "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+        "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 2.00s (alinhado a pausa). Ponto ótimo de saída: 17.98s (após o desfecho). Não cortar antes de 8.00s."
+      },
+      "production_brief": {
+        "brief_id": "brief_asset_87415fc52c2b_1",
+        "asset_id": "asset_87415fc52c2b",
+        "origem_autorizada": "F:\\GTA 6 CORTES\\50_CORTES_AMANHA\\RAW\\02_coringa_tiro_policia_moto_raw.mp4",
+        "in_point": 2.0,
+        "out_point": 17.98,
+        "duration": 15.98,
+        "climax_point": 8,
+        "category": "Insane Gameplay",
+        "highlight_score": 71.1,
+        "hook_title": "'DAGA A MORTO!'",
+        "justificativa": "Intensidade Visual 89.0/100, Sonora 40.0/100, Surpresa 50.0/100, Clareza 90.0/100, Reação 100.0/100, Entretenimento 62.6/100, Sem Contexto 80.0/100. Motivo: Movimentação rápida e manobras mecânicas contínuas na cena.",
+        "orientacao_edicao": {
+          "layout": "SPLIT_OR_PIP_9_16",
+          "safe_zone_bottom_px": 380,
+          "target_lufs": -16.0,
+          "unsharp_filter": "3:3:0.5"
+        },
+        "elementos_audio_preservar": [
+          "Voz do streamer limpa de ruídos",
+          "Efeito sonoro do impacto / explosão",
+          "Reação vocal espontânea"
+        ],
+        "faixas_duracao": {
+          "15_20s": "2.0s a 18.0s (Corte dinâmico ultrarrápido para Reels)",
+          "20_30s": "2.0s a 18.0s (Recomendado GG NO CHAT — Retenção Ouro)",
+          "30_45s": "2.0s a 18.0s (Narrativa estendida com contexto completo)",
+          "45_60s": "2.0s a 18.0s (Apenas se houver diálogo crucial)"
+        }
+      }
+    }
+  ],
+  "eventos_visuais": [
+    {
+      "timestamp_inicio": 0.0,
+      "timestamp_fim": 17.98,
+      "tipo_evento": "mudanca_de_cena",
+      "descricao": "Corte de câmera ou transição de plano (Duração: 17.98s)",
+      "evidencia_observada": "Variação abrupta de histograma/conteúdo visual entre planos aos 0.0s.",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 6.5,
+      "timestamp_fim": 7.5,
+      "tipo_evento": "movimentacao_intensa",
+      "descricao": "Movimentação visual de alta velocidade na cena (perseguição, manobra ou ação rápida)",
+      "evidencia_observada": "Fluxo óptico/diferença de frames atingiu pico de 51.5 (média da cena: 30.1).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 8.0,
+      "timestamp_fim": 9.0,
+      "tipo_evento": "movimentacao_intensa",
+      "descricao": "Movimentação visual de alta velocidade na cena (perseguição, manobra ou ação rápida)",
+      "evidencia_observada": "Fluxo óptico/diferença de frames atingiu pico de 49.8 (média da cena: 30.1).",
+      "confianca": 0.88
+    },
+    {
+      "timestamp_inicio": 6.5,
+      "timestamp_fim": 7.3,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    },
+    {
+      "timestamp_inicio": 7.0,
+      "timestamp_fim": 7.8,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    },
+    {
+      "timestamp_inicio": 7.5,
+      "timestamp_fim": 8.3,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    },
+    {
+      "timestamp_inicio": 8.5,
+      "timestamp_fim": 9.3,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    },
+    {
+      "timestamp_inicio": 10.0,
+      "timestamp_fim": 10.8,
+      "tipo_evento": "dano_critico_vida",
+      "descricao": "Flash de dano crítico na barra de vida/armadura do jogador",
+      "evidencia_observada": "Pulso avermelhado na ROI inferior esquerda (mini-mapa).",
+      "confianca": 0.78
+    }
+  ],
+  "eventos_sonoros": [],
+  "falas_transcritas": [
+    {
+      "timestamp_inicio": 2.0,
+      "timestamp_fim": 3.38,
+      "texto": "Daga a morto!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Daga",
+          "start": 2.0,
+          "end": 2.64,
+          "probability": 0.25
+        },
+        {
+          "word": "a",
+          "start": 2.64,
+          "end": 3.02,
+          "probability": 0.59
+        },
+        {
+          "word": "morto!",
+          "start": 3.02,
+          "end": 3.38,
+          "probability": 0.52
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 4.02,
+      "timestamp_fim": 5.58,
+      "texto": "Daga a morto, porque só, porque é bramato!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Daga",
+          "start": 4.02,
+          "end": 4.22,
+          "probability": 0.92
+        },
+        {
+          "word": "a",
+          "start": 4.22,
+          "end": 4.28,
+          "probability": 0.96
+        },
+        {
+          "word": "morto,",
+          "start": 4.28,
+          "end": 4.52,
+          "probability": 1.0
+        },
+        {
+          "word": "porque",
+          "start": 4.6,
+          "end": 4.68,
+          "probability": 0.37
+        },
+        {
+          "word": "só,",
+          "start": 4.68,
+          "end": 4.86,
+          "probability": 0.22
+        },
+        {
+          "word": "porque",
+          "start": 4.92,
+          "end": 5.02,
+          "probability": 0.24
+        },
+        {
+          "word": "é",
+          "start": 5.02,
+          "end": 5.1,
+          "probability": 0.44
+        },
+        {
+          "word": "bramato!",
+          "start": 5.1,
+          "end": 5.58,
+          "probability": 0.46
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 8.08,
+      "timestamp_fim": 8.5,
+      "texto": "A polícia!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "A",
+          "start": 8.08,
+          "end": 8.22,
+          "probability": 0.28
+        },
+        {
+          "word": "polícia!",
+          "start": 8.22,
+          "end": 8.5,
+          "probability": 0.75
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 9.42,
+      "timestamp_fim": 9.6,
+      "texto": "Vamo!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Vamo!",
+          "start": 9.42,
+          "end": 9.6,
+          "probability": 0.45
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 10.0,
+      "timestamp_fim": 10.58,
+      "texto": "Tô, a polícia!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Tô,",
+          "start": 10.0,
+          "end": 10.18,
+          "probability": 0.38
+        },
+        {
+          "word": "a",
+          "start": 10.32,
+          "end": 10.32,
+          "probability": 0.43
+        },
+        {
+          "word": "polícia!",
+          "start": 10.32,
+          "end": 10.58,
+          "probability": 0.99
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 12.66,
+      "timestamp_fim": 13.94,
+      "texto": "Vou pegar essa pistola, gente.",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Vou",
+          "start": 12.66,
+          "end": 12.94,
+          "probability": 0.19
+        },
+        {
+          "word": "pegar",
+          "start": 12.94,
+          "end": 13.1,
+          "probability": 0.99
+        },
+        {
+          "word": "essa",
+          "start": 13.1,
+          "end": 13.22,
+          "probability": 0.88
+        },
+        {
+          "word": "pistola,",
+          "start": 13.22,
+          "end": 13.52,
+          "probability": 0.79
+        },
+        {
+          "word": "gente.",
+          "start": 13.94,
+          "end": 13.94,
+          "probability": 0.94
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 14.76,
+      "timestamp_fim": 15.16,
+      "texto": "Peguei!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Peguei!",
+          "start": 14.76,
+          "end": 15.16,
+          "probability": 0.68
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    },
+    {
+      "timestamp_inicio": 16.6,
+      "timestamp_fim": 17.98,
+      "texto": "Cê é louco, mandou estranho, já!",
+      "buzz_score": 0.0,
+      "palavras": [
+        {
+          "word": "Cê",
+          "start": 16.6,
+          "end": 17.0,
+          "probability": 0.46
+        },
+        {
+          "word": "é",
+          "start": 17.0,
+          "end": 17.08,
+          "probability": 0.53
+        },
+        {
+          "word": "louco,",
+          "start": 17.08,
+          "end": 17.2,
+          "probability": 0.56
+        },
+        {
+          "word": "mandou",
+          "start": 17.22,
+          "end": 17.48,
+          "probability": 0.44
+        },
+        {
+          "word": "estranho,",
+          "start": 17.48,
+          "end": 17.86,
+          "probability": 0.33
+        },
+        {
+          "word": "já!",
+          "start": 17.98,
+          "end": 17.98,
+          "probability": 0.34
+        }
+      ],
+      "idioma_detectado": "pt",
+      "confianca": 0.85
+    }
+  ]
+}

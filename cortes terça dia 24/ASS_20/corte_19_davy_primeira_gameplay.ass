@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.72,TikTokYellow,,0,0,0,,CARA, ESPÉRITO AÍ
+Dialogue: 0,0:00:00.76,0:00:01.02,TikTokWhite,,0,0,0,,PRA VER O
+Dialogue: 0,0:00:01.06,0:00:02.46,TikTokYellow,,0,0,0,,TAMANHO O MOTO
+Dialogue: 0,0:00:02.50,0:00:03.04,TikTokWhite,,0,0,0,,É MAIS POSSÍVEL,
+Dialogue: 0,0:00:03.08,0:00:03.76,TikTokYellow,,0,0,0,,BELEZA?
+Dialogue: 0,0:00:04.76,0:00:05.30,TikTokWhite,,0,0,0,,LEGENDA?
+Dialogue: 0,0:00:05.57,0:00:05.88,TikTokYellow,,0,0,0,,NÃO.
+Dialogue: 0,0:00:06.23,0:00:06.54,TikTokWhite,,0,0,0,,E QUE É
+Dialogue: 0,0:00:06.58,0:00:07.46,TikTokYellow,,0,0,0,,NO MED... LEGENDA
+Dialogue: 0,0:00:07.50,0:00:08.09,TikTokWhite,,0,0,0,,GRANDE TAMBÉM PRA
+Dialogue: 0,0:00:08.13,0:00:09.03,TikTokYellow,,0,0,0,,GALERA PODER LER
+Dialogue: 0,0:00:09.07,0:00:09.81,TikTokWhite,,0,0,0,,AÍ E PODER
+Dialogue: 0,0:00:09.84,0:00:11.16,TikTokYellow,,0,0,0,,ENXERGAR MUITO BEM,
+Dialogue: 0,0:00:11.26,0:00:11.68,TikTokWhite,,0,0,0,,TÁ BOM?
+Dialogue: 0,0:00:19.10,0:00:20.05,TikTokYellow,,0,0,0,,RUDE -ME, É
+Dialogue: 0,0:00:20.08,0:00:21.58,TikTokWhite,,0,0,0,,O RUBE DELES.
+Dialogue: 0,0:00:21.85,0:00:22.51,TikTokYellow,,0,0,0,,NÃO, RIU, MEU
+Dialogue: 0,0:00:22.55,0:00:23.10,TikTokWhite,,0,0,0,,NÃO. COULD I
+Dialogue: 0,0:00:23.14,0:00:23.73,TikTokYellow,,0,0,0,,HAVE ANOTHER ICE
+Dialogue: 0,0:00:23.76,0:00:24.73,TikTokWhite,,0,0,0,,WATER, PLEASE? ANOTHER
+Dialogue: 0,0:00:24.76,0:00:25.11,TikTokYellow,,0,0,0,,ONE.
+Dialogue: 0,0:00:25.39,0:00:25.85,TikTokWhite,,0,0,0,,YOU DONT WANNA
+Dialogue: 0,0:00:25.89,0:00:26.57,TikTokYellow,,0,0,0,,LET YOUR CALIENTE
+Dialogue: 0,0:00:26.60,0:00:27.27,TikTokWhite,,0,0,0,,OR SOMETHING?
+Dialogue: 0,0:00:27.98,0:00:28.67,TikTokYellow,,0,0,0,,JUST WATER.
+Dialogue: 0,0:00:41.24,0:00:41.70,TikTokWhite,,0,0,0,,I DONT LIKE
+Dialogue: 0,0:00:41.74,0:00:42.35,TikTokYellow,,0,0,0,,TO DO THIS,
+Dialogue: 0,0:00:42.47,0:00:43.25,TikTokWhite,,0,0,0,,BUT MY BOSS
+Dialogue: 0,0:00:43.29,0:00:44.38,TikTokYellow,,0,0,0,,TOLD ME TO
+Dialogue: 0,0:00:44.42,0:00:44.80,TikTokWhite,,0,0,0,,ASK YOU TO
+Dialogue: 0,0:00:44.84,0:00:45.07,TikTokYellow,,0,0,0,,SETTLE...

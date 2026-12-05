@@ -1,0 +1,8 @@
+# ISSUES.md — REGISTRO DE PROBLEMAS E MITIGAÇÕES
+
+| ID | Descrição do Problema | Causa-Raiz | Impacto | Status | Mitigação / Solução |
+|---|---|---|---|---|---|
+| **ISSUE-001** | Webcam gigante tapando o gameplay de GTA 6 em cortes verticais. | Script legado classificava trecho como `"cheia"` e fazia crop 9:16 centrado no streamer, cortando o jogo nas laterais. | Crítico (P0): O espectador não via o jogo, prejudicando retenção. | **Resolvido** | Implementado template Split Screen V2 (30/70) com smart crop no jogo (`gx=0.078, gw=0.61`) e webcam isolada no topo (`fx=0.67, fw=0.33`). |
+| **ISSUE-002** | Legendas sobrepostas diretamente sobre a ação física dos personagens. | `marginV` de legendas fixado em 460px (centro da tela vertical). | Alto: O texto cobria os socos e a movimentação da Lúcia. | **Resolvido** | Ajustado `marginV = 170` no `lib/renderer.js`, posicionando as legendas na safe zone inferior (Y: 1650-1750). |
+| **ISSUE-003** | Erro `Cannot find module 'opentype.js'` ao rodar renderizador. | Pasta `node_modules` estava sem os pacotes declarados no `package.json`. | Bloqueador de execução. | **Resolvido** | Executado `npm install` limpo, adicionando 69 pacotes sem vulnerabilidades. |
+| **ISSUE-004** | Detector de rosto confunde NPC do jogo com webcam quando o streamer desliga a câmera. | YuNet detectou o rosto do hippie na loja de ácidos como se fosse webcam flutuante. | Médio: Enquadramento distorcido em trechos sem streamer visível. | **Resolvido** | Adicionado suporte a `--modo sem` e fallback condicional no pipeline para forçar gameplay 100% quando o streamer não está em cena. |

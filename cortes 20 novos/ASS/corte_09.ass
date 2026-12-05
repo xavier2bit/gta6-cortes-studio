@@ -1,0 +1,76 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H0000FFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+Style: Accent,Arial Black,74,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.58,Default,,0,0,0,,QUE QUANDO
+Dialogue: 0,0:00:00.58,0:00:02.00,Accent,,0,0,0,,VOCÊ FAZ
+Dialogue: 0,0:00:02.00,0:00:02.58,Default,,0,0,0,,AS TRAPASAS,
+Dialogue: 0,0:00:02.74,0:00:03.52,Accent,,0,0,0,,VOCÊ, MEIO
+Dialogue: 0,0:00:03.52,0:00:03.96,Default,,0,0,0,,QUE CAGAM
+Dialogue: 0,0:00:03.96,0:00:04.14,Accent,,0,0,0,,O SEU
+Dialogue: 0,0:00:04.14,0:00:04.56,Default,,0,0,0,,SAVE COM
+Dialogue: 0,0:00:04.56,0:00:04.82,Accent,,0,0,0,,ESSE TAL.
+Dialogue: 0,0:00:05.00,0:00:05.30,Default,,0,0,0,,ENTÃO, ASSIM,
+Dialogue: 0,0:00:05.54,0:00:05.94,Accent,,0,0,0,,NÃO É
+Dialogue: 0,0:00:05.94,0:00:06.32,Default,,0,0,0,,PRA FICAR
+Dialogue: 0,0:00:06.32,0:00:08.10,Accent,,0,0,0,,FAZENDO, NÉ,
+Dialogue: 0,0:00:08.30,0:00:09.96,Default,,0,0,0,,PRA VOCÊ
+Dialogue: 0,0:00:09.96,0:00:11.22,Accent,,0,0,0,,BRINCAR COM
+Dialogue: 0,0:00:11.22,0:00:11.58,Default,,0,0,0,,ESSE DINHEIRO.
+Dialogue: 0,0:00:12.16,0:00:12.44,Accent,,0,0,0,,E ESSE
+Dialogue: 0,0:00:12.44,0:00:12.92,Default,,0,0,0,,TÁ LIBERADO.
+Dialogue: 0,0:00:13.10,0:00:13.88,Accent,,0,0,0,,AGORA, TODOS
+Dialogue: 0,0:00:13.88,0:00:14.50,Default,,0,0,0,,OS OUTROS,
+Dialogue: 0,0:00:14.52,0:00:14.78,Accent,,0,0,0,,E TEM
+Dialogue: 0,0:00:14.78,0:00:16.30,Default,,0,0,0,,UM MONTE...
+Dialogue: 0,0:00:16.30,0:00:16.46,Accent,,0,0,0,,EU VOU
+Dialogue: 0,0:00:16.46,0:00:16.66,Default,,0,0,0,,PASSAR PRA
+Dialogue: 0,0:00:16.66,0:00:16.88,Accent,,0,0,0,,CADA UM
+Dialogue: 0,0:00:16.88,0:00:17.16,Default,,0,0,0,,DELE, TÁ?
+Dialogue: 0,0:00:17.60,0:00:17.78,Accent,,0,0,0,,E TEM
+Dialogue: 0,0:00:17.78,0:00:18.48,Default,,0,0,0,,UM MONTE
+Dialogue: 0,0:00:18.48,0:00:19.58,Accent,,0,0,0,,DE CHEAT,
+Dialogue: 0,0:00:19.96,0:00:20.42,Default,,0,0,0,,UM MONTE,
+Dialogue: 0,0:00:20.72,0:00:21.74,Accent,,0,0,0,,TEM QUE
+Dialogue: 0,0:00:21.74,0:00:22.18,Default,,0,0,0,,FAZER ALGUMA
+Dialogue: 0,0:00:22.18,0:00:22.86,Accent,,0,0,0,,COISA E
+Dialogue: 0,0:00:22.86,0:00:23.34,Default,,0,0,0,,NÃO É
+Dialogue: 0,0:00:23.34,0:00:24.98,Accent,,0,0,0,,SIMPLES. O
+Dialogue: 0,0:00:24.98,0:00:25.14,Default,,0,0,0,,QUE TEM
+Dialogue: 0,0:00:25.14,0:00:25.44,Accent,,0,0,0,,QUE FAZER?
+Dialogue: 0,0:00:25.70,0:00:25.98,Default,,0,0,0,,OU SEJA,
+Dialogue: 0,0:00:26.28,0:00:26.66,Accent,,0,0,0,,PRA VOCÊ
+Dialogue: 0,0:00:26.66,0:00:27.54,Default,,0,0,0,,LIBERAR TODOS
+Dialogue: 0,0:00:27.54,0:00:28.62,Accent,,0,0,0,,ESSES CHEATS,
+Dialogue: 0,0:00:30.96,0:00:31.60,Default,,0,0,0,,SÃO INFINITAS
+Dialogue: 0,0:00:31.60,0:00:31.94,Accent,,0,0,0,,HORAS QUE
+Dialogue: 0,0:00:31.94,0:00:32.18,Default,,0,0,0,,VOCÊ VAI
+Dialogue: 0,0:00:32.18,0:00:33.20,Accent,,0,0,0,,LEVAR... FAZENDO
+Dialogue: 0,0:00:33.20,0:00:33.40,Default,,0,0,0,,ISSO AQUI,
+Dialogue: 0,0:00:33.50,0:00:34.58,Accent,,0,0,0,,TÁ? PRIMEIRO,
+Dialogue: 0,0:00:34.66,0:00:34.92,Default,,0,0,0,,PORQUE PRA
+Dialogue: 0,0:00:34.92,0:00:35.32,Accent,,0,0,0,,LIBERAR O
+Dialogue: 0,0:00:35.32,0:00:35.86,Default,,0,0,0,,PRIMEIRO CHEAT,
+Dialogue: 0,0:00:36.08,0:00:36.30,Accent,,0,0,0,,PRA LIBERAR
+Dialogue: 0,0:00:36.30,0:00:36.54,Default,,0,0,0,,ESSE AQUI,
+Dialogue: 0,0:00:36.74,0:00:37.06,Accent,,0,0,0,,SE QUISERAR
+Dialogue: 0,0:00:37.06,0:00:37.24,Default,,0,0,0,,O JOGO.
+Dialogue: 0,0:00:37.44,0:00:37.60,Accent,,0,0,0,,AÍ, JÁ
+Dialogue: 0,0:00:37.60,0:00:38.00,Default,,0,0,0,,SÃO SETENTA
+Dialogue: 0,0:00:38.00,0:00:38.24,Accent,,0,0,0,,HORAS E
+Dialogue: 0,0:00:38.24,0:00:38.80,Default,,0,0,0,,TAL. MAS
+Dialogue: 0,0:00:38.80,0:00:39.42,Accent,,0,0,0,,AÍ, ATÉ
+Dialogue: 0,0:00:39.42,0:00:39.78,Default,,0,0,0,,TUDO BEM.
+Dialogue: 0,0:00:40.00,0:00:40.40,Accent,,0,0,0,,AGORA, VAMOS
+Dialogue: 0,0:00:40.40,0:00:40.70,Default,,0,0,0,,VER O
+Dialogue: 0,0:00:40.70,0:00:41.14,Accent,,0,0,0,,QUE PRECISA
+Dialogue: 0,0:00:41.14,0:00:41.68,Default,,0,0,0,,PRA LIBERAR.

@@ -1,0 +1,20 @@
+{
+  "1_nome_do_momento": "Highlight #8: 'FIRST STREAMER I'VE SEEN THAT ISN'T A SH...'",
+  "2_categoria": "Police Chases",
+  "3_timestamp_inicial_final": "139.25s até 161.27s",
+  "4_duracao_sugerida": "22.0 segundos",
+  "5_descricao_do_acontecimento": "Sequência de ação em GTA VI (Police Chases) com transição clara entre preparação, choque e consequência.",
+  "6_gancho_recomendado": "[STATUS: INFERIDO] ''FIRST STREAMER I'VE SEEN THAT ISN'T A SH...'' (Exibir nos primeiros 3.5 segundos sem cobrir o centro da ação).",
+  "7_climax": "[STATUS: VERIFICADO] Clímax em t=146.0s — Ruptura de energia e acontecimento principal da cena.",
+  "8_desfecho": "Resolução em t=161.3s após clímax de energia em t=146.0s. Conclusão com fala de reação: \"I'm literally one of the better drivers on like...\".",
+  "9_falas_relevantes": "\"First streamer I've seen that isn't a sh...\" (154.65s) | \"Driver?\" (156.43s) | \"Thank you, bro.\" (157.41s) | \"I'm literally one of the better drivers on like...\" (158.59s)",
+  "10_eventos_sonoros": "[STATUS: VERIFICADO] Trilha sonora contínua sem picos isolados.",
+  "11_eventos_visuais": "mudanca_de_cena (138.5s) | mudanca_de_cena (142.5s) | mudanca_de_cena (145.0s) | mudanca_de_cena (151.0s) | mudanca_de_cena (161.0s) | movimentacao_intensa (138.5s) | movimentacao_intensa (144.5s) | movimentacao_intensa (151.0s) | movimentacao_intensa (161.0s) | tela_morte_wasted (142.0s) | tela_morte_wasted (142.5s) | tela_morte_wasted (143.0s) | tela_morte_wasted (143.5s) | tela_morte_wasted (144.0s) | estrelas_policia_ativas (144.5s) | estrelas_policia_ativas (145.0s) | estrelas_policia_ativas (145.5s) | estrelas_policia_ativas (146.0s) | estrelas_policia_ativas (146.5s) | estrelas_policia_ativas (147.0s) | estrelas_policia_ativas (147.5s) | estrelas_policia_ativas (148.0s) | estrelas_policia_ativas (148.5s) | estrelas_policia_ativas (149.0s) | estrelas_policia_ativas (149.5s) | estrelas_policia_ativas (150.0s) | estrelas_policia_ativas (151.0s) | estrelas_policia_ativas (151.5s) | estrelas_policia_ativas (152.0s) | estrelas_policia_ativas (152.5s) | estrelas_policia_ativas (153.0s)",
+  "12_highlight_score": 81.5,
+  "13_justificativa_da_pontuacao": "Intensidade Visual 100.0/100, Sonora 40.0/100, Surpresa 92.0/100, Clareza 90.0/100, Reação 92.0/100, Entretenimento 79.6/100, Sem Contexto 90.0/100. Motivo: Presença confirmada de HUD de perseguição policial e sirenes/confronto.",
+  "14_confianca_da_analise": "MÉDIA",
+  "15_sugestao_de_enquadramento_vertical": "Layout Recomendado: PiP Flutuante Neon no Topo se houver facecam, ou Split Screen 9:16 dinâmico com crop centralizado na ação do veículo/jogador. Safe-zone inferior de 380px livre.",
+  "16_sugestao_de_ritmo_de_edicao": "Corte seco no impacto. Áudio normalizado em -16 LUFS sem cortar a gargalhada/reação.",
+  "17_sugestao_de_legenda_ou_texto_na_tela": "Legenda palavra por palavra em amarelo/branco com destaque nos termos de impacto.",
+  "18_observacoes_para_o_editor": "Ponto ótimo de entrada: 139.25s (alinhado a pausa). Ponto ótimo de saída: 161.27s (após o desfecho). Não cortar antes de 146.00s."
+}

@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokYellow,Arial Black,74,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+Style: TikTokWhite,Arial Black,74,&H00FFFFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,2,40,40,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.33,TikTokYellow,,0,0,0,,A MILONETTE INDO
+Dialogue: 0,0:00:01.37,0:00:02.46,TikTokWhite,,0,0,0,,EM DIREÇÃO ÀS
+Dialogue: 0,0:00:02.50,0:00:03.48,TikTokYellow,,0,0,0,,KEYS DO JOGO,
+Dialogue: 0,0:00:03.58,0:00:04.62,TikTokWhite,,0,0,0,,PORQUE TEM A
+Dialogue: 0,0:00:04.66,0:00:05.86,TikTokYellow,,0,0,0,,PLACA ALI FALANDO
+Dialogue: 0,0:00:05.90,0:00:07.04,TikTokWhite,,0,0,0,,BEM -VINDO AS
+Dialogue: 0,0:00:07.08,0:00:08.30,TikTokYellow,,0,0,0,,KEYS, IMAGINO
+Dialogue: 0,0:00:08.33,0:00:09.08,TikTokWhite,,0,0,0,,QUE A GRANDE
+Dialogue: 0,0:00:09.11,0:00:09.66,TikTokYellow,,0,0,0,,MELHORIA DE VOCÊ
+Dialogue: 0,0:00:09.69,0:00:10.30,TikTokWhite,,0,0,0,,JÁ SABE, MAS
+Dialogue: 0,0:00:10.33,0:00:11.06,TikTokYellow,,0,0,0,,AS KEYS SÃO
+Dialogue: 0,0:00:11.09,0:00:11.88,TikTokWhite,,0,0,0,,UMA REGIÃO LÁ
+Dialogue: 0,0:00:11.92,0:00:12.62,TikTokYellow,,0,0,0,,DO GTA 6
+Dialogue: 0,0:00:12.66,0:00:13.28,TikTokWhite,,0,0,0,,QUE VÃO TER
+Dialogue: 0,0:00:13.32,0:00:13.94,TikTokYellow,,0,0,0,,ILHAS QUE FICA
+Dialogue: 0,0:00:13.98,0:00:14.52,TikTokWhite,,0,0,0,,BEM LÁ NA
+Dialogue: 0,0:00:14.56,0:00:15.56,TikTokYellow,,0,0,0,,PARTE AZUL, ENTÃO
+Dialogue: 0,0:00:15.59,0:00:16.26,TikTokWhite,,0,0,0,,NESSE TAKE NÓS
+Dialogue: 0,0:00:16.30,0:00:17.10,TikTokYellow,,0,0,0,,PERCEBEMOS QUE O
+Dialogue: 0,0:00:17.14,0:00:18.03,TikTokWhite,,0,0,0,,TRAILER MEIO QUE
+Dialogue: 0,0:00:18.07,0:00:18.82,TikTokYellow,,0,0,0,,VAI PARA ESSA
+Dialogue: 0,0:00:18.85,0:00:19.94,TikTokWhite,,0,0,0,,DIREÇÃO É UMA
+Dialogue: 0,0:00:19.98,0:00:21.12,TikTokYellow,,0,0,0,,CENA MUITO BONITA
+Dialogue: 0,0:00:21.16,0:00:21.76,TikTokWhite,,0,0,0,,E DO SOL
+Dialogue: 0,0:00:21.80,0:00:22.64,TikTokYellow,,0,0,0,,SE PONDO, O
+Dialogue: 0,0:00:22.67,0:00:24.50,TikTokWhite,,0,0,0,,GRÁFICO SEMPRE INSANO,
+Dialogue: 0,0:00:24.62,0:00:25.22,TikTokYellow,,0,0,0,,UMA COISA INTERESSANTE
+Dialogue: 0,0:00:25.26,0:00:26.08,TikTokWhite,,0,0,0,,É OBSERVAR QUE
+Dialogue: 0,0:00:26.12,0:00:27.50,TikTokYellow,,0,0,0,,É A DENSIDADE
+Dialogue: 0,0:00:27.53,0:00:29.24,TikTokWhite,,0,0,0,,DA VEGETAÇÃO
+Dialogue: 0,0:00:29.28,0:00:30.00,TikTokYellow,,0,0,0,,ALI NA LATERAL
+Dialogue: 0,0:00:30.03,0:00:31.62,TikTokWhite,,0,0,0,,DIREITA, OLHA SÓ
+Dialogue: 0,0:00:31.66,0:00:32.85,TikTokYellow,,0,0,0,,O GRÁFICO DA
+Dialogue: 0,0:00:32.89,0:00:34.84,TikTokWhite,,0,0,0,,VEGETAÇÃO QUE INSANA,
+Dialogue: 0,0:00:34.97,0:00:36.60,TikTokYellow,,0,0,0,,O CONDENSO ESTÁ
+Dialogue: 0,0:00:36.64,0:00:38.38,TikTokWhite,,0,0,0,,SIMPLESMENTE INSENSACIONAL
+Dialogue: 0,0:00:38.42,0:00:39.14,TikTokYellow,,0,0,0,,E UMA COISA
+Dialogue: 0,0:00:39.17,0:00:40.52,TikTokWhite,,0,0,0,,BEM INTERESSANTE É
+Dialogue: 0,0:00:40.56,0:00:41.53,TikTokYellow,,0,0,0,,QUE O TAKE
+Dialogue: 0,0:00:41.57,0:00:42.57,TikTokWhite,,0,0,0,,DA CÂMERA NESSE
+Dialogue: 0,0:00:42.61,0:00:43.38,TikTokYellow,,0,0,0,,TRAILER BEM NO
+Dialogue: 0,0:00:43.42,0:00:44.48,TikTokWhite,,0,0,0,,FINALZINHO, ELE VAI
+Dialogue: 0,0:00:44.52,0:00:45.07,TikTokYellow,,0,0,0,,ALI MEIO...
